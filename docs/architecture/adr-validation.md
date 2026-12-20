@@ -1,6 +1,6 @@
 # DeployDock ADR 与架构验证计划
 
-版本 0.2 · 2026-12-20 · [产品基线](../product/prd.md) · [架构总纲](./architecture-proposal.md)
+版本 0.3 · 2026-12-20 · [产品基线](../product/prd.md) · [架构总纲](./architecture-proposal.md)
 
 ## 1. 决策记录
 
@@ -14,14 +14,14 @@
 | 004 队列 | 候选 | pg-boss + PG outbox，减少额外 Redis 进程；调度和业务副作用仍需独立一致性 | 验证库版本、事务集成、锁/重复消费、失败恢复；确有需要才评估 Redis + BullMQ |
 | 005 Docker | 候选 | Compose CLI（argv）构建、部署，受限 Docker inspect/stats/日志；支持矩阵而非完整规范 | SDK/Engine API 仅在明确收益时采用，测试版本/资源归属、路径与运行隔离 |
 | 006 代理 | 候选 | Caddy 统一路由、HTTPS 与 revision 控制，减少外部证书维护 | Nginx + ACME；验证局部失败、全局配置、admin 隔离、证书状态及恢复 |
-| 007 API 与日志 | 候选 | REST + SSE、数据库 seq/续读；实时为单向日志，不需要双向 WebSocket | 轮询可降级；测试断线、顺序、权限、慢客户端 |
+| 007 API 与日志 | API 风格已确认、SSE 实现待验证 | RESTful 为主、复杂业务/必要复杂查询 POST；资源 ID Path、筛选 Query、业务参数 Body；SSE、数据库 seq/续读 | 轮询可降级；测试断线、顺序、权限、慢客户端；接口规范见 [API 契约](./api-contract.md) |
 | 008 工程形态 | 候选 | TypeScript monorepo，pnpm workspace；API/Web/Worker 独立构建，OpenAPI 类型与有限共享 domain/contracts | npm workspace；不预引入 NX/Turborepo，等构建瓶颈 |
 | 009 观测 | 候选 | Docker 主机/容器 API、应用健康、结构化日志、PG 有界采集 | Prometheus/Grafana 等待指标规模有需求，不做通用监控 SaaS |
 | 010 交付 | 候选 | GitHub Actions CI，生产镜像版本化、Compose 安装/升级、实际云验收；平台 CI 和受管 Git 自动部署分离 | 兼容 CPU 架构和锁定制品，CI 密钥最小权限 |
 | 011 认证/凭证 | 候选 | 单管理员持久会话与 CSRF，安装初始化；GitHub App 最小仓库权限、短期 token；密文/外部 master key | 若 App 接入阻塞，评审细粒度短期凭证作为本地 PoC，不能宽权限长期 token 上生产 |
 | 012 数据保护 | 候选 | 应用发布制品与数据库恢复独立，PG 逻辑备份、隔离恢复、离机存储 | 备份版本/容量、RPO/RTO、保留期、指定通知和云资源在 M3 落实 |
 
-已确认范围严格为 001/002、003 的 PostgreSQL 持久化优先；表中其它项是工程建议，并非用户已批准的精确依赖、资源规格或当前已经可用功能。项目可接受此详细方案作为设计基线，允许 M0 依据实测选择等价替代并记录原因，重大边界变动另评审。
+2026-12-20 负责人完成详细架构评审并认可设计方向，明确确认 001/002、003 的 PostgreSQL 持久化优先、007 的 HTTP 方法与参数设计。本详细方案作为架构设计基线进入 M0；其余候选项并非已验证的精确依赖、资源规格或可用功能，须按 V-01～09 逐项实测。M0 可依据实测选择等价替代并记录原因，重大边界变动另评审。
 
 官方参考：[Docker Engine security](https://docs.docker.com/engine/security/)、[Compose config](https://docs.docker.com/reference/cli/docker/compose/config/)、[PostgreSQL partial indexes](https://www.postgresql.org/docs/current/indexes-partial.html)、[Prisma transactions](https://www.prisma.io/docs/orm/prisma-client/queries/transactions)、[pg-boss](https://github.com/timgit/pg-boss)、[Caddy API](https://caddyserver.com/docs/api)、[GitHub App installation auth](https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/authenticating-as-a-github-app-installation)。选定精确版本时记录官方兼容性、许可证、维护、安全公告和 Node/PG/Docker 约束；不根据文档默认示例硬锁过时或预览版本。
 
@@ -76,7 +76,7 @@ PoC 使用无业务/客户数据的本地 fixture、暂停/重启/破坏测试�
 
 | 阶段 | 可交付成果 | Gate |
 | --- | --- | --- |
-| 架构评审（本次） | 架构总纲、系统/执行器/模型/API、候选 ADR | 负责人确认边界、PoC 和优先级；不直接开业务实现 |
+| 架构评审（已确认设计） | 架构总纲、系统/执行器/模型/API、候选 ADR | 负责人认可详细设计；不直接开业务实现，通过 M0 对应门槛后实施 |
 | M0 | 版本/兼容矩阵、PoC 结果、最小工程与 CI、执行日志、ADR 实证更新 | V-01～09 按阶段阻断设计确认；任何危险权限/恢复问题优先解决，PoC 隔离，不宣称功能已上线 |
 | M1 | 登录/初始化、公开私有仓库、项目配置、预检、固定 SHA 的 Compose 手工部署、日志和历史/基础运行状态 | T-01～09 + 相关 T-16/17/21；真实最小全栈项目可读写，测试结果可重现 |
 | M2 | 服务运维、健康/资源、事件、保留制品、应用回滚 | T-10～14/19、T-16/17/21 相关；故障可诊断、历史及数据维持 |
