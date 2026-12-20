@@ -1,6 +1,6 @@
-# DeployDock API 契约（草案）
+# DeployDock API 契约（评审基线）
 
-版本 0.2 · 待评审/PoC · REST + SSE 推荐 · [PRD](../product/prd.md) · [数据模型](./data-model.md) · [执行引擎](./deployment-engine.md)
+版本 0.3 · 设计评审通过（HTTP 方法与参数位置已确认；具体实现待验证） · REST + SSE · [PRD](../product/prd.md) · [数据模型](./data-model.md) · [执行引擎](./deployment-engine.md)
 
 ## 1. 通用约定
 
@@ -11,6 +11,30 @@
 - 列表 cursor/limit（候选默认 20、最大 100）；按确定性排序，nextCursor 可空；日志另按 seq 分页。值可能未知时返回 null 和 reason/observedAt，不返回 0 或健康。约束请求体、上传大小、分页及 SSE 连接数；不得提供任意 URL、shell、Docker filter 给前端。
 - 生产 session cookie HttpOnly/Secure、适当 SameSite；服务端持久化会话/撤销；同源写请求验证 CSRF token 与 Origin；登录/初始化限速。SSE 使用同源 session cookie，不在 URL 传 access token，服务端验证权限并定期复核会话/结束过期流。反代不缓存管理响应。
 - 写任务端点带 Idempotency-Key（独立用户动作生成）；返回同 job 或 409。配置更新带 expectedVersion 或 If-Match；冲突提示重新加载。GET 无副作用；检查、修改和部署是独立行为。
+
+### 1.1 HTTP 方法与参数设计（2026-12-20 评审确认）
+
+采用 **RESTful 为主、复杂业务按动作设计**，不统一为 POST，也不为形式强行套用资源模型。常规方法约定：
+
+| 方法 | 用途 | 示例 |
+| --- | --- | --- |
+| GET | 单资源、列表、状态、日志/SSE；不改变业务状态 | GET /projects/:id |
+| POST | 创建资源、部署/回滚/取消等动作；复杂查询在确需时例外使用 | POST /projects/:id/deployments |
+| PUT | 替换完整资源（含明确的秘密保留语义），重复同一请求不得静默创建额外版本 | PUT /projects/:id/config |
+| PATCH | 局部更新 | PATCH /projects/:id |
+| DELETE | 明确移除/撤销资源；业务数据删除受独立权限与生命周期约束 | DELETE /source/connections/:id |
+
+复杂筛选（嵌套条件、多值集合、过长或不宜放在 URL 的条件）可以在契约记录理由后使用 POST /资源/search；必须是只读业务语义、有界分页且执行同等鉴权、输入校验及安全检查，不能借查询动作产生任务。普通筛选继续 GET；统一采用现有 cursor/limit 分页，不因 POST 搜索重复引入另一套分页语义。复杂查询接口按实际需要增加，不提前扩展 V1。
+
+| 参数位置 | 规则 | 示例 |
+| --- | --- | --- |
+| Path | 定位当前资源、明确父资源 | GET /projects/:id |
+| Query | 列表筛选、游标、限量、排序 | GET /jobs?projectId=123&state=Failed |
+| Body | 创建/变更内容、关联资源 ID、批量 ID、复杂筛选 | POST /projects/:id/rollbacks，body 包含 releaseId |
+
+不重复传递路径中已有的资源 ID；DTO 拒绝多余/矛盾的主键字段。路径通常保持两至三级资源关系内。路径、query、body 所有 ID 都进行类型、存在性、归属/授权和状态检查，不能因 ID 隐藏在 Body 就省略资源级授权；关联 ID 必须属于正确项目/环境。密码、Token、秘密值不放 URL；请求日志不记录明文秘密。所有有副作用的任务 POST 必须遵循既有幂等及并发约束，PUT/PATCH 通过版本控制避免重复创建配置版本。原生 SSE 流保持 GET，断线续读语义不变。
+
+以上为工程接口设计约束；没有新建业务接口或改变现有里程碑范围。具体 OpenAPI 与测试仍随 M1 实现落地。
 
 ## 2. 接口目录（按里程碑）
 
