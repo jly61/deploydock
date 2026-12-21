@@ -1,0 +1,20 @@
+name: deploydock-m0-01
+services:
+  postgres:
+    image: postgres:17.12-bookworm
+    environment:
+      POSTGRES_USER: deploydock_dev
+      POSTGRES_DB: deploydock_dev
+      POSTGRES_PASSWORD: ${DEV_PG_PASSWORD:?Set a local development password in .env}
+    ports:
+      - '127.0.0.1:${DEV_PG_PORT:-55436}:5432'
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U deploydock_dev -d deploydock_dev']
+      interval: 2s
+      timeout: 3s
+      retries: 15
+    stop_grace_period: 10s
+volumes:
+  pgdata:
