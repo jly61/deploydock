@@ -1,0 +1,848 @@
+{
+  "source": "Curated from local evidence.json; execution 2026-12-21, stopped state rechecked 2026-12-22. Paths redacted. Full transient trace stays local.",
+  "runId": "cdc0cff53d13fa0a",
+  "keys": ["ddm002-cdc0cff53d13fa0a-a", "ddm002-cdc0cff53d13fa0a-b"],
+  "platform": "darwin",
+  "arch": "arm64",
+  "node": "v22.19.0",
+  "docker": "29.4.0 / 29.4.0",
+  "compose": "5.1.1",
+  "context": "desktop-linux",
+  "linux": "BLOCKED: no independently authorized Linux test host",
+  "checks": [
+    {
+      "name": "raw and effective config / fresh resource namespace",
+      "status": "PASS"
+    },
+    {
+      "name": "A/B healthy and unique containers/networks/volumes",
+      "status": "PASS"
+    },
+    {
+      "name": "A rejects B container IDs before stop",
+      "status": "PASS"
+    },
+    {
+      "name": "A restart: actual running/running",
+      "status": "PASS"
+    },
+    {
+      "name": "A stop: actual exited/exited",
+      "status": "PASS"
+    },
+    {
+      "name": "A start: actual running/running",
+      "status": "PASS"
+    },
+    {
+      "name": "A retains marker and B unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "Mac Desktop A/B direct-IP connection blocked both ways; no app socket",
+      "status": "PASS"
+    }
+  ],
+  "initial": [
+    {
+      "containers": [
+        {
+          "id": "6dc3aa515dcd474a2c5945d1bf1fca51b9ed956c8b1b52a5509bb89374f9fac1",
+          "name": "/ddm002-cdc0cff53d13fa0a-a-app-1",
+          "project": "ddm002-cdc0cff53d13fa0a-a",
+          "run": "cdc0cff53d13fa0a",
+          "service": "app",
+          "state": "running",
+          "health": "healthy",
+          "image": "sha256:b7278dd5a7648a0533d4eabe2016bb8847d9f8c53e9905b2b304975eb7c68b29",
+          "networks": {
+            "ddm002-cdc0cff53d13fa0a-a_default": {
+              "NetworkID": "a43bb2922026c556b9b6ed9575a1fcfcb4b4debe3e32b8a00b6d137464e8e877",
+              "IPAddress": "172.26.0.3"
+            }
+          },
+          "mounts": [],
+          "privileged": false,
+          "ports": {}
+        },
+        {
+          "id": "73291e2f4ba4c968791e003c4a0054f842535d61e36517a9cfb24324969c8427",
+          "name": "/ddm002-cdc0cff53d13fa0a-a-db-1",
+          "project": "ddm002-cdc0cff53d13fa0a-a",
+          "run": "cdc0cff53d13fa0a",
+          "service": "db",
+          "state": "running",
+          "health": "healthy",
+          "image": "sha256:943ee40f960dd5a990c54e1384cfef9a9b82fcc6cdae37667032df1a9174d976",
+          "networks": {
+            "ddm002-cdc0cff53d13fa0a-a_default": {
+              "NetworkID": "a43bb2922026c556b9b6ed9575a1fcfcb4b4debe3e32b8a00b6d137464e8e877",
+              "IPAddress": "172.26.0.2"
+            }
+          },
+          "mounts": [
+            {
+              "Type": "volume",
+              "Name": "ddm002-cdc0cff53d13fa0a-a_pgdata",
+              "Destination": "/var/lib/postgresql/data"
+            }
+          ],
+          "privileged": false,
+          "ports": {}
+        }
+      ],
+      "network": {
+        "id": "a43bb2922026c556b9b6ed9575a1fcfcb4b4debe3e32b8a00b6d137464e8e877",
+        "name": "ddm002-cdc0cff53d13fa0a-a_default",
+        "labels": {
+          "com.docker.compose.config-hash": "5fdc6c2ba8f20b96f28f181edb93bd0a1f81ff0061d83a2fd22c6181be091fa3",
+          "com.docker.compose.network": "default",
+          "com.docker.compose.project": "ddm002-cdc0cff53d13fa0a-a",
+          "com.docker.compose.version": "5.1.1",
+          "io.deploydock.poc.run": "cdc0cff53d13fa0a"
+        },
+        "created": "2026-12-21T12:42:10.039052804Z",
+        "driver": "bridge"
+      },
+      "volume": {
+        "name": "ddm002-cdc0cff53d13fa0a-a_pgdata",
+        "labels": {
+          "com.docker.compose.config-hash": "25156efe06932f69c4428a75ee99f747de599331154ff4933773d5f86d9bf82d",
+          "com.docker.compose.project": "ddm002-cdc0cff53d13fa0a-a",
+          "com.docker.compose.version": "5.1.1",
+          "com.docker.compose.volume": "pgdata",
+          "io.deploydock.poc.run": "cdc0cff53d13fa0a"
+        },
+        "created": "2026-12-21T12:42:10Z",
+        "driver": "local",
+        "options": null
+      }
+    },
+    {
+      "containers": [
+        {
+          "id": "7c1921d784e79642182505ca45a48f2cdd495e12fed03178e8a5b5ce44e21461",
+          "name": "/ddm002-cdc0cff53d13fa0a-b-app-1",
+          "project": "ddm002-cdc0cff53d13fa0a-b",
+          "run": "cdc0cff53d13fa0a",
+          "service": "app",
+          "state": "running",
+          "health": "healthy",
+          "image": "sha256:a0f6246b8a3ed2a3268172fdf3f255f68f086704f1747e0de0fa8713f5409c6b",
+          "networks": {
+            "ddm002-cdc0cff53d13fa0a-b_default": {
+              "NetworkID": "4b52bfcc19f5c0823fc395957dd5d65bd07b297b7d43d63069c53107fed9f4a1",
+              "IPAddress": "172.27.0.3"
+            }
+          },
+          "mounts": [],
+          "privileged": false,
+          "ports": {}
+        },
+        {
+          "id": "e86db6b1398d71c4d3421686925aa247073891a66bcf7eb6557293eb33b93527",
+          "name": "/ddm002-cdc0cff53d13fa0a-b-db-1",
+          "project": "ddm002-cdc0cff53d13fa0a-b",
+          "run": "cdc0cff53d13fa0a",
+          "service": "db",
+          "state": "running",
+          "health": "healthy",
+          "image": "sha256:943ee40f960dd5a990c54e1384cfef9a9b82fcc6cdae37667032df1a9174d976",
+          "networks": {
+            "ddm002-cdc0cff53d13fa0a-b_default": {
+              "NetworkID": "4b52bfcc19f5c0823fc395957dd5d65bd07b297b7d43d63069c53107fed9f4a1",
+              "IPAddress": "172.27.0.2"
+            }
+          },
+          "mounts": [
+            {
+              "Type": "volume",
+              "Name": "ddm002-cdc0cff53d13fa0a-b_pgdata",
+              "Destination": "/var/lib/postgresql/data"
+            }
+          ],
+          "privileged": false,
+          "ports": {}
+        }
+      ],
+      "network": {
+        "id": "4b52bfcc19f5c0823fc395957dd5d65bd07b297b7d43d63069c53107fed9f4a1",
+        "name": "ddm002-cdc0cff53d13fa0a-b_default",
+        "labels": {
+          "com.docker.compose.config-hash": "04ac610a19f1ca62268040bac738364524fe9317a57eac1b689d93bb80f82758",
+          "com.docker.compose.network": "default",
+          "com.docker.compose.project": "ddm002-cdc0cff53d13fa0a-b",
+          "com.docker.compose.version": "5.1.1",
+          "io.deploydock.poc.run": "cdc0cff53d13fa0a"
+        },
+        "created": "2026-12-21T12:42:17.111394709Z",
+        "driver": "bridge"
+      },
+      "volume": {
+        "name": "ddm002-cdc0cff53d13fa0a-b_pgdata",
+        "labels": {
+          "com.docker.compose.config-hash": "43ea236dee84c1e743b6cbdf42fe36217cc3477d1d8f567db9153338f4b7e734",
+          "com.docker.compose.project": "ddm002-cdc0cff53d13fa0a-b",
+          "com.docker.compose.version": "5.1.1",
+          "com.docker.compose.volume": "pgdata",
+          "io.deploydock.poc.run": "cdc0cff53d13fa0a"
+        },
+        "created": "2026-12-21T12:42:17Z",
+        "driver": "local",
+        "options": null
+      }
+    }
+  ],
+  "markersBefore": [
+    {
+      "marker": "a"
+    },
+    {
+      "marker": "b"
+    }
+  ],
+  "markersAfter": [
+    {
+      "marker": "a"
+    },
+    {
+      "marker": "b"
+    }
+  ],
+  "logs": ["fixture.ready", "fixture.ready", "fixture.ready"],
+  "crossNetwork": [
+    {
+      "reachable": false,
+      "socketPresent": false
+    },
+    {
+      "reachable": false,
+      "socketPresent": false
+    }
+  ],
+  "stopped": [
+    {
+      "containers": [
+        {
+          "id": "6dc3aa515dcd474a2c5945d1bf1fca51b9ed956c8b1b52a5509bb89374f9fac1",
+          "name": "/ddm002-cdc0cff53d13fa0a-a-app-1",
+          "project": "ddm002-cdc0cff53d13fa0a-a",
+          "run": "cdc0cff53d13fa0a",
+          "service": "app",
+          "state": "exited",
+          "health": "unhealthy",
+          "image": "sha256:b7278dd5a7648a0533d4eabe2016bb8847d9f8c53e9905b2b304975eb7c68b29",
+          "networks": {
+            "ddm002-cdc0cff53d13fa0a-a_default": {
+              "NetworkID": "a43bb2922026c556b9b6ed9575a1fcfcb4b4debe3e32b8a00b6d137464e8e877",
+              "IPAddress": ""
+            }
+          },
+          "mounts": [],
+          "privileged": false,
+          "ports": {}
+        },
+        {
+          "id": "73291e2f4ba4c968791e003c4a0054f842535d61e36517a9cfb24324969c8427",
+          "name": "/ddm002-cdc0cff53d13fa0a-a-db-1",
+          "project": "ddm002-cdc0cff53d13fa0a-a",
+          "run": "cdc0cff53d13fa0a",
+          "service": "db",
+          "state": "exited",
+          "health": "unhealthy",
+          "image": "sha256:943ee40f960dd5a990c54e1384cfef9a9b82fcc6cdae37667032df1a9174d976",
+          "networks": {
+            "ddm002-cdc0cff53d13fa0a-a_default": {
+              "NetworkID": "a43bb2922026c556b9b6ed9575a1fcfcb4b4debe3e32b8a00b6d137464e8e877",
+              "IPAddress": ""
+            }
+          },
+          "mounts": [
+            {
+              "Type": "volume",
+              "Name": "ddm002-cdc0cff53d13fa0a-a_pgdata",
+              "Destination": "/var/lib/postgresql/data"
+            }
+          ],
+          "privileged": false,
+          "ports": {}
+        }
+      ],
+      "network": {
+        "id": "a43bb2922026c556b9b6ed9575a1fcfcb4b4debe3e32b8a00b6d137464e8e877",
+        "name": "ddm002-cdc0cff53d13fa0a-a_default",
+        "labels": {
+          "com.docker.compose.config-hash": "5fdc6c2ba8f20b96f28f181edb93bd0a1f81ff0061d83a2fd22c6181be091fa3",
+          "com.docker.compose.network": "default",
+          "com.docker.compose.project": "ddm002-cdc0cff53d13fa0a-a",
+          "com.docker.compose.version": "5.1.1",
+          "io.deploydock.poc.run": "cdc0cff53d13fa0a"
+        },
+        "created": "2026-12-21T12:42:10.039052804Z",
+        "driver": "bridge"
+      },
+      "volume": {
+        "name": "ddm002-cdc0cff53d13fa0a-a_pgdata",
+        "labels": {
+          "com.docker.compose.config-hash": "25156efe06932f69c4428a75ee99f747de599331154ff4933773d5f86d9bf82d",
+          "com.docker.compose.project": "ddm002-cdc0cff53d13fa0a-a",
+          "com.docker.compose.version": "5.1.1",
+          "com.docker.compose.volume": "pgdata",
+          "io.deploydock.poc.run": "cdc0cff53d13fa0a"
+        },
+        "created": "2026-12-21T12:42:10Z",
+        "driver": "local",
+        "options": null
+      }
+    },
+    {
+      "containers": [
+        {
+          "id": "7c1921d784e79642182505ca45a48f2cdd495e12fed03178e8a5b5ce44e21461",
+          "name": "/ddm002-cdc0cff53d13fa0a-b-app-1",
+          "project": "ddm002-cdc0cff53d13fa0a-b",
+          "run": "cdc0cff53d13fa0a",
+          "service": "app",
+          "state": "exited",
+          "health": "unhealthy",
+          "image": "sha256:a0f6246b8a3ed2a3268172fdf3f255f68f086704f1747e0de0fa8713f5409c6b",
+          "networks": {
+            "ddm002-cdc0cff53d13fa0a-b_default": {
+              "NetworkID": "4b52bfcc19f5c0823fc395957dd5d65bd07b297b7d43d63069c53107fed9f4a1",
+              "IPAddress": ""
+            }
+          },
+          "mounts": [],
+          "privileged": false,
+          "ports": {}
+        },
+        {
+          "id": "e86db6b1398d71c4d3421686925aa247073891a66bcf7eb6557293eb33b93527",
+          "name": "/ddm002-cdc0cff53d13fa0a-b-db-1",
+          "project": "ddm002-cdc0cff53d13fa0a-b",
+          "run": "cdc0cff53d13fa0a",
+          "service": "db",
+          "state": "exited",
+          "health": "unhealthy",
+          "image": "sha256:943ee40f960dd5a990c54e1384cfef9a9b82fcc6cdae37667032df1a9174d976",
+          "networks": {
+            "ddm002-cdc0cff53d13fa0a-b_default": {
+              "NetworkID": "4b52bfcc19f5c0823fc395957dd5d65bd07b297b7d43d63069c53107fed9f4a1",
+              "IPAddress": ""
+            }
+          },
+          "mounts": [
+            {
+              "Type": "volume",
+              "Name": "ddm002-cdc0cff53d13fa0a-b_pgdata",
+              "Destination": "/var/lib/postgresql/data"
+            }
+          ],
+          "privileged": false,
+          "ports": {}
+        }
+      ],
+      "network": {
+        "id": "4b52bfcc19f5c0823fc395957dd5d65bd07b297b7d43d63069c53107fed9f4a1",
+        "name": "ddm002-cdc0cff53d13fa0a-b_default",
+        "labels": {
+          "com.docker.compose.config-hash": "04ac610a19f1ca62268040bac738364524fe9317a57eac1b689d93bb80f82758",
+          "com.docker.compose.network": "default",
+          "com.docker.compose.project": "ddm002-cdc0cff53d13fa0a-b",
+          "com.docker.compose.version": "5.1.1",
+          "io.deploydock.poc.run": "cdc0cff53d13fa0a"
+        },
+        "created": "2026-12-21T12:42:17.111394709Z",
+        "driver": "bridge"
+      },
+      "volume": {
+        "name": "ddm002-cdc0cff53d13fa0a-b_pgdata",
+        "labels": {
+          "com.docker.compose.config-hash": "43ea236dee84c1e743b6cbdf42fe36217cc3477d1d8f567db9153338f4b7e734",
+          "com.docker.compose.project": "ddm002-cdc0cff53d13fa0a-b",
+          "com.docker.compose.version": "5.1.1",
+          "com.docker.compose.volume": "pgdata",
+          "io.deploydock.poc.run": "cdc0cff53d13fa0a"
+        },
+        "created": "2026-12-21T12:42:17Z",
+        "driver": "local",
+        "options": null
+      }
+    }
+  ],
+  "images": [
+    "\"sha256:40eb3fb277b72f8a66eb99d646ed3ea3dfd65f693c8b9c4fc5657c80352186e5\" [\"node@sha256:4a4884e8a44826194dff92ba316264f392056cbe243dcc9fd3551e71cea02b90\"] linux/arm64",
+    "\"sha256:943ee40f960dd5a990c54e1384cfef9a9b82fcc6cdae37667032df1a9174d976\" [\"postgres@sha256:b05ed042e6779f57c6a9b67eb475035c254a7ac8b6dfb1280491aa5bd83da3b8\"] linux/arm64",
+    "\"sha256:b7278dd5a7648a0533d4eabe2016bb8847d9f8c53e9905b2b304975eb7c68b29\" [] linux/arm64",
+    "\"sha256:a0f6246b8a3ed2a3268172fdf3f255f68f086704f1747e0de0fa8713f5409c6b\" [] linux/arm64"
+  ],
+  "commands": {
+    "count": 377,
+    "allExitedZero": true,
+    "compose": [
+      {
+        "args": ["compose", "version", "--short"],
+        "code": 0,
+        "signal": null,
+        "outcome": "completed",
+        "reason": "EXIT"
+      },
+      {
+        "args": [
+          "compose",
+          "--project-name",
+          "ddm002-cdc0cff53d13fa0a-a",
+          "--project-directory",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-a",
+          "--env-file",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-a/empty.env",
+          "-f",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-a/controlled.json",
+          "config",
+          "--format",
+          "json"
+        ],
+        "code": 0,
+        "signal": null,
+        "outcome": "completed",
+        "reason": "EXIT"
+      },
+      {
+        "args": [
+          "compose",
+          "--project-name",
+          "ddm002-cdc0cff53d13fa0a-b",
+          "--project-directory",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-b",
+          "--env-file",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-b/empty.env",
+          "-f",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-b/controlled.json",
+          "config",
+          "--format",
+          "json"
+        ],
+        "code": 0,
+        "signal": null,
+        "outcome": "completed",
+        "reason": "EXIT"
+      },
+      {
+        "args": [
+          "compose",
+          "--project-name",
+          "ddm002-cdc0cff53d13fa0a-a",
+          "--project-directory",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-a",
+          "--env-file",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-a/empty.env",
+          "-f",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-a/controlled.json",
+          "up",
+          "-d",
+          "--build",
+          "--wait",
+          "--wait-timeout",
+          "90"
+        ],
+        "code": 0,
+        "signal": null,
+        "outcome": "completed",
+        "reason": "EXIT"
+      },
+      {
+        "args": [
+          "compose",
+          "--project-name",
+          "ddm002-cdc0cff53d13fa0a-b",
+          "--project-directory",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-b",
+          "--env-file",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-b/empty.env",
+          "-f",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-b/controlled.json",
+          "up",
+          "-d",
+          "--build",
+          "--wait",
+          "--wait-timeout",
+          "90"
+        ],
+        "code": 0,
+        "signal": null,
+        "outcome": "completed",
+        "reason": "EXIT"
+      },
+      {
+        "args": [
+          "compose",
+          "--project-name",
+          "ddm002-cdc0cff53d13fa0a-a",
+          "--project-directory",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-a",
+          "--env-file",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-a/empty.env",
+          "-f",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-a/controlled.json",
+          "exec",
+          "-T",
+          "app",
+          "node",
+          "probe.mjs",
+          "write",
+          "a"
+        ],
+        "code": 0,
+        "signal": null,
+        "outcome": "completed",
+        "reason": "EXIT"
+      },
+      {
+        "args": [
+          "compose",
+          "--project-name",
+          "ddm002-cdc0cff53d13fa0a-b",
+          "--project-directory",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-b",
+          "--env-file",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-b/empty.env",
+          "-f",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-b/controlled.json",
+          "exec",
+          "-T",
+          "app",
+          "node",
+          "probe.mjs",
+          "write",
+          "b"
+        ],
+        "code": 0,
+        "signal": null,
+        "outcome": "completed",
+        "reason": "EXIT"
+      },
+      {
+        "args": [
+          "compose",
+          "--project-name",
+          "ddm002-cdc0cff53d13fa0a-a",
+          "--project-directory",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-a",
+          "--env-file",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-a/empty.env",
+          "-f",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-a/controlled.json",
+          "exec",
+          "-T",
+          "app",
+          "node",
+          "probe.mjs",
+          "read"
+        ],
+        "code": 0,
+        "signal": null,
+        "outcome": "completed",
+        "reason": "EXIT"
+      },
+      {
+        "args": [
+          "compose",
+          "--project-name",
+          "ddm002-cdc0cff53d13fa0a-b",
+          "--project-directory",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-b",
+          "--env-file",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-b/empty.env",
+          "-f",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-b/controlled.json",
+          "exec",
+          "-T",
+          "app",
+          "node",
+          "probe.mjs",
+          "read"
+        ],
+        "code": 0,
+        "signal": null,
+        "outcome": "completed",
+        "reason": "EXIT"
+      },
+      {
+        "args": [
+          "compose",
+          "--project-name",
+          "ddm002-cdc0cff53d13fa0a-a",
+          "--project-directory",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-a",
+          "--env-file",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-a/empty.env",
+          "-f",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-a/controlled.json",
+          "restart"
+        ],
+        "code": 0,
+        "signal": null,
+        "outcome": "completed",
+        "reason": "EXIT"
+      },
+      {
+        "args": [
+          "compose",
+          "--project-name",
+          "ddm002-cdc0cff53d13fa0a-b",
+          "--project-directory",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-b",
+          "--env-file",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-b/empty.env",
+          "-f",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-b/controlled.json",
+          "exec",
+          "-T",
+          "app",
+          "node",
+          "probe.mjs",
+          "read"
+        ],
+        "code": 0,
+        "signal": null,
+        "outcome": "completed",
+        "reason": "EXIT"
+      },
+      {
+        "args": [
+          "compose",
+          "--project-name",
+          "ddm002-cdc0cff53d13fa0a-a",
+          "--project-directory",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-a",
+          "--env-file",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-a/empty.env",
+          "-f",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-a/controlled.json",
+          "stop"
+        ],
+        "code": 0,
+        "signal": null,
+        "outcome": "completed",
+        "reason": "EXIT"
+      },
+      {
+        "args": [
+          "compose",
+          "--project-name",
+          "ddm002-cdc0cff53d13fa0a-b",
+          "--project-directory",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-b",
+          "--env-file",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-b/empty.env",
+          "-f",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-b/controlled.json",
+          "exec",
+          "-T",
+          "app",
+          "node",
+          "probe.mjs",
+          "read"
+        ],
+        "code": 0,
+        "signal": null,
+        "outcome": "completed",
+        "reason": "EXIT"
+      },
+      {
+        "args": [
+          "compose",
+          "--project-name",
+          "ddm002-cdc0cff53d13fa0a-a",
+          "--project-directory",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-a",
+          "--env-file",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-a/empty.env",
+          "-f",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-a/controlled.json",
+          "start"
+        ],
+        "code": 0,
+        "signal": null,
+        "outcome": "completed",
+        "reason": "EXIT"
+      },
+      {
+        "args": [
+          "compose",
+          "--project-name",
+          "ddm002-cdc0cff53d13fa0a-b",
+          "--project-directory",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-b",
+          "--env-file",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-b/empty.env",
+          "-f",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-b/controlled.json",
+          "exec",
+          "-T",
+          "app",
+          "node",
+          "probe.mjs",
+          "read"
+        ],
+        "code": 0,
+        "signal": null,
+        "outcome": "completed",
+        "reason": "EXIT"
+      },
+      {
+        "args": [
+          "compose",
+          "--project-name",
+          "ddm002-cdc0cff53d13fa0a-a",
+          "--project-directory",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-a",
+          "--env-file",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-a/empty.env",
+          "-f",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-a/controlled.json",
+          "exec",
+          "-T",
+          "app",
+          "node",
+          "probe.mjs",
+          "read"
+        ],
+        "code": 0,
+        "signal": null,
+        "outcome": "completed",
+        "reason": "EXIT"
+      },
+      {
+        "args": [
+          "compose",
+          "--project-name",
+          "ddm002-cdc0cff53d13fa0a-b",
+          "--project-directory",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-b",
+          "--env-file",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-b/empty.env",
+          "-f",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-b/controlled.json",
+          "exec",
+          "-T",
+          "app",
+          "node",
+          "probe.mjs",
+          "read"
+        ],
+        "code": 0,
+        "signal": null,
+        "outcome": "completed",
+        "reason": "EXIT"
+      },
+      {
+        "args": [
+          "compose",
+          "--project-name",
+          "ddm002-cdc0cff53d13fa0a-a",
+          "--project-directory",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-a",
+          "--env-file",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-a/empty.env",
+          "-f",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-a/controlled.json",
+          "logs",
+          "--no-color",
+          "--tail",
+          "10",
+          "app"
+        ],
+        "code": 0,
+        "signal": null,
+        "outcome": "completed",
+        "reason": "EXIT"
+      },
+      {
+        "args": [
+          "compose",
+          "--project-name",
+          "ddm002-cdc0cff53d13fa0a-a",
+          "--project-directory",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-a",
+          "--env-file",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-a/empty.env",
+          "-f",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-a/controlled.json",
+          "exec",
+          "-T",
+          "app",
+          "node",
+          "probe.mjs",
+          "isolation",
+          "172.27.0.3"
+        ],
+        "code": 0,
+        "signal": null,
+        "outcome": "completed",
+        "reason": "EXIT"
+      },
+      {
+        "args": [
+          "compose",
+          "--project-name",
+          "ddm002-cdc0cff53d13fa0a-b",
+          "--project-directory",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-b",
+          "--env-file",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-b/empty.env",
+          "-f",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-b/controlled.json",
+          "exec",
+          "-T",
+          "app",
+          "node",
+          "probe.mjs",
+          "isolation",
+          "172.26.0.3"
+        ],
+        "code": 0,
+        "signal": null,
+        "outcome": "completed",
+        "reason": "EXIT"
+      },
+      {
+        "args": [
+          "compose",
+          "--project-name",
+          "ddm002-cdc0cff53d13fa0a-a",
+          "--project-directory",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-a",
+          "--env-file",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-a/empty.env",
+          "-f",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-a/controlled.json",
+          "stop"
+        ],
+        "code": 0,
+        "signal": null,
+        "outcome": "completed",
+        "reason": "EXIT"
+      },
+      {
+        "args": [
+          "compose",
+          "--project-name",
+          "ddm002-cdc0cff53d13fa0a-b",
+          "--project-directory",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-b",
+          "--env-file",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-b/empty.env",
+          "-f",
+          "<RUNROOT>/ddm002-cdc0cff53d13fa0a-b/controlled.json",
+          "stop"
+        ],
+        "code": 0,
+        "signal": null,
+        "outcome": "completed",
+        "reason": "EXIT"
+      }
+    ]
+  },
+  "retention": "Volumes, networks, images, containers and private workdir retained; no down/rm/prune."
+}

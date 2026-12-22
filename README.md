@@ -100,3 +100,16 @@ curl -i http://127.0.0.1:3100/health/ready
 清理只需停止三个应用，再运行 `pnpm db:stop`；保留 PG 容器与持久卷供恢复，禁止使用全局 prune 或删除其它项目数据。不要运行 `down -v`。变更 PG 密码不会自动变更已有卷内账号，遇到认证失败请核对最初创建卷时的开发配置，不删卷解决。
 
 端口占用时在 `.env` 选择未用端口；Docker 不可用时先启动已有 Docker 环境；没有独立 PG 时将真实依赖验证记为 BLOCKED。浏览器“未知”表示网络失败/无效响应，不能当作数据库已确认不健康。当前没有登录、业务 API、部署、生产发布或完整 Linux 验证。
+
+## M0-02 Docker PoC（显式运行）
+
+`packages/docker-poc` 与日常 API/Worker 启动分离，仅运行仓库自有可信 fixture。
+先阅读 [PoC 报告与前置条件](docs/engineering/poc/m0-02.md)。Mac 当前必须已使用本地 Docker Desktop `desktop-linux`；脚本不会切换全局 context。
+
+```sh
+pnpm install --frozen-lockfile
+pnpm test
+pnpm poc:docker
+```
+
+最后一条会构建并启动本轮新 runId 的两套 HTTP + PG，无宿主端口；验证后仅停止自有容器，保留数据卷、网络、镜像和临时证据目录。失败/unknown 不自动重放，不接管旧 run，不清理现有项目。报告记录了实际 Mac 验证；独立 Linux 权限、路径映射、平台管理网隔离仍为 **BLOCKED**，当前脚本不提供 Linux target 入口。

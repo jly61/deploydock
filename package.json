@@ -17,7 +17,8 @@
     "test": "pnpm -r test",
     "build": "pnpm -r build",
     "db:up": "docker compose --env-file .env -f infra/compose/dev.yaml up -d --wait",
-    "db:stop": "docker compose --env-file .env -f infra/compose/dev.yaml stop postgres"
+    "db:stop": "docker compose --env-file .env -f infra/compose/dev.yaml stop postgres",
+    "poc:docker": "pnpm --filter @deploydock/docker-poc build && pnpm --filter @deploydock/docker-poc run experiment"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
