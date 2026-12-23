@@ -21,6 +21,8 @@ function inventory(): Inventory {
       labels: { ...labels, 'com.docker.compose.service': service },
       state: 'running',
       health: 'healthy',
+      startedAt: 'fixture-start',
+      restartCount: 0,
       image: 'sha256:fixture',
       networks: {
         [`${key}_default`]: {
@@ -379,3 +381,42 @@ it('rejects modified generated config and build files before side effects', asyn
   );
   expect(s.runner).not.toHaveBeenCalled();
 });
+
+it('rejects duplicate IDs without invoking stop', async () => {
+  const s = await setup();
+  await s.adapter.register(key, s.dir);
+  await s.adapter.up(key);
+  s.runner.mockClear();
+  await expect(
+    s.adapter.action(key, 'stop', ['1'.repeat(64), '1'.repeat(64)]),
+  ).rejects.toThrow('CROSS_PROJECT_ID');
+  expect(s.runner.mock.calls.every(([c]) => !c.args.includes('stop'))).toBe(
+    true,
+  );
+});
+it.each(['up', 'stop'])(
+  'freezes after successful %s with failed post-inspect',
+  async (action) => {
+    const s = await setup();
+    await s.adapter.register(key, s.dir);
+    if (action === 'stop') await s.adapter.up(key);
+    const previous = s.runner.getMockImplementation();
+    if (!previous) throw new Error('Missing runner');
+    let mutated = false;
+    s.runner.mockImplementation(async (command) => {
+      const output = await previous(command);
+      if (command.args.includes(action)) mutated = true;
+      if (mutated && command.args.includes('inspect')) return result('{}');
+      return output;
+    });
+    await expect(
+      action === 'up' ? s.adapter.up(key) : s.adapter.action(key, 'stop'),
+    ).rejects.toThrow();
+    const count = s.runner.mock.calls.length;
+    await expect(s.adapter.up(key)).rejects.toThrow('UNKNOWN_PROJECT');
+    await expect(s.adapter.action(key, 'stop')).rejects.toThrow(
+      'UNKNOWN_PROJECT',
+    );
+    expect(s.runner).toHaveBeenCalledTimes(count);
+  },
+);

@@ -1,0 +1,1907 @@
+{
+  "date": "2026-12-23",
+  "source": "Curated from actual VM evidence.json and read-only verify-host.py output; transient full trace stays on VM.",
+  "environment": {
+    "host": "deploydock-test",
+    "virtualization": "Multipass (owner-provided)",
+    "os": "Ubuntu 24.04.5 LTS",
+    "arch": "aarch64",
+    "cpu": 4,
+    "memoryMiB": 3901,
+    "node": "v22.19.0",
+    "pnpm": "10.20.0",
+    "docker": "29.1.3 / 29.1.3",
+    "compose": "2.40.3+ds1-0ubuntu1~24.04.1",
+    "buildxPackage": "0.30.1-0ubuntu1~24.04.1",
+    "socket": {
+      "mode": "0660",
+      "uid": 0,
+      "gid": 111
+    }
+  },
+  "runId": "0d45ea74d2e12b04",
+  "checks": [
+    {
+      "name": "raw and effective config / fresh resource namespace",
+      "status": "PASS"
+    },
+    {
+      "name": "A/B healthy and unique containers/networks/volumes",
+      "status": "PASS"
+    },
+    {
+      "name": "A rejects B container IDs before stop",
+      "status": "PASS"
+    },
+    {
+      "name": "A restart: actual running/running",
+      "status": "PASS"
+    },
+    {
+      "name": "A stop: actual exited/exited",
+      "status": "PASS"
+    },
+    {
+      "name": "A start: actual running/running",
+      "status": "PASS"
+    },
+    {
+      "name": "A retains marker and B unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "A/B direct-IP connection blocked both ways; no app socket",
+      "status": "PASS"
+    },
+    {
+      "name": "Linux permissions, bind mapping, management boundary and ARM64",
+      "status": "PASS"
+    }
+  ],
+  "initial": [
+    {
+      "containers": [
+        {
+          "id": "0ceaa6bb32547c5e224da25ad4e2d3900148bb56317cf2c07df612018065df4d",
+          "name": "/ddm002-0d45ea74d2e12b04-a-app-1",
+          "project": "ddm002-0d45ea74d2e12b04-a",
+          "run": "0d45ea74d2e12b04",
+          "service": "app",
+          "state": "running",
+          "health": "healthy",
+          "startedAt": "2026-12-23T12:46:14.539008493Z",
+          "restartCount": 0,
+          "image": "sha256:d271392300dd384046b41ccf85558a4b9f07384e5a88a8d1c6050dd1d57cb2de",
+          "networks": {
+            "ddm002-0d45ea74d2e12b04-a_default": {
+              "NetworkID": "759ec85ea7d9a5aa7828c0f862921116f6773f918015a955db8d6dbe3622f3d2",
+              "IPAddress": "172.26.0.3"
+            }
+          },
+          "mounts": [],
+          "privileged": false,
+          "ports": {}
+        },
+        {
+          "id": "2e976de426947279b57cb0f714d3f6a4e15f5848272dec17390c9058c173bd06",
+          "name": "/ddm002-0d45ea74d2e12b04-a-db-1",
+          "project": "ddm002-0d45ea74d2e12b04-a",
+          "run": "0d45ea74d2e12b04",
+          "service": "db",
+          "state": "running",
+          "health": "healthy",
+          "startedAt": "2026-12-23T12:46:11.772914041Z",
+          "restartCount": 0,
+          "image": "sha256:b05ed042e6779f57c6a9b67eb475035c254a7ac8b6dfb1280491aa5bd83da3b8",
+          "networks": {
+            "ddm002-0d45ea74d2e12b04-a_default": {
+              "NetworkID": "759ec85ea7d9a5aa7828c0f862921116f6773f918015a955db8d6dbe3622f3d2",
+              "IPAddress": "172.26.0.2"
+            }
+          },
+          "mounts": [
+            {
+              "Type": "volume",
+              "Name": "ddm002-0d45ea74d2e12b04-a_pgdata",
+              "Destination": "/var/lib/postgresql/data"
+            }
+          ],
+          "privileged": false,
+          "ports": {}
+        }
+      ],
+      "network": {
+        "id": "759ec85ea7d9a5aa7828c0f862921116f6773f918015a955db8d6dbe3622f3d2",
+        "name": "ddm002-0d45ea74d2e12b04-a_default",
+        "labels": {
+          "com.docker.compose.config-hash": "6e6c5f7e2a81b220738e3ffd94969ab1d0e50495e92f909e47640e354cafe509",
+          "com.docker.compose.network": "default",
+          "com.docker.compose.project": "ddm002-0d45ea74d2e12b04-a",
+          "com.docker.compose.version": "2.40.3",
+          "io.deploydock.poc.run": "0d45ea74d2e12b04"
+        }
+      },
+      "volume": {
+        "name": "ddm002-0d45ea74d2e12b04-a_pgdata",
+        "labels": {
+          "com.docker.compose.config-hash": "785d2ce36709cdded4c866557226e617a71c9b81fea6a54d4ba3745fb0612122",
+          "com.docker.compose.project": "ddm002-0d45ea74d2e12b04-a",
+          "com.docker.compose.version": "2.40.3",
+          "com.docker.compose.volume": "pgdata",
+          "io.deploydock.poc.run": "0d45ea74d2e12b04"
+        },
+        "created": "2026-12-23T20:46:11+08:00",
+        "driver": "local",
+        "options": null
+      }
+    },
+    {
+      "containers": [
+        {
+          "id": "2082439071e33554b9a9f77ce2ccce80360e4456764b88f94825bdc41857e3d3",
+          "name": "/ddm002-0d45ea74d2e12b04-b-db-1",
+          "project": "ddm002-0d45ea74d2e12b04-b",
+          "run": "0d45ea74d2e12b04",
+          "service": "db",
+          "state": "running",
+          "health": "healthy",
+          "startedAt": "2026-12-23T12:46:19.604574614Z",
+          "restartCount": 0,
+          "image": "sha256:b05ed042e6779f57c6a9b67eb475035c254a7ac8b6dfb1280491aa5bd83da3b8",
+          "networks": {
+            "ddm002-0d45ea74d2e12b04-b_default": {
+              "NetworkID": "116d1fa95ebcd597950338c18dc5d865fbb4fd92f33bbe5bd5325ef542b8ae87",
+              "IPAddress": "172.27.0.2"
+            }
+          },
+          "mounts": [
+            {
+              "Type": "volume",
+              "Name": "ddm002-0d45ea74d2e12b04-b_pgdata",
+              "Destination": "/var/lib/postgresql/data"
+            }
+          ],
+          "privileged": false,
+          "ports": {}
+        },
+        {
+          "id": "92bb917e59bfdb87b853d777503bae5b02bcda77ba96df92d24b8e1cdc84dbf4",
+          "name": "/ddm002-0d45ea74d2e12b04-b-app-1",
+          "project": "ddm002-0d45ea74d2e12b04-b",
+          "run": "0d45ea74d2e12b04",
+          "service": "app",
+          "state": "running",
+          "health": "healthy",
+          "startedAt": "2026-12-23T12:46:22.325865005Z",
+          "restartCount": 0,
+          "image": "sha256:af127fb4ae505708bed0946cae5f6afbd3f523b4d999159d42641d8399a57b6a",
+          "networks": {
+            "ddm002-0d45ea74d2e12b04-b_default": {
+              "NetworkID": "116d1fa95ebcd597950338c18dc5d865fbb4fd92f33bbe5bd5325ef542b8ae87",
+              "IPAddress": "172.27.0.3"
+            }
+          },
+          "mounts": [],
+          "privileged": false,
+          "ports": {}
+        }
+      ],
+      "network": {
+        "id": "116d1fa95ebcd597950338c18dc5d865fbb4fd92f33bbe5bd5325ef542b8ae87",
+        "name": "ddm002-0d45ea74d2e12b04-b_default",
+        "labels": {
+          "com.docker.compose.config-hash": "d0f23df5172e8147e5a99a66e237b5e9e289c57b565ff5cb7633b09e5c708af4",
+          "com.docker.compose.network": "default",
+          "com.docker.compose.project": "ddm002-0d45ea74d2e12b04-b",
+          "com.docker.compose.version": "2.40.3",
+          "io.deploydock.poc.run": "0d45ea74d2e12b04"
+        }
+      },
+      "volume": {
+        "name": "ddm002-0d45ea74d2e12b04-b_pgdata",
+        "labels": {
+          "com.docker.compose.config-hash": "8b97c259b0e1d80bea61612a3ac5e835f59949248a4466f68a065a5cfe287c50",
+          "com.docker.compose.project": "ddm002-0d45ea74d2e12b04-b",
+          "com.docker.compose.version": "2.40.3",
+          "com.docker.compose.volume": "pgdata",
+          "io.deploydock.poc.run": "0d45ea74d2e12b04"
+        },
+        "created": "2026-12-23T20:46:18+08:00",
+        "driver": "local",
+        "options": null
+      }
+    }
+  ],
+  "markersBefore": [
+    {
+      "marker": "a"
+    },
+    {
+      "marker": "b"
+    }
+  ],
+  "markersAfter": [
+    {
+      "marker": "a"
+    },
+    {
+      "marker": "b"
+    }
+  ],
+  "bObservations": [
+    [
+      {
+        "id": "2082439071e33554b9a9f77ce2ccce80360e4456764b88f94825bdc41857e3d3",
+        "startedAt": "2026-12-23T12:46:19.604574614Z",
+        "restartCount": 0
+      },
+      {
+        "id": "92bb917e59bfdb87b853d777503bae5b02bcda77ba96df92d24b8e1cdc84dbf4",
+        "startedAt": "2026-12-23T12:46:22.325865005Z",
+        "restartCount": 0
+      }
+    ],
+    [
+      {
+        "id": "2082439071e33554b9a9f77ce2ccce80360e4456764b88f94825bdc41857e3d3",
+        "startedAt": "2026-12-23T12:46:19.604574614Z",
+        "restartCount": 0
+      },
+      {
+        "id": "92bb917e59bfdb87b853d777503bae5b02bcda77ba96df92d24b8e1cdc84dbf4",
+        "startedAt": "2026-12-23T12:46:22.325865005Z",
+        "restartCount": 0
+      }
+    ],
+    [
+      {
+        "id": "2082439071e33554b9a9f77ce2ccce80360e4456764b88f94825bdc41857e3d3",
+        "startedAt": "2026-12-23T12:46:19.604574614Z",
+        "restartCount": 0
+      },
+      {
+        "id": "92bb917e59bfdb87b853d777503bae5b02bcda77ba96df92d24b8e1cdc84dbf4",
+        "startedAt": "2026-12-23T12:46:22.325865005Z",
+        "restartCount": 0
+      }
+    ]
+  ],
+  "logs": ["fixture.ready", "fixture.ready", "fixture.ready"],
+  "crossNetwork": [
+    {
+      "reachable": false,
+      "socketPresent": false
+    },
+    {
+      "reachable": false,
+      "socketPresent": false
+    }
+  ],
+  "linuxBoundary": {
+    "resourceNames": {
+      "management": "ddm002-0d45ea74d2e12b04-management",
+      "apiNet": "ddm002-0d45ea74d2e12b04-api",
+      "volume": "ddm002-0d45ea74d2e12b04-sentinel-pgdata"
+    },
+    "management": {
+      "targets": [
+        {
+          "host": "172.28.0.2",
+          "port": 5432
+        },
+        {
+          "host": "172.28.0.3",
+          "port": 9090
+        }
+      ],
+      "positive": {
+        "tcp": [true, true],
+        "uid": 1000,
+        "gid": 1000,
+        "groups": [1000],
+        "socket": false,
+        "docker": false,
+        "platformFile": false,
+        "platformEnv": false,
+        "capEff": "0000000000000000",
+        "noNewPrivs": "1"
+      },
+      "negatives": [
+        {
+          "id": "01f9c3ceaa279d255afe783d3a0b5ac3311f9695efdb21ed9de7c734bdb5d0ff",
+          "probe": {
+            "tcp": [false, false],
+            "uid": 1000,
+            "gid": 1000,
+            "groups": [1000],
+            "socket": false,
+            "docker": false,
+            "platformFile": false,
+            "platformEnv": false,
+            "capEff": "0000000000000000",
+            "noNewPrivs": "1"
+          },
+          "actual": {
+            "id": "01f9c3ceaa279d255afe783d3a0b5ac3311f9695efdb21ed9de7c734bdb5d0ff",
+            "name": "/ddm002-0d45ea74d2e12b04-api-probe",
+            "image": "sha256:4a4884e8a44826194dff92ba316264f392056cbe243dcc9fd3551e71cea02b90",
+            "labels": {
+              "io.deploydock.poc.role": "api-probe",
+              "io.deploydock.poc.run": "0d45ea74d2e12b04"
+            },
+            "state": "running",
+            "exitCode": 0,
+            "health": "none",
+            "user": "1000:1000",
+            "privileged": false,
+            "caps": ["ALL"],
+            "security": ["no-new-privileges"],
+            "networkMode": "ddm002-0d45ea74d2e12b04-api",
+            "ports": {},
+            "mounts": [],
+            "networks": {
+              "ddm002-0d45ea74d2e12b04-api": {
+                "IPAddress": "172.29.0.2",
+                "NetworkID": "5afa605b8fda10ba408e7734225065c71c4b86d808ac97ebca45ecd269469b4e"
+              }
+            }
+          }
+        },
+        {
+          "id": "0ceaa6bb32547c5e224da25ad4e2d3900148bb56317cf2c07df612018065df4d",
+          "probe": {
+            "tcp": [false, false],
+            "uid": 1000,
+            "gid": 1000,
+            "groups": [1000],
+            "socket": false,
+            "docker": false,
+            "platformFile": false,
+            "platformEnv": false,
+            "capEff": "0000000000000000",
+            "noNewPrivs": "0"
+          },
+          "actual": {
+            "id": "0ceaa6bb32547c5e224da25ad4e2d3900148bb56317cf2c07df612018065df4d",
+            "name": "/ddm002-0d45ea74d2e12b04-a-app-1",
+            "image": "sha256:d271392300dd384046b41ccf85558a4b9f07384e5a88a8d1c6050dd1d57cb2de",
+            "labels": {
+              "com.docker.compose.config-hash": "d7b7ec985791a8bfde8a78f59f7de711bdb577daf63146a33d9c1eec601f07f4",
+              "com.docker.compose.container-number": "1",
+              "com.docker.compose.depends_on": "db:service_healthy:false",
+              "com.docker.compose.image": "sha256:d271392300dd384046b41ccf85558a4b9f07384e5a88a8d1c6050dd1d57cb2de",
+              "com.docker.compose.oneoff": "False",
+              "com.docker.compose.project": "ddm002-0d45ea74d2e12b04-a",
+              "com.docker.compose.project.config_files": "<RUNROOT>/ddm002-0d45ea74d2e12b04-a/controlled.json",
+              "com.docker.compose.project.environment_file": "<RUNROOT>/ddm002-0d45ea74d2e12b04-a/empty.env",
+              "com.docker.compose.project.working_dir": "<RUNROOT>/ddm002-0d45ea74d2e12b04-a",
+              "com.docker.compose.service": "app",
+              "com.docker.compose.version": "2.40.3",
+              "io.deploydock.poc.run": "0d45ea74d2e12b04"
+            },
+            "state": "running",
+            "exitCode": 0,
+            "health": "healthy",
+            "user": "node",
+            "privileged": false,
+            "caps": null,
+            "security": null,
+            "networkMode": "ddm002-0d45ea74d2e12b04-a_default",
+            "ports": {},
+            "mounts": [],
+            "networks": {
+              "ddm002-0d45ea74d2e12b04-a_default": {
+                "IPAddress": "172.26.0.3",
+                "NetworkID": "759ec85ea7d9a5aa7828c0f862921116f6773f918015a955db8d6dbe3622f3d2"
+              }
+            }
+          }
+        },
+        {
+          "id": "92bb917e59bfdb87b853d777503bae5b02bcda77ba96df92d24b8e1cdc84dbf4",
+          "probe": {
+            "tcp": [false, false],
+            "uid": 1000,
+            "gid": 1000,
+            "groups": [1000],
+            "socket": false,
+            "docker": false,
+            "platformFile": false,
+            "platformEnv": false,
+            "capEff": "0000000000000000",
+            "noNewPrivs": "0"
+          },
+          "actual": {
+            "id": "92bb917e59bfdb87b853d777503bae5b02bcda77ba96df92d24b8e1cdc84dbf4",
+            "name": "/ddm002-0d45ea74d2e12b04-b-app-1",
+            "image": "sha256:af127fb4ae505708bed0946cae5f6afbd3f523b4d999159d42641d8399a57b6a",
+            "labels": {
+              "com.docker.compose.config-hash": "d7b7ec985791a8bfde8a78f59f7de711bdb577daf63146a33d9c1eec601f07f4",
+              "com.docker.compose.container-number": "1",
+              "com.docker.compose.depends_on": "db:service_healthy:false",
+              "com.docker.compose.image": "sha256:af127fb4ae505708bed0946cae5f6afbd3f523b4d999159d42641d8399a57b6a",
+              "com.docker.compose.oneoff": "False",
+              "com.docker.compose.project": "ddm002-0d45ea74d2e12b04-b",
+              "com.docker.compose.project.config_files": "<RUNROOT>/ddm002-0d45ea74d2e12b04-b/controlled.json",
+              "com.docker.compose.project.environment_file": "<RUNROOT>/ddm002-0d45ea74d2e12b04-b/empty.env",
+              "com.docker.compose.project.working_dir": "<RUNROOT>/ddm002-0d45ea74d2e12b04-b",
+              "com.docker.compose.service": "app",
+              "com.docker.compose.version": "2.40.3",
+              "io.deploydock.poc.run": "0d45ea74d2e12b04"
+            },
+            "state": "running",
+            "exitCode": 0,
+            "health": "healthy",
+            "user": "node",
+            "privileged": false,
+            "caps": null,
+            "security": null,
+            "networkMode": "ddm002-0d45ea74d2e12b04-b_default",
+            "ports": {},
+            "mounts": [],
+            "networks": {
+              "ddm002-0d45ea74d2e12b04-b_default": {
+                "IPAddress": "172.27.0.3",
+                "NetworkID": "116d1fa95ebcd597950338c18dc5d865fbb4fd92f33bbe5bd5325ef542b8ae87"
+              }
+            }
+          }
+        }
+      ],
+      "pg": {
+        "id": "1655596dbf80fc200727acc10254d59a72500caebc74420fffb8d75605415c85",
+        "name": "/ddm002-0d45ea74d2e12b04-sentinel-pg",
+        "image": "sha256:b05ed042e6779f57c6a9b67eb475035c254a7ac8b6dfb1280491aa5bd83da3b8",
+        "labels": {
+          "io.deploydock.poc.role": "sentinel-pg",
+          "io.deploydock.poc.run": "0d45ea74d2e12b04"
+        },
+        "state": "running",
+        "exitCode": 0,
+        "health": "healthy",
+        "user": "",
+        "privileged": false,
+        "caps": null,
+        "security": null,
+        "networkMode": "ddm002-0d45ea74d2e12b04-management",
+        "ports": {},
+        "mounts": [
+          {
+            "Type": "volume",
+            "Source": "/var/lib/docker/volumes/ddm002-0d45ea74d2e12b04-sentinel-pgdata/_data",
+            "Destination": "/var/lib/postgresql/data",
+            "RW": true,
+            "Name": "ddm002-0d45ea74d2e12b04-sentinel-pgdata"
+          }
+        ],
+        "networks": {
+          "ddm002-0d45ea74d2e12b04-management": {
+            "IPAddress": "172.28.0.2",
+            "NetworkID": "9342c9d1a6fc0caf9e6980b51c4814c07d7dd8a9549a03a7da995477b9a40585"
+          }
+        }
+      },
+      "admin": {
+        "id": "bac2a5fabf4172b9ec02a6fabcc41c038b9ecbd741bd12c213094ba03d604fae",
+        "name": "/ddm002-0d45ea74d2e12b04-sentinel-admin",
+        "image": "sha256:4a4884e8a44826194dff92ba316264f392056cbe243dcc9fd3551e71cea02b90",
+        "labels": {
+          "io.deploydock.poc.role": "sentinel-admin",
+          "io.deploydock.poc.run": "0d45ea74d2e12b04"
+        },
+        "state": "running",
+        "exitCode": 0,
+        "health": "none",
+        "user": "1000:1000",
+        "privileged": false,
+        "caps": ["ALL"],
+        "security": ["no-new-privileges"],
+        "networkMode": "ddm002-0d45ea74d2e12b04-management",
+        "ports": {},
+        "mounts": [],
+        "networks": {
+          "ddm002-0d45ea74d2e12b04-management": {
+            "IPAddress": "172.28.0.3",
+            "NetworkID": "9342c9d1a6fc0caf9e6980b51c4814c07d7dd8a9549a03a7da995477b9a40585"
+          }
+        }
+      }
+    },
+    "mapping": {
+      "hostPath": "<RUNROOT>/mapping.fixture",
+      "workerPath": "<RUNROOT>/mapping.fixture",
+      "probePath": "/probe",
+      "mapping": {
+        "value": "mapping:0d45ea74d2e12b04",
+        "uid": 1000,
+        "gid": 1000,
+        "mode": 384,
+        "writeCode": "EROFS"
+      },
+      "denied": {
+        "code": "EACCES",
+        "uid": 2000
+      },
+      "directory": {
+        "uid": 1000,
+        "gid": 1000,
+        "mode": 448
+      },
+      "actual": {
+        "id": "e4ae023448c6d671668db306a303623a1fcb2c24949c7f996b806c01f3bf4592",
+        "name": "/ddm002-0d45ea74d2e12b04-bind-probe",
+        "image": "sha256:4a4884e8a44826194dff92ba316264f392056cbe243dcc9fd3551e71cea02b90",
+        "labels": {
+          "io.deploydock.poc.role": "bind-probe",
+          "io.deploydock.poc.run": "0d45ea74d2e12b04"
+        },
+        "state": "running",
+        "exitCode": 0,
+        "health": "none",
+        "user": "1000:1000",
+        "privileged": false,
+        "caps": ["ALL"],
+        "security": ["no-new-privileges"],
+        "networkMode": "none",
+        "ports": {},
+        "mounts": [
+          {
+            "Type": "bind",
+            "Source": "<RUNROOT>/mapping.fixture",
+            "Destination": "/probe",
+            "RW": false
+          }
+        ],
+        "networks": {
+          "none": {
+            "IPAddress": "",
+            "NetworkID": "22b3d5b291c9a94a6c4c445903e4d61b489c6f65cba98fe69af6955a91557277"
+          }
+        }
+      }
+    },
+    "pgPermissions": [
+      {
+        "id": "1655596dbf80fc200727acc10254d59a72500caebc74420fffb8d75605415c85",
+        "owner": "999:999:700",
+        "processUid": "999\t999\t999\t999"
+      },
+      {
+        "id": "2e976de426947279b57cb0f714d3f6a4e15f5848272dec17390c9058c173bd06",
+        "owner": "999:999:700",
+        "processUid": "999\t999\t999\t999"
+      },
+      {
+        "id": "2082439071e33554b9a9f77ce2ccce80360e4456764b88f94825bdc41857e3d3",
+        "owner": "999:999:700",
+        "processUid": "999\t999\t999\t999"
+      }
+    ],
+    "worker": {
+      "uid": 1000,
+      "gid": 1000,
+      "groups": [111, 1000],
+      "actual": {
+        "id": "aa09e2733e1e1ea885a88efa0bdc3ab8d6c2d53f6fafe6a07df05ecdf3acd1ec",
+        "name": "/ddm002-0d45ea74d2e12b04-worker",
+        "image": "sha256:26392973a1c441ffa1e6f114a50f26eb3211b6eb0d7284e69bad3ae39a351d9d",
+        "labels": {
+          "io.deploydock.poc.role": "worker",
+          "io.deploydock.poc.run": "0d45ea74d2e12b04"
+        },
+        "state": "running",
+        "exitCode": 0,
+        "health": "none",
+        "user": "1000:1000",
+        "privileged": false,
+        "caps": ["ALL"],
+        "security": ["no-new-privileges"],
+        "networkMode": "none",
+        "ports": {},
+        "mounts": [
+          {
+            "Type": "bind",
+            "Source": "/var/run/docker.sock",
+            "Destination": "/var/run/docker.sock",
+            "RW": true
+          },
+          {
+            "Type": "bind",
+            "Source": "<RUNROOT>",
+            "Destination": "<RUNROOT>",
+            "RW": true
+          }
+        ],
+        "networks": {
+          "none": {
+            "IPAddress": "",
+            "NetworkID": "22b3d5b291c9a94a6c4c445903e4d61b489c6f65cba98fe69af6955a91557277"
+          }
+        }
+      }
+    },
+    "images": [
+      {
+        "id": "sha256:4a4884e8a44826194dff92ba316264f392056cbe243dcc9fd3551e71cea02b90",
+        "arch": "arm64",
+        "os": "linux",
+        "digests": [
+          "node@sha256:4a4884e8a44826194dff92ba316264f392056cbe243dcc9fd3551e71cea02b90"
+        ]
+      },
+      {
+        "id": "sha256:b05ed042e6779f57c6a9b67eb475035c254a7ac8b6dfb1280491aa5bd83da3b8",
+        "arch": "arm64",
+        "os": "linux",
+        "digests": [
+          "postgres@sha256:b05ed042e6779f57c6a9b67eb475035c254a7ac8b6dfb1280491aa5bd83da3b8"
+        ]
+      },
+      {
+        "id": "sha256:d271392300dd384046b41ccf85558a4b9f07384e5a88a8d1c6050dd1d57cb2de",
+        "arch": "arm64",
+        "os": "linux",
+        "digests": [
+          "ddm002-0d45ea74d2e12b04-a-app@sha256:d271392300dd384046b41ccf85558a4b9f07384e5a88a8d1c6050dd1d57cb2de"
+        ]
+      },
+      {
+        "id": "sha256:af127fb4ae505708bed0946cae5f6afbd3f523b4d999159d42641d8399a57b6a",
+        "arch": "arm64",
+        "os": "linux",
+        "digests": [
+          "ddm002-0d45ea74d2e12b04-b-app@sha256:af127fb4ae505708bed0946cae5f6afbd3f523b4d999159d42641d8399a57b6a"
+        ]
+      }
+    ],
+    "stopped": [
+      {
+        "id": "1655596dbf80fc200727acc10254d59a72500caebc74420fffb8d75605415c85",
+        "name": "/ddm002-0d45ea74d2e12b04-sentinel-pg",
+        "image": "sha256:b05ed042e6779f57c6a9b67eb475035c254a7ac8b6dfb1280491aa5bd83da3b8",
+        "labels": {
+          "io.deploydock.poc.role": "sentinel-pg",
+          "io.deploydock.poc.run": "0d45ea74d2e12b04"
+        },
+        "state": "exited",
+        "exitCode": 0,
+        "health": "unhealthy",
+        "user": "",
+        "privileged": false,
+        "caps": null,
+        "security": null,
+        "networkMode": "ddm002-0d45ea74d2e12b04-management",
+        "ports": {},
+        "mounts": [
+          {
+            "Type": "volume",
+            "Source": "/var/lib/docker/volumes/ddm002-0d45ea74d2e12b04-sentinel-pgdata/_data",
+            "Destination": "/var/lib/postgresql/data",
+            "RW": true,
+            "Name": "ddm002-0d45ea74d2e12b04-sentinel-pgdata"
+          }
+        ],
+        "networks": {
+          "ddm002-0d45ea74d2e12b04-management": {
+            "IPAddress": "",
+            "NetworkID": "9342c9d1a6fc0caf9e6980b51c4814c07d7dd8a9549a03a7da995477b9a40585"
+          }
+        }
+      },
+      {
+        "id": "bac2a5fabf4172b9ec02a6fabcc41c038b9ecbd741bd12c213094ba03d604fae",
+        "name": "/ddm002-0d45ea74d2e12b04-sentinel-admin",
+        "image": "sha256:4a4884e8a44826194dff92ba316264f392056cbe243dcc9fd3551e71cea02b90",
+        "labels": {
+          "io.deploydock.poc.role": "sentinel-admin",
+          "io.deploydock.poc.run": "0d45ea74d2e12b04"
+        },
+        "state": "exited",
+        "exitCode": 0,
+        "health": "none",
+        "user": "1000:1000",
+        "privileged": false,
+        "caps": ["ALL"],
+        "security": ["no-new-privileges"],
+        "networkMode": "ddm002-0d45ea74d2e12b04-management",
+        "ports": {},
+        "mounts": [],
+        "networks": {
+          "ddm002-0d45ea74d2e12b04-management": {
+            "IPAddress": "",
+            "NetworkID": "9342c9d1a6fc0caf9e6980b51c4814c07d7dd8a9549a03a7da995477b9a40585"
+          }
+        }
+      },
+      {
+        "id": "01f9c3ceaa279d255afe783d3a0b5ac3311f9695efdb21ed9de7c734bdb5d0ff",
+        "name": "/ddm002-0d45ea74d2e12b04-api-probe",
+        "image": "sha256:4a4884e8a44826194dff92ba316264f392056cbe243dcc9fd3551e71cea02b90",
+        "labels": {
+          "io.deploydock.poc.role": "api-probe",
+          "io.deploydock.poc.run": "0d45ea74d2e12b04"
+        },
+        "state": "exited",
+        "exitCode": 0,
+        "health": "none",
+        "user": "1000:1000",
+        "privileged": false,
+        "caps": ["ALL"],
+        "security": ["no-new-privileges"],
+        "networkMode": "ddm002-0d45ea74d2e12b04-api",
+        "ports": {},
+        "mounts": [],
+        "networks": {
+          "ddm002-0d45ea74d2e12b04-api": {
+            "IPAddress": "",
+            "NetworkID": "5afa605b8fda10ba408e7734225065c71c4b86d808ac97ebca45ecd269469b4e"
+          }
+        }
+      },
+      {
+        "id": "e4ae023448c6d671668db306a303623a1fcb2c24949c7f996b806c01f3bf4592",
+        "name": "/ddm002-0d45ea74d2e12b04-bind-probe",
+        "image": "sha256:4a4884e8a44826194dff92ba316264f392056cbe243dcc9fd3551e71cea02b90",
+        "labels": {
+          "io.deploydock.poc.role": "bind-probe",
+          "io.deploydock.poc.run": "0d45ea74d2e12b04"
+        },
+        "state": "exited",
+        "exitCode": 0,
+        "health": "none",
+        "user": "1000:1000",
+        "privileged": false,
+        "caps": ["ALL"],
+        "security": ["no-new-privileges"],
+        "networkMode": "none",
+        "ports": {},
+        "mounts": [
+          {
+            "Type": "bind",
+            "Source": "<RUNROOT>/mapping.fixture",
+            "Destination": "/probe",
+            "RW": false
+          }
+        ],
+        "networks": {
+          "none": {
+            "IPAddress": "",
+            "NetworkID": "22b3d5b291c9a94a6c4c445903e4d61b489c6f65cba98fe69af6955a91557277"
+          }
+        }
+      }
+    ]
+  },
+  "stopped": [
+    {
+      "containers": [
+        {
+          "id": "0ceaa6bb32547c5e224da25ad4e2d3900148bb56317cf2c07df612018065df4d",
+          "name": "/ddm002-0d45ea74d2e12b04-a-app-1",
+          "project": "ddm002-0d45ea74d2e12b04-a",
+          "run": "0d45ea74d2e12b04",
+          "service": "app",
+          "state": "exited",
+          "health": "unhealthy",
+          "startedAt": "2026-12-23T12:46:37.106104753Z",
+          "restartCount": 0,
+          "image": "sha256:d271392300dd384046b41ccf85558a4b9f07384e5a88a8d1c6050dd1d57cb2de",
+          "networks": {
+            "ddm002-0d45ea74d2e12b04-a_default": {
+              "NetworkID": "759ec85ea7d9a5aa7828c0f862921116f6773f918015a955db8d6dbe3622f3d2",
+              "IPAddress": ""
+            }
+          },
+          "mounts": [],
+          "privileged": false,
+          "ports": {}
+        },
+        {
+          "id": "2e976de426947279b57cb0f714d3f6a4e15f5848272dec17390c9058c173bd06",
+          "name": "/ddm002-0d45ea74d2e12b04-a-db-1",
+          "project": "ddm002-0d45ea74d2e12b04-a",
+          "run": "0d45ea74d2e12b04",
+          "service": "db",
+          "state": "exited",
+          "health": "unhealthy",
+          "startedAt": "2026-12-23T12:46:34.362026242Z",
+          "restartCount": 0,
+          "image": "sha256:b05ed042e6779f57c6a9b67eb475035c254a7ac8b6dfb1280491aa5bd83da3b8",
+          "networks": {
+            "ddm002-0d45ea74d2e12b04-a_default": {
+              "NetworkID": "759ec85ea7d9a5aa7828c0f862921116f6773f918015a955db8d6dbe3622f3d2",
+              "IPAddress": ""
+            }
+          },
+          "mounts": [
+            {
+              "Type": "volume",
+              "Name": "ddm002-0d45ea74d2e12b04-a_pgdata",
+              "Destination": "/var/lib/postgresql/data"
+            }
+          ],
+          "privileged": false,
+          "ports": {}
+        }
+      ],
+      "network": {
+        "id": "759ec85ea7d9a5aa7828c0f862921116f6773f918015a955db8d6dbe3622f3d2",
+        "name": "ddm002-0d45ea74d2e12b04-a_default",
+        "labels": {
+          "com.docker.compose.config-hash": "6e6c5f7e2a81b220738e3ffd94969ab1d0e50495e92f909e47640e354cafe509",
+          "com.docker.compose.network": "default",
+          "com.docker.compose.project": "ddm002-0d45ea74d2e12b04-a",
+          "com.docker.compose.version": "2.40.3",
+          "io.deploydock.poc.run": "0d45ea74d2e12b04"
+        }
+      },
+      "volume": {
+        "name": "ddm002-0d45ea74d2e12b04-a_pgdata",
+        "labels": {
+          "com.docker.compose.config-hash": "785d2ce36709cdded4c866557226e617a71c9b81fea6a54d4ba3745fb0612122",
+          "com.docker.compose.project": "ddm002-0d45ea74d2e12b04-a",
+          "com.docker.compose.version": "2.40.3",
+          "com.docker.compose.volume": "pgdata",
+          "io.deploydock.poc.run": "0d45ea74d2e12b04"
+        },
+        "created": "2026-12-23T20:46:11+08:00",
+        "driver": "local",
+        "options": null
+      }
+    },
+    {
+      "containers": [
+        {
+          "id": "2082439071e33554b9a9f77ce2ccce80360e4456764b88f94825bdc41857e3d3",
+          "name": "/ddm002-0d45ea74d2e12b04-b-db-1",
+          "project": "ddm002-0d45ea74d2e12b04-b",
+          "run": "0d45ea74d2e12b04",
+          "service": "db",
+          "state": "exited",
+          "health": "unhealthy",
+          "startedAt": "2026-12-23T12:46:19.604574614Z",
+          "restartCount": 0,
+          "image": "sha256:b05ed042e6779f57c6a9b67eb475035c254a7ac8b6dfb1280491aa5bd83da3b8",
+          "networks": {
+            "ddm002-0d45ea74d2e12b04-b_default": {
+              "NetworkID": "116d1fa95ebcd597950338c18dc5d865fbb4fd92f33bbe5bd5325ef542b8ae87",
+              "IPAddress": ""
+            }
+          },
+          "mounts": [
+            {
+              "Type": "volume",
+              "Name": "ddm002-0d45ea74d2e12b04-b_pgdata",
+              "Destination": "/var/lib/postgresql/data"
+            }
+          ],
+          "privileged": false,
+          "ports": {}
+        },
+        {
+          "id": "92bb917e59bfdb87b853d777503bae5b02bcda77ba96df92d24b8e1cdc84dbf4",
+          "name": "/ddm002-0d45ea74d2e12b04-b-app-1",
+          "project": "ddm002-0d45ea74d2e12b04-b",
+          "run": "0d45ea74d2e12b04",
+          "service": "app",
+          "state": "exited",
+          "health": "unhealthy",
+          "startedAt": "2026-12-23T12:46:22.325865005Z",
+          "restartCount": 0,
+          "image": "sha256:af127fb4ae505708bed0946cae5f6afbd3f523b4d999159d42641d8399a57b6a",
+          "networks": {
+            "ddm002-0d45ea74d2e12b04-b_default": {
+              "NetworkID": "116d1fa95ebcd597950338c18dc5d865fbb4fd92f33bbe5bd5325ef542b8ae87",
+              "IPAddress": ""
+            }
+          },
+          "mounts": [],
+          "privileged": false,
+          "ports": {}
+        }
+      ],
+      "network": {
+        "id": "116d1fa95ebcd597950338c18dc5d865fbb4fd92f33bbe5bd5325ef542b8ae87",
+        "name": "ddm002-0d45ea74d2e12b04-b_default",
+        "labels": {
+          "com.docker.compose.config-hash": "d0f23df5172e8147e5a99a66e237b5e9e289c57b565ff5cb7633b09e5c708af4",
+          "com.docker.compose.network": "default",
+          "com.docker.compose.project": "ddm002-0d45ea74d2e12b04-b",
+          "com.docker.compose.version": "2.40.3",
+          "io.deploydock.poc.run": "0d45ea74d2e12b04"
+        }
+      },
+      "volume": {
+        "name": "ddm002-0d45ea74d2e12b04-b_pgdata",
+        "labels": {
+          "com.docker.compose.config-hash": "8b97c259b0e1d80bea61612a3ac5e835f59949248a4466f68a065a5cfe287c50",
+          "com.docker.compose.project": "ddm002-0d45ea74d2e12b04-b",
+          "com.docker.compose.version": "2.40.3",
+          "com.docker.compose.volume": "pgdata",
+          "io.deploydock.poc.run": "0d45ea74d2e12b04"
+        },
+        "created": "2026-12-23T20:46:18+08:00",
+        "driver": "local",
+        "options": null
+      }
+    }
+  ],
+  "commandSummary": {
+    "count": 444,
+    "allCompletedExitZero": true,
+    "composeOperations": [
+      {
+        "args": [
+          "compose",
+          "--project-name",
+          "ddm002-0d45ea74d2e12b04-a",
+          "--project-directory",
+          "<RUNROOT>/ddm002-0d45ea74d2e12b04-a",
+          "--env-file",
+          "<RUNROOT>/ddm002-0d45ea74d2e12b04-a/empty.env",
+          "-f",
+          "<RUNROOT>/ddm002-0d45ea74d2e12b04-a/controlled.json",
+          "up",
+          "-d",
+          "--build",
+          "--wait",
+          "--wait-timeout",
+          "90"
+        ],
+        "code": 0,
+        "signal": null,
+        "outcome": "completed",
+        "reason": "EXIT"
+      },
+      {
+        "args": [
+          "compose",
+          "--project-name",
+          "ddm002-0d45ea74d2e12b04-b",
+          "--project-directory",
+          "<RUNROOT>/ddm002-0d45ea74d2e12b04-b",
+          "--env-file",
+          "<RUNROOT>/ddm002-0d45ea74d2e12b04-b/empty.env",
+          "-f",
+          "<RUNROOT>/ddm002-0d45ea74d2e12b04-b/controlled.json",
+          "up",
+          "-d",
+          "--build",
+          "--wait",
+          "--wait-timeout",
+          "90"
+        ],
+        "code": 0,
+        "signal": null,
+        "outcome": "completed",
+        "reason": "EXIT"
+      },
+      {
+        "args": [
+          "compose",
+          "--project-name",
+          "ddm002-0d45ea74d2e12b04-a",
+          "--project-directory",
+          "<RUNROOT>/ddm002-0d45ea74d2e12b04-a",
+          "--env-file",
+          "<RUNROOT>/ddm002-0d45ea74d2e12b04-a/empty.env",
+          "-f",
+          "<RUNROOT>/ddm002-0d45ea74d2e12b04-a/controlled.json",
+          "restart"
+        ],
+        "code": 0,
+        "signal": null,
+        "outcome": "completed",
+        "reason": "EXIT"
+      },
+      {
+        "args": [
+          "compose",
+          "--project-name",
+          "ddm002-0d45ea74d2e12b04-a",
+          "--project-directory",
+          "<RUNROOT>/ddm002-0d45ea74d2e12b04-a",
+          "--env-file",
+          "<RUNROOT>/ddm002-0d45ea74d2e12b04-a/empty.env",
+          "-f",
+          "<RUNROOT>/ddm002-0d45ea74d2e12b04-a/controlled.json",
+          "stop"
+        ],
+        "code": 0,
+        "signal": null,
+        "outcome": "completed",
+        "reason": "EXIT"
+      },
+      {
+        "args": [
+          "compose",
+          "--project-name",
+          "ddm002-0d45ea74d2e12b04-a",
+          "--project-directory",
+          "<RUNROOT>/ddm002-0d45ea74d2e12b04-a",
+          "--env-file",
+          "<RUNROOT>/ddm002-0d45ea74d2e12b04-a/empty.env",
+          "-f",
+          "<RUNROOT>/ddm002-0d45ea74d2e12b04-a/controlled.json",
+          "start"
+        ],
+        "code": 0,
+        "signal": null,
+        "outcome": "completed",
+        "reason": "EXIT"
+      },
+      {
+        "args": [
+          "compose",
+          "--project-name",
+          "ddm002-0d45ea74d2e12b04-a",
+          "--project-directory",
+          "<RUNROOT>/ddm002-0d45ea74d2e12b04-a",
+          "--env-file",
+          "<RUNROOT>/ddm002-0d45ea74d2e12b04-a/empty.env",
+          "-f",
+          "<RUNROOT>/ddm002-0d45ea74d2e12b04-a/controlled.json",
+          "stop"
+        ],
+        "code": 0,
+        "signal": null,
+        "outcome": "completed",
+        "reason": "EXIT"
+      },
+      {
+        "args": [
+          "compose",
+          "--project-name",
+          "ddm002-0d45ea74d2e12b04-b",
+          "--project-directory",
+          "<RUNROOT>/ddm002-0d45ea74d2e12b04-b",
+          "--env-file",
+          "<RUNROOT>/ddm002-0d45ea74d2e12b04-b/empty.env",
+          "-f",
+          "<RUNROOT>/ddm002-0d45ea74d2e12b04-b/controlled.json",
+          "stop"
+        ],
+        "code": 0,
+        "signal": null,
+        "outcome": "completed",
+        "reason": "EXIT"
+      }
+    ]
+  },
+  "finalHostSecurity": [
+    {
+      "id": "e4ae023448c6d671668db306a303623a1fcb2c24949c7f996b806c01f3bf4592",
+      "name": "/ddm002-0d45ea74d2e12b04-bind-probe",
+      "state": "exited",
+      "exitCode": 0,
+      "labels": {
+        "io.deploydock.poc.role": "bind-probe",
+        "io.deploydock.poc.run": "0d45ea74d2e12b04"
+      },
+      "user": "1000:1000",
+      "privileged": false,
+      "readonlyRoot": true,
+      "capDrop": ["ALL"],
+      "securityOpt": ["no-new-privileges"],
+      "groupAdd": null,
+      "tmpfs": null,
+      "memory": 134217728,
+      "pidsLimit": 64,
+      "ports": {}
+    },
+    {
+      "id": "01f9c3ceaa279d255afe783d3a0b5ac3311f9695efdb21ed9de7c734bdb5d0ff",
+      "name": "/ddm002-0d45ea74d2e12b04-api-probe",
+      "state": "exited",
+      "exitCode": 0,
+      "labels": {
+        "io.deploydock.poc.role": "api-probe",
+        "io.deploydock.poc.run": "0d45ea74d2e12b04"
+      },
+      "user": "1000:1000",
+      "privileged": false,
+      "readonlyRoot": true,
+      "capDrop": ["ALL"],
+      "securityOpt": ["no-new-privileges"],
+      "groupAdd": null,
+      "tmpfs": null,
+      "memory": 134217728,
+      "pidsLimit": 64,
+      "ports": {}
+    },
+    {
+      "id": "bac2a5fabf4172b9ec02a6fabcc41c038b9ecbd741bd12c213094ba03d604fae",
+      "name": "/ddm002-0d45ea74d2e12b04-sentinel-admin",
+      "state": "exited",
+      "exitCode": 0,
+      "labels": {
+        "io.deploydock.poc.role": "sentinel-admin",
+        "io.deploydock.poc.run": "0d45ea74d2e12b04"
+      },
+      "user": "1000:1000",
+      "privileged": false,
+      "readonlyRoot": true,
+      "capDrop": ["ALL"],
+      "securityOpt": ["no-new-privileges"],
+      "groupAdd": null,
+      "tmpfs": null,
+      "memory": 134217728,
+      "pidsLimit": 64,
+      "ports": {}
+    },
+    {
+      "id": "1655596dbf80fc200727acc10254d59a72500caebc74420fffb8d75605415c85",
+      "name": "/ddm002-0d45ea74d2e12b04-sentinel-pg",
+      "state": "exited",
+      "exitCode": 0,
+      "labels": {
+        "io.deploydock.poc.role": "sentinel-pg",
+        "io.deploydock.poc.run": "0d45ea74d2e12b04"
+      },
+      "user": "",
+      "privileged": false,
+      "readonlyRoot": false,
+      "capDrop": null,
+      "securityOpt": null,
+      "groupAdd": null,
+      "tmpfs": null,
+      "memory": 268435456,
+      "pidsLimit": null,
+      "ports": {}
+    },
+    {
+      "id": "92bb917e59bfdb87b853d777503bae5b02bcda77ba96df92d24b8e1cdc84dbf4",
+      "name": "/ddm002-0d45ea74d2e12b04-b-app-1",
+      "state": "exited",
+      "exitCode": 0,
+      "labels": {
+        "com.docker.compose.config-hash": "d7b7ec985791a8bfde8a78f59f7de711bdb577daf63146a33d9c1eec601f07f4",
+        "com.docker.compose.container-number": "1",
+        "com.docker.compose.depends_on": "db:service_healthy:false",
+        "com.docker.compose.image": "sha256:af127fb4ae505708bed0946cae5f6afbd3f523b4d999159d42641d8399a57b6a",
+        "com.docker.compose.oneoff": "False",
+        "com.docker.compose.project": "ddm002-0d45ea74d2e12b04-b",
+        "com.docker.compose.project.config_files": "/home/ubuntu/deploydock-m0-02/run-0d45ea74d2e12b04/work/ddm002-0d45ea74d2e12b04-b/controlled.json",
+        "com.docker.compose.project.environment_file": "/home/ubuntu/deploydock-m0-02/run-0d45ea74d2e12b04/work/ddm002-0d45ea74d2e12b04-b/empty.env",
+        "com.docker.compose.project.working_dir": "/home/ubuntu/deploydock-m0-02/run-0d45ea74d2e12b04/work/ddm002-0d45ea74d2e12b04-b",
+        "com.docker.compose.service": "app",
+        "com.docker.compose.version": "2.40.3",
+        "io.deploydock.poc.run": "0d45ea74d2e12b04"
+      },
+      "user": "node",
+      "privileged": false,
+      "readonlyRoot": false,
+      "capDrop": null,
+      "securityOpt": null,
+      "groupAdd": null,
+      "tmpfs": null,
+      "memory": 0,
+      "pidsLimit": null,
+      "ports": {}
+    },
+    {
+      "id": "2082439071e33554b9a9f77ce2ccce80360e4456764b88f94825bdc41857e3d3",
+      "name": "/ddm002-0d45ea74d2e12b04-b-db-1",
+      "state": "exited",
+      "exitCode": 0,
+      "labels": {
+        "com.docker.compose.config-hash": "4c95b903117df93dbb66a6a4cb7445f73fd2f8ed6a5678765142adeb5a30632d",
+        "com.docker.compose.container-number": "1",
+        "com.docker.compose.depends_on": "",
+        "com.docker.compose.image": "sha256:b05ed042e6779f57c6a9b67eb475035c254a7ac8b6dfb1280491aa5bd83da3b8",
+        "com.docker.compose.oneoff": "False",
+        "com.docker.compose.project": "ddm002-0d45ea74d2e12b04-b",
+        "com.docker.compose.project.config_files": "/home/ubuntu/deploydock-m0-02/run-0d45ea74d2e12b04/work/ddm002-0d45ea74d2e12b04-b/controlled.json",
+        "com.docker.compose.project.environment_file": "/home/ubuntu/deploydock-m0-02/run-0d45ea74d2e12b04/work/ddm002-0d45ea74d2e12b04-b/empty.env",
+        "com.docker.compose.project.working_dir": "/home/ubuntu/deploydock-m0-02/run-0d45ea74d2e12b04/work/ddm002-0d45ea74d2e12b04-b",
+        "com.docker.compose.service": "db",
+        "com.docker.compose.version": "2.40.3",
+        "io.deploydock.poc.run": "0d45ea74d2e12b04"
+      },
+      "user": "",
+      "privileged": false,
+      "readonlyRoot": false,
+      "capDrop": null,
+      "securityOpt": null,
+      "groupAdd": null,
+      "tmpfs": null,
+      "memory": 0,
+      "pidsLimit": null,
+      "ports": {}
+    },
+    {
+      "id": "0ceaa6bb32547c5e224da25ad4e2d3900148bb56317cf2c07df612018065df4d",
+      "name": "/ddm002-0d45ea74d2e12b04-a-app-1",
+      "state": "exited",
+      "exitCode": 0,
+      "labels": {
+        "com.docker.compose.config-hash": "d7b7ec985791a8bfde8a78f59f7de711bdb577daf63146a33d9c1eec601f07f4",
+        "com.docker.compose.container-number": "1",
+        "com.docker.compose.depends_on": "db:service_healthy:false",
+        "com.docker.compose.image": "sha256:d271392300dd384046b41ccf85558a4b9f07384e5a88a8d1c6050dd1d57cb2de",
+        "com.docker.compose.oneoff": "False",
+        "com.docker.compose.project": "ddm002-0d45ea74d2e12b04-a",
+        "com.docker.compose.project.config_files": "/home/ubuntu/deploydock-m0-02/run-0d45ea74d2e12b04/work/ddm002-0d45ea74d2e12b04-a/controlled.json",
+        "com.docker.compose.project.environment_file": "/home/ubuntu/deploydock-m0-02/run-0d45ea74d2e12b04/work/ddm002-0d45ea74d2e12b04-a/empty.env",
+        "com.docker.compose.project.working_dir": "/home/ubuntu/deploydock-m0-02/run-0d45ea74d2e12b04/work/ddm002-0d45ea74d2e12b04-a",
+        "com.docker.compose.service": "app",
+        "com.docker.compose.version": "2.40.3",
+        "io.deploydock.poc.run": "0d45ea74d2e12b04"
+      },
+      "user": "node",
+      "privileged": false,
+      "readonlyRoot": false,
+      "capDrop": null,
+      "securityOpt": null,
+      "groupAdd": null,
+      "tmpfs": null,
+      "memory": 0,
+      "pidsLimit": null,
+      "ports": {}
+    },
+    {
+      "id": "2e976de426947279b57cb0f714d3f6a4e15f5848272dec17390c9058c173bd06",
+      "name": "/ddm002-0d45ea74d2e12b04-a-db-1",
+      "state": "exited",
+      "exitCode": 0,
+      "labels": {
+        "com.docker.compose.config-hash": "4c95b903117df93dbb66a6a4cb7445f73fd2f8ed6a5678765142adeb5a30632d",
+        "com.docker.compose.container-number": "1",
+        "com.docker.compose.depends_on": "",
+        "com.docker.compose.image": "sha256:b05ed042e6779f57c6a9b67eb475035c254a7ac8b6dfb1280491aa5bd83da3b8",
+        "com.docker.compose.oneoff": "False",
+        "com.docker.compose.project": "ddm002-0d45ea74d2e12b04-a",
+        "com.docker.compose.project.config_files": "/home/ubuntu/deploydock-m0-02/run-0d45ea74d2e12b04/work/ddm002-0d45ea74d2e12b04-a/controlled.json",
+        "com.docker.compose.project.environment_file": "/home/ubuntu/deploydock-m0-02/run-0d45ea74d2e12b04/work/ddm002-0d45ea74d2e12b04-a/empty.env",
+        "com.docker.compose.project.working_dir": "/home/ubuntu/deploydock-m0-02/run-0d45ea74d2e12b04/work/ddm002-0d45ea74d2e12b04-a",
+        "com.docker.compose.service": "db",
+        "com.docker.compose.version": "2.40.3",
+        "io.deploydock.poc.run": "0d45ea74d2e12b04"
+      },
+      "user": "",
+      "privileged": false,
+      "readonlyRoot": false,
+      "capDrop": null,
+      "securityOpt": null,
+      "groupAdd": null,
+      "tmpfs": null,
+      "memory": 0,
+      "pidsLimit": null,
+      "ports": {}
+    },
+    {
+      "id": "aa09e2733e1e1ea885a88efa0bdc3ab8d6c2d53f6fafe6a07df05ecdf3acd1ec",
+      "name": "/ddm002-0d45ea74d2e12b04-worker",
+      "state": "exited",
+      "exitCode": 0,
+      "labels": {
+        "io.deploydock.poc.role": "worker",
+        "io.deploydock.poc.run": "0d45ea74d2e12b04"
+      },
+      "user": "1000:1000",
+      "privileged": false,
+      "readonlyRoot": true,
+      "capDrop": ["ALL"],
+      "securityOpt": ["no-new-privileges"],
+      "groupAdd": ["111"],
+      "tmpfs": {
+        "/tmp": "rw,nosuid,nodev,noexec,size=64m"
+      },
+      "memory": 536870912,
+      "pidsLimit": 128,
+      "ports": {}
+    }
+  ],
+  "hostPermissions": {
+    "work": {
+      "uid": 1000,
+      "gid": 1000,
+      "mode": "0o700"
+    },
+    "work/evidence.json": {
+      "uid": 1000,
+      "gid": 1000,
+      "mode": "0o600"
+    },
+    "master.fixture": {
+      "uid": 0,
+      "gid": 0,
+      "mode": "0o600"
+    }
+  },
+  "unprivilegedDocker": {
+    "exit": 1,
+    "permissionDenied": true
+  },
+  "runHistory": [
+    {
+      "runId": "60af769909edb1b2",
+      "checks": [
+        {
+          "name": "raw and effective config / fresh resource namespace",
+          "status": "PASS"
+        },
+        {
+          "name": "COMMAND_FAILED",
+          "status": "FAIL"
+        }
+      ],
+      "containers": [
+        {
+          "id": "f9f4e5f3fabc7a3c9157901f17155aa455f74a93b2bb1c95ed64f8e7540faffd",
+          "name": "/ddm002-60af769909edb1b2-worker",
+          "state": "exited",
+          "exitCode": 1
+        }
+      ],
+      "resources": {
+        "network": [],
+        "volume": []
+      },
+      "ubuntuCannotReadRootFixture": true,
+      "uid2000DirectoryReadExit": 1
+    },
+    {
+      "runId": "749152e6c8b0c40e",
+      "checks": [
+        {
+          "name": "raw and effective config / fresh resource namespace",
+          "status": "PASS"
+        },
+        {
+          "name": "A/B healthy and unique containers/networks/volumes",
+          "status": "PASS"
+        },
+        {
+          "name": "A rejects B container IDs before stop",
+          "status": "PASS"
+        },
+        {
+          "name": "A restart: actual running/running",
+          "status": "PASS"
+        },
+        {
+          "name": "A stop: actual exited/exited",
+          "status": "PASS"
+        },
+        {
+          "name": "A start: actual running/running",
+          "status": "PASS"
+        },
+        {
+          "name": "A retains marker and B unchanged",
+          "status": "PASS"
+        },
+        {
+          "name": "A/B direct-IP connection blocked both ways; no app socket",
+          "status": "PASS"
+        },
+        {
+          "name": "COMMAND_FAILED",
+          "status": "FAIL"
+        }
+      ],
+      "containers": [
+        {
+          "id": "8c9a4bf5b31e69b1d5b4263e31e656a361c4d82d3e755ae83fe73efb80695e43",
+          "name": "/ddm002-749152e6c8b0c40e-sentinel-pg",
+          "state": "created",
+          "exitCode": 0
+        },
+        {
+          "id": "42124bae51b2006c9f54208d9f01cad36c98fa32c3f0312be92071b29b75849c",
+          "name": "/ddm002-749152e6c8b0c40e-b-app-1",
+          "state": "exited",
+          "exitCode": 0
+        },
+        {
+          "id": "50f449a6e0a8c2f71a9d5afe416565459c47e660e423e1a84ea8a66d7d53525c",
+          "name": "/ddm002-749152e6c8b0c40e-b-db-1",
+          "state": "exited",
+          "exitCode": 0
+        },
+        {
+          "id": "174b9ed298d201468febda341e2dce72812862f148a6f07846de0731bb47a2c0",
+          "name": "/ddm002-749152e6c8b0c40e-a-app-1",
+          "state": "exited",
+          "exitCode": 0
+        },
+        {
+          "id": "61ead4c9a74f203e5aa77b6c513e82a189d7e901a1f39fedcaee7f77983344cd",
+          "name": "/ddm002-749152e6c8b0c40e-a-db-1",
+          "state": "exited",
+          "exitCode": 0
+        },
+        {
+          "id": "066d063b2076a7a6e174b16fd717c665a20ee7ce38425acd0fa100945026310a",
+          "name": "/ddm002-749152e6c8b0c40e-worker",
+          "state": "exited",
+          "exitCode": 1
+        }
+      ],
+      "resources": {
+        "network": [
+          {
+            "id": "585261f872912c9ac2a29ed21d22048df8d84551ae162a95ee9f8e7cdb98793a",
+            "name": "ddm002-749152e6c8b0c40e-a_default",
+            "labels": {
+              "com.docker.compose.config-hash": "e1cb041329f7f273f5cd6679f83664774218dea339d1c9d46e0fccbc6b1e1ea6",
+              "com.docker.compose.network": "default",
+              "com.docker.compose.project": "ddm002-749152e6c8b0c40e-a",
+              "com.docker.compose.version": "2.40.3",
+              "io.deploydock.poc.run": "749152e6c8b0c40e"
+            },
+            "driver": "bridge",
+            "internal": false,
+            "containers": {}
+          },
+          {
+            "id": "6765d7ce10f8781270c9b443c76df9b8bfb2021e671b152dc0c751f4be637019",
+            "name": "ddm002-749152e6c8b0c40e-api",
+            "labels": {
+              "io.deploydock.poc.run": "749152e6c8b0c40e"
+            },
+            "driver": "bridge",
+            "internal": true,
+            "containers": {}
+          },
+          {
+            "id": "3529535cc9c71f4cebf5fb75fbf29cca31218a237ccb56cf99c109ced3d4c528",
+            "name": "ddm002-749152e6c8b0c40e-b_default",
+            "labels": {
+              "com.docker.compose.config-hash": "dbe14676f08cb329d9c36e646b758a32670ac14152f48836326e4d9ac8e0f903",
+              "com.docker.compose.network": "default",
+              "com.docker.compose.project": "ddm002-749152e6c8b0c40e-b",
+              "com.docker.compose.version": "2.40.3",
+              "io.deploydock.poc.run": "749152e6c8b0c40e"
+            },
+            "driver": "bridge",
+            "internal": false,
+            "containers": {}
+          },
+          {
+            "id": "3b739c11ffcbca7557f3c0454e3da98dd9d555e27d767ae21156a78240b147d2",
+            "name": "ddm002-749152e6c8b0c40e-management",
+            "labels": {
+              "io.deploydock.poc.run": "749152e6c8b0c40e"
+            },
+            "driver": "bridge",
+            "internal": true,
+            "containers": {}
+          }
+        ],
+        "volume": [
+          {
+            "id": "ddm002-749152e6c8b0c40e-a_pgdata",
+            "name": "ddm002-749152e6c8b0c40e-a_pgdata",
+            "labels": {
+              "com.docker.compose.config-hash": "d9baff730bb27b9227afde09f82202a73fdded10d4d57a90bf8108d9af2c1054",
+              "com.docker.compose.project": "ddm002-749152e6c8b0c40e-a",
+              "com.docker.compose.version": "2.40.3",
+              "com.docker.compose.volume": "pgdata",
+              "io.deploydock.poc.run": "749152e6c8b0c40e"
+            },
+            "driver": "local",
+            "created": "2026-12-23T20:42:24+08:00",
+            "options": null
+          },
+          {
+            "id": "ddm002-749152e6c8b0c40e-b_pgdata",
+            "name": "ddm002-749152e6c8b0c40e-b_pgdata",
+            "labels": {
+              "com.docker.compose.config-hash": "a9989d88b9fa9d1008a719fae4103acd04f83d3ac025d744ea8939d2b7ee8e03",
+              "com.docker.compose.project": "ddm002-749152e6c8b0c40e-b",
+              "com.docker.compose.version": "2.40.3",
+              "com.docker.compose.volume": "pgdata",
+              "io.deploydock.poc.run": "749152e6c8b0c40e"
+            },
+            "driver": "local",
+            "created": "2026-12-23T20:42:31+08:00",
+            "options": null
+          },
+          {
+            "id": "ddm002-749152e6c8b0c40e-sentinel-pgdata",
+            "name": "ddm002-749152e6c8b0c40e-sentinel-pgdata",
+            "labels": {
+              "io.deploydock.poc.run": "749152e6c8b0c40e"
+            },
+            "driver": "local",
+            "created": "2026-12-23T20:42:53+08:00",
+            "options": null
+          }
+        ]
+      },
+      "ubuntuCannotReadRootFixture": true,
+      "uid2000DirectoryReadExit": 1
+    },
+    {
+      "runId": "4a6793620b714066",
+      "checks": [
+        {
+          "name": "raw and effective config / fresh resource namespace",
+          "status": "PASS"
+        },
+        {
+          "name": "A/B healthy and unique containers/networks/volumes",
+          "status": "PASS"
+        },
+        {
+          "name": "A rejects B container IDs before stop",
+          "status": "PASS"
+        },
+        {
+          "name": "A restart: actual running/running",
+          "status": "PASS"
+        },
+        {
+          "name": "A stop: actual exited/exited",
+          "status": "PASS"
+        },
+        {
+          "name": "A start: actual running/running",
+          "status": "PASS"
+        },
+        {
+          "name": "A retains marker and B unchanged",
+          "status": "PASS"
+        },
+        {
+          "name": "A/B direct-IP connection blocked both ways; no app socket",
+          "status": "PASS"
+        },
+        {
+          "name": "Linux permissions, bind mapping, management boundary and ARM64",
+          "status": "PASS"
+        }
+      ],
+      "containers": [
+        {
+          "id": "3fe07b73f0efe98f909fe6f2f9aba1cf7b13e3199201fd7810b9b7bc682db177",
+          "name": "/ddm002-4a6793620b714066-bind-probe",
+          "state": "exited",
+          "exitCode": 137
+        },
+        {
+          "id": "64cd79b344b6d4b79004712a48959b756f30f6af3288e2057ab4e8c26578ebf9",
+          "name": "/ddm002-4a6793620b714066-api-probe",
+          "state": "exited",
+          "exitCode": 137
+        },
+        {
+          "id": "916688322fc6eb7ff417efa0c865819db1ed0ebfa53f1e63be5e7de6d87674f3",
+          "name": "/ddm002-4a6793620b714066-sentinel-admin",
+          "state": "exited",
+          "exitCode": 137
+        },
+        {
+          "id": "c8794ee31872d7262d5c0a6d1c48b0816bfe0b1f6362e55e792f4a9e949848b9",
+          "name": "/ddm002-4a6793620b714066-sentinel-pg",
+          "state": "exited",
+          "exitCode": 0
+        },
+        {
+          "id": "2c6a33998f0f175c77773b111cba964a58e2159187fab90605c325cfddf84b3f",
+          "name": "/ddm002-4a6793620b714066-b-app-1",
+          "state": "exited",
+          "exitCode": 0
+        },
+        {
+          "id": "eafb6d83396fffd284e41b8abd446ba6d5fd74485f9fd6a8a9a599979fe7d890",
+          "name": "/ddm002-4a6793620b714066-b-db-1",
+          "state": "exited",
+          "exitCode": 0
+        },
+        {
+          "id": "ba844544d5c2576e2c7b25fa4d27887f350e3b9e25468ea956c108b1d7f4fdac",
+          "name": "/ddm002-4a6793620b714066-a-app-1",
+          "state": "exited",
+          "exitCode": 0
+        },
+        {
+          "id": "6f8923b3d12621f2eb3a0e1e10be511f487e04c18c422b61c82d0b468749f2b0",
+          "name": "/ddm002-4a6793620b714066-a-db-1",
+          "state": "exited",
+          "exitCode": 0
+        },
+        {
+          "id": "41d7b6849c4d6df4969b15ed604284cd51e823c996ccf9b44ac318825e448552",
+          "name": "/ddm002-4a6793620b714066-worker",
+          "state": "exited",
+          "exitCode": 0
+        }
+      ],
+      "resources": {
+        "network": [
+          {
+            "id": "8972d546c42b2d589089b55d26de8dc289db61a325d9320ade8b0501941082a7",
+            "name": "ddm002-4a6793620b714066-a_default",
+            "labels": {
+              "com.docker.compose.config-hash": "6fe71e12e8744fa752c7998136e5607bfb786834a5e4eeaf2f5c25509d67b298",
+              "com.docker.compose.network": "default",
+              "com.docker.compose.project": "ddm002-4a6793620b714066-a",
+              "com.docker.compose.version": "2.40.3",
+              "io.deploydock.poc.run": "4a6793620b714066"
+            },
+            "driver": "bridge",
+            "internal": false,
+            "containers": {}
+          },
+          {
+            "id": "825c45b78458c0a212e9bae2f6da3c383f2a4fb6ebe488df4f6eab20c37eaa6c",
+            "name": "ddm002-4a6793620b714066-api",
+            "labels": {
+              "io.deploydock.poc.run": "4a6793620b714066"
+            },
+            "driver": "bridge",
+            "internal": true,
+            "containers": {}
+          },
+          {
+            "id": "c824a0016dfca869128e50db5414701d176acd1f2c31f5791655499fcd914d5f",
+            "name": "ddm002-4a6793620b714066-b_default",
+            "labels": {
+              "com.docker.compose.config-hash": "a7a355882c96c2faa1c801f99b936721ca0a5cf1b8b94ca0d9f74aac5df2809d",
+              "com.docker.compose.network": "default",
+              "com.docker.compose.project": "ddm002-4a6793620b714066-b",
+              "com.docker.compose.version": "2.40.3",
+              "io.deploydock.poc.run": "4a6793620b714066"
+            },
+            "driver": "bridge",
+            "internal": false,
+            "containers": {}
+          },
+          {
+            "id": "36dca5931f8a5d0c5651e03f2da3e8919afb290efe434440a657c9ceaea6996c",
+            "name": "ddm002-4a6793620b714066-management",
+            "labels": {
+              "io.deploydock.poc.run": "4a6793620b714066"
+            },
+            "driver": "bridge",
+            "internal": true,
+            "containers": {}
+          }
+        ],
+        "volume": [
+          {
+            "id": "ddm002-4a6793620b714066-a_pgdata",
+            "name": "ddm002-4a6793620b714066-a_pgdata",
+            "labels": {
+              "com.docker.compose.config-hash": "5a29ae104adee387cb236ff7e3fcf20fe6f808356dbdc6e8c0790bdabe4cad1f",
+              "com.docker.compose.project": "ddm002-4a6793620b714066-a",
+              "com.docker.compose.version": "2.40.3",
+              "com.docker.compose.volume": "pgdata",
+              "io.deploydock.poc.run": "4a6793620b714066"
+            },
+            "driver": "local",
+            "created": "2026-12-23T20:43:45+08:00",
+            "options": null
+          },
+          {
+            "id": "ddm002-4a6793620b714066-b_pgdata",
+            "name": "ddm002-4a6793620b714066-b_pgdata",
+            "labels": {
+              "com.docker.compose.config-hash": "cd1eb3ac373006392a961e19377a8245f34e11d5509feba2ad202e6e2d191814",
+              "com.docker.compose.project": "ddm002-4a6793620b714066-b",
+              "com.docker.compose.version": "2.40.3",
+              "com.docker.compose.volume": "pgdata",
+              "io.deploydock.poc.run": "4a6793620b714066"
+            },
+            "driver": "local",
+            "created": "2026-12-23T20:43:52+08:00",
+            "options": null
+          },
+          {
+            "id": "ddm002-4a6793620b714066-sentinel-pgdata",
+            "name": "ddm002-4a6793620b714066-sentinel-pgdata",
+            "labels": {
+              "io.deploydock.poc.run": "4a6793620b714066"
+            },
+            "driver": "local",
+            "created": "2026-12-23T20:44:14+08:00",
+            "options": null
+          }
+        ]
+      },
+      "ubuntuCannotReadRootFixture": true,
+      "uid2000DirectoryReadExit": 1
+    },
+    {
+      "runId": "0d45ea74d2e12b04",
+      "checks": [
+        {
+          "name": "raw and effective config / fresh resource namespace",
+          "status": "PASS"
+        },
+        {
+          "name": "A/B healthy and unique containers/networks/volumes",
+          "status": "PASS"
+        },
+        {
+          "name": "A rejects B container IDs before stop",
+          "status": "PASS"
+        },
+        {
+          "name": "A restart: actual running/running",
+          "status": "PASS"
+        },
+        {
+          "name": "A stop: actual exited/exited",
+          "status": "PASS"
+        },
+        {
+          "name": "A start: actual running/running",
+          "status": "PASS"
+        },
+        {
+          "name": "A retains marker and B unchanged",
+          "status": "PASS"
+        },
+        {
+          "name": "A/B direct-IP connection blocked both ways; no app socket",
+          "status": "PASS"
+        },
+        {
+          "name": "Linux permissions, bind mapping, management boundary and ARM64",
+          "status": "PASS"
+        }
+      ],
+      "containers": [
+        {
+          "id": "e4ae023448c6d671668db306a303623a1fcb2c24949c7f996b806c01f3bf4592",
+          "name": "/ddm002-0d45ea74d2e12b04-bind-probe",
+          "state": "exited",
+          "exitCode": 0
+        },
+        {
+          "id": "01f9c3ceaa279d255afe783d3a0b5ac3311f9695efdb21ed9de7c734bdb5d0ff",
+          "name": "/ddm002-0d45ea74d2e12b04-api-probe",
+          "state": "exited",
+          "exitCode": 0
+        },
+        {
+          "id": "bac2a5fabf4172b9ec02a6fabcc41c038b9ecbd741bd12c213094ba03d604fae",
+          "name": "/ddm002-0d45ea74d2e12b04-sentinel-admin",
+          "state": "exited",
+          "exitCode": 0
+        },
+        {
+          "id": "1655596dbf80fc200727acc10254d59a72500caebc74420fffb8d75605415c85",
+          "name": "/ddm002-0d45ea74d2e12b04-sentinel-pg",
+          "state": "exited",
+          "exitCode": 0
+        },
+        {
+          "id": "92bb917e59bfdb87b853d777503bae5b02bcda77ba96df92d24b8e1cdc84dbf4",
+          "name": "/ddm002-0d45ea74d2e12b04-b-app-1",
+          "state": "exited",
+          "exitCode": 0
+        },
+        {
+          "id": "2082439071e33554b9a9f77ce2ccce80360e4456764b88f94825bdc41857e3d3",
+          "name": "/ddm002-0d45ea74d2e12b04-b-db-1",
+          "state": "exited",
+          "exitCode": 0
+        },
+        {
+          "id": "0ceaa6bb32547c5e224da25ad4e2d3900148bb56317cf2c07df612018065df4d",
+          "name": "/ddm002-0d45ea74d2e12b04-a-app-1",
+          "state": "exited",
+          "exitCode": 0
+        },
+        {
+          "id": "2e976de426947279b57cb0f714d3f6a4e15f5848272dec17390c9058c173bd06",
+          "name": "/ddm002-0d45ea74d2e12b04-a-db-1",
+          "state": "exited",
+          "exitCode": 0
+        },
+        {
+          "id": "aa09e2733e1e1ea885a88efa0bdc3ab8d6c2d53f6fafe6a07df05ecdf3acd1ec",
+          "name": "/ddm002-0d45ea74d2e12b04-worker",
+          "state": "exited",
+          "exitCode": 0
+        }
+      ],
+      "resources": {
+        "network": [
+          {
+            "id": "759ec85ea7d9a5aa7828c0f862921116f6773f918015a955db8d6dbe3622f3d2",
+            "name": "ddm002-0d45ea74d2e12b04-a_default",
+            "labels": {
+              "com.docker.compose.config-hash": "6e6c5f7e2a81b220738e3ffd94969ab1d0e50495e92f909e47640e354cafe509",
+              "com.docker.compose.network": "default",
+              "com.docker.compose.project": "ddm002-0d45ea74d2e12b04-a",
+              "com.docker.compose.version": "2.40.3",
+              "io.deploydock.poc.run": "0d45ea74d2e12b04"
+            },
+            "driver": "bridge",
+            "internal": false,
+            "containers": {}
+          },
+          {
+            "id": "5afa605b8fda10ba408e7734225065c71c4b86d808ac97ebca45ecd269469b4e",
+            "name": "ddm002-0d45ea74d2e12b04-api",
+            "labels": {
+              "io.deploydock.poc.run": "0d45ea74d2e12b04"
+            },
+            "driver": "bridge",
+            "internal": true,
+            "containers": {}
+          },
+          {
+            "id": "116d1fa95ebcd597950338c18dc5d865fbb4fd92f33bbe5bd5325ef542b8ae87",
+            "name": "ddm002-0d45ea74d2e12b04-b_default",
+            "labels": {
+              "com.docker.compose.config-hash": "d0f23df5172e8147e5a99a66e237b5e9e289c57b565ff5cb7633b09e5c708af4",
+              "com.docker.compose.network": "default",
+              "com.docker.compose.project": "ddm002-0d45ea74d2e12b04-b",
+              "com.docker.compose.version": "2.40.3",
+              "io.deploydock.poc.run": "0d45ea74d2e12b04"
+            },
+            "driver": "bridge",
+            "internal": false,
+            "containers": {}
+          },
+          {
+            "id": "9342c9d1a6fc0caf9e6980b51c4814c07d7dd8a9549a03a7da995477b9a40585",
+            "name": "ddm002-0d45ea74d2e12b04-management",
+            "labels": {
+              "io.deploydock.poc.run": "0d45ea74d2e12b04"
+            },
+            "driver": "bridge",
+            "internal": true,
+            "containers": {}
+          }
+        ],
+        "volume": [
+          {
+            "id": "ddm002-0d45ea74d2e12b04-a_pgdata",
+            "name": "ddm002-0d45ea74d2e12b04-a_pgdata",
+            "labels": {
+              "com.docker.compose.config-hash": "785d2ce36709cdded4c866557226e617a71c9b81fea6a54d4ba3745fb0612122",
+              "com.docker.compose.project": "ddm002-0d45ea74d2e12b04-a",
+              "com.docker.compose.version": "2.40.3",
+              "com.docker.compose.volume": "pgdata",
+              "io.deploydock.poc.run": "0d45ea74d2e12b04"
+            },
+            "driver": "local",
+            "created": "2026-12-23T20:46:11+08:00",
+            "options": null
+          },
+          {
+            "id": "ddm002-0d45ea74d2e12b04-b_pgdata",
+            "name": "ddm002-0d45ea74d2e12b04-b_pgdata",
+            "labels": {
+              "com.docker.compose.config-hash": "8b97c259b0e1d80bea61612a3ac5e835f59949248a4466f68a065a5cfe287c50",
+              "com.docker.compose.project": "ddm002-0d45ea74d2e12b04-b",
+              "com.docker.compose.version": "2.40.3",
+              "com.docker.compose.volume": "pgdata",
+              "io.deploydock.poc.run": "0d45ea74d2e12b04"
+            },
+            "driver": "local",
+            "created": "2026-12-23T20:46:18+08:00",
+            "options": null
+          },
+          {
+            "id": "ddm002-0d45ea74d2e12b04-sentinel-pgdata",
+            "name": "ddm002-0d45ea74d2e12b04-sentinel-pgdata",
+            "labels": {
+              "io.deploydock.poc.run": "0d45ea74d2e12b04"
+            },
+            "driver": "local",
+            "created": "2026-12-23T20:46:45+08:00",
+            "options": null
+          }
+        ]
+      },
+      "ubuntuCannotReadRootFixture": true,
+      "uid2000DirectoryReadExit": 1
+    }
+  ],
+  "disk": {
+    "totalBytes": 30083776512,
+    "usedBytes": 6347735040,
+    "freeBytes": 23719264256
+  },
+  "dockerDiskUsage": "TYPE            TOTAL     ACTIVE    SIZE      RECLAIMABLE\nImages          14        12        2.156GB   2.077GB (96%)\nContainers      25        0         299kB     299kB (100%)\nLocal Volumes   9         9         384.2MB   0B (0%)\nBuild Cache     41        0         1.016GB   687.3MB",
+  "retention": "No containers running. All volumes, networks, images, build cache, containers and owned directories retained; no global cleanup."
+}

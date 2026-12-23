@@ -157,15 +157,20 @@ export class Adapter {
       requireSuccess(result);
     }
     // Only a successful, uniquely claimed create can establish the identity ledger.
-    const inventory = await inspect(this.docker, key, this.runId);
-    project.known = identity(inventory);
-    if (
-      !inventory.containers.every(
-        (c) => c.state === 'running' && c.health === 'healthy',
+    try {
+      const inventory = await inspect(this.docker, key, this.runId);
+      project.known = identity(inventory);
+      if (
+        !inventory.containers.every(
+          (c) => c.state === 'running' && c.health === 'healthy',
+        )
       )
-    )
-      throw new Rejected('NOT_HEALTHY');
-    return inventory;
+        throw new Rejected('NOT_HEALTHY');
+      return inventory;
+    } catch (error) {
+      project.uncertain = true;
+      throw error;
+    }
   }
   async action(
     key: string,
@@ -180,6 +185,7 @@ export class Adapter {
     if (
       expectedContainerIds &&
       (expectedContainerIds.length !== 2 ||
+        new Set(expectedContainerIds).size !== 2 ||
         expectedContainerIds.some(
           (id) => !before.containers.some((c) => c.id === id),
         ))
@@ -194,11 +200,16 @@ export class Adapter {
       project.uncertain = true;
       requireSuccess(result);
     }
-    const observed = await this.snapshot(key);
-    const wanted = parsed.data === 'stop' ? 'exited' : 'running';
-    if (observed.containers.some((c) => c.state !== wanted))
-      throw new Rejected('STATE_MISMATCH');
-    return observed; // Health after start/restart may be starting; the caller must probe.
+    try {
+      const observed = await this.snapshot(key);
+      const wanted = parsed.data === 'stop' ? 'exited' : 'running';
+      if (observed.containers.some((c) => c.state !== wanted))
+        throw new Rejected('STATE_MISMATCH');
+      return observed; // Health after start/restart may be starting; the caller must probe.
+    } catch (error) {
+      project.uncertain = true;
+      throw error;
+    }
   }
   async logs(key: string): Promise<string[]> {
     const project = this.project(key);

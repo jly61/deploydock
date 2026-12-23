@@ -112,4 +112,13 @@ pnpm test
 pnpm poc:docker
 ```
 
-最后一条会构建并启动本轮新 runId 的两套 HTTP + PG，无宿主端口；验证后仅停止自有容器，保留数据卷、网络、镜像和临时证据目录。失败/unknown 不自动重放，不接管旧 run，不清理现有项目。报告记录了实际 Mac 验证；独立 Linux 权限、路径映射、平台管理网隔离仍为 **BLOCKED**，当前脚本不提供 Linux target 入口。
+最后一条会构建并启动本轮新 runId 的两套 HTTP + PG，无宿主端口；验证后仅停止自有容器，保留数据卷、网络、镜像和临时证据目录。失败/unknown 不自动重放，不接管旧 run，不清理现有项目。报告保留 Mac 阶段证据，并在 §7 补充已授权 Ubuntu ARM64 的权限、路径映射和管理网隔离实证。Linux 使用单独的显式 Worker 测试入口，见下方；不会改变日常开发启动配置。
+
+Linux 补验只适用于负责人已授权的 `deploydock-test` 专用 VM。按 [报告 §7](docs/engineering/poc/m0-02.md#7-linux-补验2026-12-23) 检查环境后，先构建 PoC，再打包公开 fixture 与所需依赖：
+
+```sh
+pnpm --filter @deploydock/docker-poc build
+node packages/docker-poc/scripts/package-linux.mjs
+```
+
+将输出的 archive 通过已有 SSH 配置传到 VM 的新 `bundle-*` 目录，然后在 VM 中执行包内 `run-on-vm.sh`。它检查主机/架构/磁盘，创建新 runId，使用非 root Worker、专属工作目录和明确授权的 Unix socket；不开放 Docker TCP、不操作 Mac Docker。执行命令及只读收尾核对见报告。脚本不是通用远程部署工具，失败后不得重放同一 run，所有数据卷默认保留。

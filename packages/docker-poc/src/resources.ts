@@ -11,6 +11,8 @@ const containerSchema = z.object({
   labels,
   state: z.string(),
   health: z.string(),
+  startedAt: z.string(),
+  restartCount: z.number().int().nonnegative(),
   image: z.string(),
   networks: z.record(
     z.string(),
@@ -57,7 +59,7 @@ export interface Identity {
   volume: { name: string; created: string };
 }
 const containerFormat =
-  '{"id":{{json .Id}},"name":{{json .Name}},"labels":{{json .Config.Labels}},"state":{{json .State.Status}},"health":{{if .State.Health}}{{json .State.Health.Status}}{{else}}"none"{{end}},"image":{{json .Image}},"networks":{{json .NetworkSettings.Networks}},"mounts":{{json .Mounts}},"privileged":{{json .HostConfig.Privileged}},"networkMode":{{json .HostConfig.NetworkMode}},"pidMode":{{json .HostConfig.PidMode}},"ipcMode":{{json .HostConfig.IpcMode}},"ports":{{json .HostConfig.PortBindings}}}';
+  '{"id":{{json .Id}},"name":{{json .Name}},"labels":{{json .Config.Labels}},"state":{{json .State.Status}},"health":{{with index .State "Health"}}{{json .Status}}{{else}}"none"{{end}},"startedAt":{{json .State.StartedAt}},"restartCount":{{json .RestartCount}},"image":{{json .Image}},"networks":{{json .NetworkSettings.Networks}},"mounts":{{json .Mounts}},"privileged":{{json .HostConfig.Privileged}},"networkMode":{{json .HostConfig.NetworkMode}},"pidMode":{{json .HostConfig.PidMode}},"ipcMode":{{json .HostConfig.IpcMode}},"ports":{{json .HostConfig.PortBindings}}}';
 const networkFormat =
   '{"id":{{json .Id}},"name":{{json .Name}},"labels":{{json .Labels}},"created":{{json .Created}},"driver":{{json .Driver}},"internal":{{json .Internal}},"containers":{{json .Containers}}}';
 const volumeFormat =

@@ -6,15 +6,27 @@ import { fileURLToPath } from 'node:url';
 import { isDeepStrictEqual } from 'node:util';
 import { Adapter } from './adapter.js';
 import { desktopDocker } from './docker.js';
+import { linuxDocker, linuxRunId } from './linux-target.js';
+import { LinuxBoundary } from './linux-boundary.js';
 import type { Docker } from './docker.js';
 import { discoverIds, identity } from './resources.js';
 import { Rejected } from './runner.js';
 
 async function main() {
-  if (!['--preflight', '--run-desktop'].includes(process.argv[2] ?? ''))
+  if (
+    !['--preflight', '--run-desktop', '--run-linux-worker'].includes(
+      process.argv[2] ?? '',
+    )
+  )
     throw new Rejected('EXPLICIT_MODE_REQUIRED');
-  const root = await mkdtemp(path.join(tmpdir(), 'deploydock-m0-02-'));
-  const runId = randomBytes(8).toString('hex');
+  const linux = process.argv[2] === '--run-linux-worker';
+  process.umask(0o077);
+  const root = linux
+    ? (process.argv[3] ?? '')
+    : await mkdtemp(path.join(tmpdir(), 'deploydock-m0-02-'));
+  const runId = linux
+    ? linuxRunId(root, process.platform)
+    : randomBytes(8).toString('hex');
   const keys = [`ddm002-${runId}-a`, `ddm002-${runId}-b`] as const;
   const evidence: Record<string, unknown> = {
     runId,
@@ -22,16 +34,19 @@ async function main() {
     platform: process.platform,
     arch: process.arch,
     node: process.version,
-    linux: 'BLOCKED: no independently authorized Linux test host',
+    linux: linux
+      ? 'RUNNING: explicitly authorized deploydock-test VM'
+      : 'NOT RUN: Desktop mode',
     checks: [],
   };
   const checks: { name: string; status: string }[] = [];
   evidence.checks = checks;
   let docker: Docker | undefined;
   let adapter: Adapter | undefined;
+  let boundary: LinuxBoundary | undefined;
   const created: string[] = [];
   try {
-    docker = await desktopDocker(root);
+    docker = linux ? await linuxDocker(root) : await desktopDocker(root);
     evidence.docker = (
       await docker.text([
         'version',
@@ -87,7 +102,21 @@ async function main() {
       await adapter.probe(keys[0], 'read'),
       await adapter.probe(keys[1], 'read'),
     ];
+    if (
+      !isDeepStrictEqual(evidence.markersBefore, [
+        { marker: 'a' },
+        { marker: 'b' },
+      ])
+    )
+      throw new Rejected('INITIAL_MARKERS');
     const b = await adapter.snapshot(keys[1]);
+    const bLifetimes = b.containers.map((c) => ({
+      id: c.id,
+      startedAt: c.startedAt,
+      restartCount: c.restartCount,
+    }));
+    const bObservations: (typeof bLifetimes)[] = [];
+    evidence.bObservations = bObservations;
     try {
       await adapter.action(
         keys[0],
@@ -110,7 +139,15 @@ async function main() {
         status: 'PASS',
       });
       const currentB = await adapter.snapshot(keys[1]);
+      bObservations.push(
+        currentB.containers.map((c) => ({
+          id: c.id,
+          startedAt: c.startedAt,
+          restartCount: c.restartCount,
+        })),
+      );
       if (
+        !isDeepStrictEqual(bLifetimes, bObservations.at(-1)) ||
         !isDeepStrictEqual(identity(b), identity(currentB)) ||
         currentB.containers.some(
           (c) => c.state !== 'running' || c.health !== 'healthy',
@@ -132,7 +169,12 @@ async function main() {
       await adapter.probe(keys[0], 'read'),
       await adapter.probe(keys[1], 'read'),
     ];
-    if (!isDeepStrictEqual(evidence.markersBefore, evidence.markersAfter))
+    if (
+      !isDeepStrictEqual(evidence.markersAfter, [
+        { marker: 'a' },
+        { marker: 'b' },
+      ])
+    )
       throw new Rejected('DATA_CHANGED');
     checks.push({ name: 'A retains marker and B unchanged', status: 'PASS' });
     evidence.logs = await adapter.logs(keys[0]);
@@ -141,13 +183,23 @@ async function main() {
       await adapter.probe(keys[1], 'isolation', keys[0]),
     ];
     checks.push({
-      name: 'Mac Desktop A/B direct-IP connection blocked both ways; no app socket',
+      name: 'A/B direct-IP connection blocked both ways; no app socket',
       status: 'PASS',
     });
     evidence.finalRunning = [
       await adapter.snapshot(keys[0]),
       await adapter.snapshot(keys[1]),
     ];
+    if (linux) {
+      boundary = new LinuxBoundary(docker, runId);
+      evidence.linuxBoundary = boundary.evidence;
+      await boundary.run(initial);
+      evidence.linux = 'PASS: authorized ARM64 Linux fixture matrix';
+      checks.push({
+        name: 'Linux permissions, bind mapping, management boundary and ARM64',
+        status: 'PASS',
+      });
+    }
     evidence.images = JSON.parse(
       await docker.text([
         'image',
@@ -167,6 +219,17 @@ async function main() {
     });
     process.exitCode = 1;
   } finally {
+    if (boundary) {
+      try {
+        await boundary.stop();
+      } catch {
+        checks.push({
+          name: 'Platform fixture stop requires manual inspection',
+          status: 'BLOCKED',
+        });
+        process.exitCode = 1;
+      }
+    }
     const stopped = [];
     for (const key of created) {
       try {
