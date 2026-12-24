@@ -5,6 +5,15 @@ import reactHooks from 'eslint-plugin-react-hooks';
 
 export default tseslint.config(
   { ignores: ['**/dist/**', '**/node_modules/**', 'docs/**', '.idea/**'] },
+  {
+    files: ['apps/api/**/*.ts', 'apps/worker/**/*.ts'],
+    rules: {
+      'no-restricted-imports': [
+        'error',
+        { patterns: ['@deploydock/docker-poc', '**/docker-poc/**'] },
+      ],
+    },
+  },
   js.configs.recommended,
   ...tseslint.configs.recommended,
   { languageOptions: { globals: globals.node } },
@@ -17,7 +26,16 @@ export default tseslint.config(
       'react-hooks/exhaustive-deps': 'error',
       'no-restricted-imports': [
         'error',
-        { patterns: ['@nestjs/*', 'pg', '**/api/**', '**/worker/**'] },
+        {
+          patterns: [
+            '@nestjs/*',
+            'pg',
+            '**/api/**',
+            '**/worker/**',
+            '@deploydock/docker-poc',
+            '**/docker-poc/**',
+          ],
+        },
       ],
     },
   },

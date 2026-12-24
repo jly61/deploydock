@@ -1,0 +1,27 @@
+services:
+  app:
+    build:
+      context: app
+      dockerfile: Dockerfile
+    depends_on:
+      db:
+        condition: service_healthy
+    networks: [default]
+  db:
+    image: postgres:17.12-bookworm
+    environment:
+      POSTGRES_USER: fixture
+      POSTGRES_PASSWORD: fixture_only_placeholder
+      POSTGRES_DB: fixture
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    networks: [default]
+    healthcheck:
+      test: [CMD, pg_isready, -U, fixture, -d, fixture]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+networks:
+  default: {}
+volumes:
+  pgdata: {}
