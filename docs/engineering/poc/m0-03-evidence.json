@@ -1,0 +1,1095 @@
+{
+  "collectedAt": "2026-12-26T06:29:59.809878+00:00",
+  "environment": {
+    "hostname": "deploydock-test",
+    "architecture": "aarch64",
+    "os": "PRETTY_NAME=\"Ubuntu 24.04.5 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"24.04\"\nVERSION=\"24.04.5 LTS (Noble Numbat)\"\nVERSION_CODENAME=noble\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=noble\nLOGO=ubuntu-logo\n",
+    "docker": "29.1.3",
+    "compose": "2.40.3+ds1-0ubuntu1~24.04.1",
+    "postgresImage": "sha256:b05ed042e6779f57c6a9b67eb475035c254a7ac8b6dfb1280491aa5bd83da3b8 arm64",
+    "disk": "Filesystem       1B-blocks       Used   Available Use% Mounted on\n/dev/sda1      30083776512 6963789824 23103209472  24% /"
+  },
+  "runs": [
+    {
+      "runId": "871306d9e4223568",
+      "host": {
+        "status": "PASS",
+        "runId": "871306d9e4223568",
+        "existingResourcesUnchanged": true,
+        "container": {
+          "id": "f6489f74b55d8e0c19f45bcd50b3b42b047fd4ea838cb28ed910728665e46ae4",
+          "name": "ddm003-871306d9e4223568-pg",
+          "state": {
+            "Status": "exited",
+            "Running": false,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 0,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-12-25T14:55:42.80583935Z",
+            "FinishedAt": "2026-12-25T14:55:46.462923325Z"
+          }
+        },
+        "network": {
+          "id": "72165f1c18781fe359ea15e788928d97c6c545f69a6d2dc1e0f1556fa92bbf01",
+          "name": "ddm003-871306d9e4223568-net",
+          "internal": true,
+          "members": {}
+        },
+        "volume": {
+          "name": "ddm003-871306d9e4223568-pgdata",
+          "createdAt": "2026-12-25T22:55:42+08:00",
+          "labels": {
+            "io.deploydock.m003.run": "871306d9e4223568"
+          }
+        },
+        "disk": "Filesystem       1B-blocks       Used   Available Use% Mounted on\n/dev/sda1      30083776512 6814498816 23252500480  23% /\n"
+      },
+      "experiment": {
+        "status": "FAIL",
+        "stage": "setup-port-mapping",
+        "note": "No published loopback port on internal network; experiment target validation failed before DB access."
+      }
+    },
+    {
+      "runId": "ac295e2f6971866f",
+      "host": {
+        "status": "PASS",
+        "runId": "ac295e2f6971866f",
+        "existingResourcesUnchanged": true,
+        "container": {
+          "id": "5ac2d321e84ecf4b419cd41f475dce8b6ba980401b5765d8c613b8b3c2ce9f4b",
+          "name": "ddm003-ac295e2f6971866f-pg",
+          "state": {
+            "Status": "exited",
+            "Running": false,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 0,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-12-25T14:56:27.114788651Z",
+            "FinishedAt": "2026-12-25T14:56:48.936905084Z"
+          }
+        },
+        "network": {
+          "id": "2371442e01057b0cb9065d975a2a9eb32c4d32e94834f465ff79dcefeeaaaa06",
+          "name": "ddm003-ac295e2f6971866f-net",
+          "internal": false,
+          "members": {}
+        },
+        "volume": {
+          "name": "ddm003-ac295e2f6971866f-pgdata",
+          "createdAt": "2026-12-25T22:56:26+08:00",
+          "labels": {
+            "io.deploydock.m003.run": "ac295e2f6971866f"
+          }
+        },
+        "disk": "Filesystem       1B-blocks       Used   Available Use% Mounted on\n/dev/sda1      30083776512 6863986688 23203012608  23% /\n"
+      },
+      "experiment": {
+        "runId": "ac295e2f6971866f",
+        "startedAt": "2026-12-25T14:56:33.423Z",
+        "status": "FAIL",
+        "stage": "unknown",
+        "lastChild": {
+          "mode": "consume",
+          "id": "",
+          "exit": {
+            "code": 2,
+            "signal": null
+          },
+          "events": [
+            {
+              "error": "CHILD_OPERATION_FAILED",
+              "stage": "fetch",
+              "code": "OPERATION_FAILED"
+            }
+          ]
+        },
+        "failure": {
+          "name": "AssertionError",
+          "code": "ERR_ASSERTION"
+        }
+      },
+      "completedChecks": {
+        "migration": "PASS",
+        "transaction": "PASS",
+        "concurrency": "PASS",
+        "fencing": "PASS",
+        "before-send": "PASS",
+        "after-send": "PASS",
+        "duplicateRace": "PASS",
+        "ackCrash": "PASS"
+      }
+    },
+    {
+      "runId": "f1c19c8d13bad949",
+      "host": {
+        "status": "PASS",
+        "runId": "f1c19c8d13bad949",
+        "existingResourcesUnchanged": true,
+        "container": {
+          "id": "4ae22a23942aadc5c964e1484d38c46f6797f3bb3014f74d104055c83a4e3117",
+          "name": "ddm003-f1c19c8d13bad949-pg",
+          "state": {
+            "Status": "exited",
+            "Running": false,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 0,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-12-25T15:14:28.310222029Z",
+            "FinishedAt": "2026-12-25T15:14:41.946307605Z"
+          }
+        },
+        "network": {
+          "id": "ff7f176d0a2ca20533f25c94af144adef6175d74bacfe0a641f500a3a276adc8",
+          "name": "ddm003-f1c19c8d13bad949-net",
+          "internal": false,
+          "members": {}
+        },
+        "volume": {
+          "name": "ddm003-f1c19c8d13bad949-pgdata",
+          "createdAt": "2026-12-25T23:14:07+08:00",
+          "labels": {
+            "io.deploydock.m003.run": "f1c19c8d13bad949"
+          }
+        },
+        "disk": "Filesystem       1B-blocks       Used   Available Use% Mounted on\n/dev/sda1      30083776512 6913327104 23153672192  23% /\n"
+      },
+      "experiment": {
+        "runId": "f1c19c8d13bad949",
+        "startedAt": "2026-12-25T15:14:12.672Z",
+        "status": "FAIL",
+        "stage": "database-outage",
+        "lastChild": {
+          "mode": "publish",
+          "id": "a5e4f42e-671d-4a62-93d1-a84707f97b45",
+          "exit": {
+            "code": 0,
+            "signal": null
+          },
+          "events": []
+        },
+        "failure": {
+          "name": "AssertionError",
+          "code": "ERR_ASSERTION"
+        }
+      },
+      "completedChecks": {
+        "migration": "PASS",
+        "transaction": "PASS",
+        "concurrency": "PASS",
+        "fencing": "PASS",
+        "before-send": "PASS",
+        "after-send": "PASS",
+        "duplicateRace": "PASS",
+        "ackCrash": "PASS",
+        "unknown": "PASS",
+        "databaseOutage": "PASS"
+      },
+      "portDiagnosis": {
+        "configuredPort": 32769,
+        "afterRestartMapping": "127.0.0.1:32771",
+        "changed": true
+      }
+    },
+    {
+      "runId": "ac620acb17f1a19d",
+      "host": {
+        "status": "PASS",
+        "runId": "ac620acb17f1a19d",
+        "portBindings": {
+          "5432/tcp": [
+            {
+              "HostIp": "127.0.0.1",
+              "HostPort": "41351"
+            }
+          ]
+        },
+        "existingResourcesUnchanged": true,
+        "container": {
+          "id": "8d5c2283f0f8221fea1704320f60853f50df78062f48a016847a351ef890331e",
+          "name": "ddm003-ac620acb17f1a19d-pg",
+          "state": {
+            "Status": "exited",
+            "Running": false,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 0,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-12-26T06:29:29.824955129Z",
+            "FinishedAt": "2026-12-26T06:29:33.311883948Z"
+          }
+        },
+        "network": {
+          "id": "ad4030a7b701dbfd39548b4f5beb996a8d3b17dde5e1cb7a4c3288e2f2e2835f",
+          "name": "ddm003-ac620acb17f1a19d-net",
+          "internal": false,
+          "members": {}
+        },
+        "volume": {
+          "name": "ddm003-ac620acb17f1a19d-pgdata",
+          "createdAt": "2026-12-26T14:29:10+08:00",
+          "labels": {
+            "io.deploydock.m003.run": "ac620acb17f1a19d"
+          }
+        },
+        "disk": "Filesystem       1B-blocks       Used   Available Use% Mounted on\n/dev/sda1      30083776512 6963781632 23103217664  24% /\n"
+      },
+      "experiment": {
+        "runId": "ac620acb17f1a19d",
+        "startedAt": "2026-12-26T06:29:13.384Z",
+        "checks": {
+          "migration": {
+            "status": "PASS",
+            "versions": [
+              {
+                "version": "PostgreSQL 17.12 (Debian 17.12-1.pgdg12+1) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit",
+                "current_database": "ddm003_ac620acb17f1a19d",
+                "cluster": "ddm003-ac620acb17f1a19d"
+              }
+            ],
+            "index": [
+              {
+                "indexdef": "CREATE UNIQUE INDEX jobs_one_active ON public.jobs USING btree (conflict_key) WHERE (state = ANY (ARRAY['Queued'::text, 'Running'::text, 'ReconciliationRequired'::text]))"
+              }
+            ],
+            "migrations": [
+              {
+                "migration_name": "202612250001_init",
+                "finished_at": "2026-12-26T06:29:15.343Z"
+              }
+            ],
+            "roles": [
+              {
+                "rolname": "poc_runtime",
+                "rolsuper": false,
+                "rolcreatedb": false
+              },
+              {
+                "rolname": "poc_queue",
+                "rolsuper": false,
+                "rolcreatedb": false
+              }
+            ]
+          },
+          "transaction": {
+            "status": "PASS",
+            "rollbackJobCount": 0,
+            "rollbackOutboxCount": 0,
+            "committedJobCount": 1,
+            "committedOutboxCount": 1,
+            "immutableUpdateRejected": true
+          },
+          "concurrency": {
+            "status": "PASS",
+            "backendIds": [
+              [
+                {
+                  "pid": 95
+                }
+              ],
+              [
+                {
+                  "pid": 96
+                }
+              ],
+              [
+                {
+                  "pid": 94
+                }
+              ],
+              [
+                {
+                  "pid": 98
+                }
+              ],
+              [
+                {
+                  "pid": 99
+                }
+              ],
+              [
+                {
+                  "pid": 100
+                }
+              ],
+              [
+                {
+                  "pid": 101
+                }
+              ],
+              [
+                {
+                  "pid": 102
+                }
+              ],
+              [
+                {
+                  "pid": 103
+                }
+              ],
+              [
+                {
+                  "pid": 97
+                }
+              ]
+            ],
+            "results": [
+              {
+                "result": "CONFLICT",
+                "code": "P2002"
+              },
+              {
+                "result": "CONFLICT",
+                "code": "P2002"
+              },
+              {
+                "result": "created",
+                "id": "5baa5a60-c925-4a74-9d51-b70a37631c51"
+              },
+              {
+                "result": "CONFLICT",
+                "code": "P2002"
+              },
+              {
+                "result": "CONFLICT",
+                "code": "P2002"
+              },
+              {
+                "result": "CONFLICT",
+                "code": "P2002"
+              },
+              {
+                "result": "CONFLICT",
+                "code": "P2002"
+              },
+              {
+                "result": "CONFLICT",
+                "code": "P2002"
+              },
+              {
+                "result": "CONFLICT",
+                "code": "P2002"
+              },
+              {
+                "result": "CONFLICT",
+                "code": "P2002"
+              }
+            ],
+            "differentKeyCreated": 10,
+            "differentKeyIntervals": [
+              {
+                "id": "6a5c26f0-2a78-4c73-a4e7-9940577901e5",
+                "pid": 95,
+                "start": "2026-12-26T06:29:15.847Z",
+                "end": "2026-12-26T06:29:16.071Z"
+              },
+              {
+                "id": "afd60cc6-63d8-40fe-8bd2-aa362cde8a33",
+                "pid": 96,
+                "start": "2026-12-26T06:29:15.847Z",
+                "end": "2026-12-26T06:29:16.072Z"
+              },
+              {
+                "id": "f8e6278a-b5ad-4d62-b7e0-7cc7ea7ae411",
+                "pid": 94,
+                "start": "2026-12-26T06:29:15.847Z",
+                "end": "2026-12-26T06:29:16.072Z"
+              },
+              {
+                "id": "a9f3336a-b9f0-4720-b495-a7fc2acb8ed4",
+                "pid": 98,
+                "start": "2026-12-26T06:29:15.848Z",
+                "end": "2026-12-26T06:29:16.072Z"
+              },
+              {
+                "id": "8daac73c-f9d9-44a4-8b7e-c56f73c30c6c",
+                "pid": 99,
+                "start": "2026-12-26T06:29:15.849Z",
+                "end": "2026-12-26T06:29:16.074Z"
+              },
+              {
+                "id": "6e517548-d472-4713-a543-5e862da08e70",
+                "pid": 100,
+                "start": "2026-12-26T06:29:15.848Z",
+                "end": "2026-12-26T06:29:16.072Z"
+              },
+              {
+                "id": "501d49dd-4848-40d6-8291-afd5fcefb7b0",
+                "pid": 101,
+                "start": "2026-12-26T06:29:15.848Z",
+                "end": "2026-12-26T06:29:16.072Z"
+              },
+              {
+                "id": "10c3f1fa-40bd-4d10-88a7-0a0ea5e21af8",
+                "pid": 102,
+                "start": "2026-12-26T06:29:15.849Z",
+                "end": "2026-12-26T06:29:16.078Z"
+              },
+              {
+                "id": "0ec4954f-1bcf-44e8-82a1-413230901de6",
+                "pid": 103,
+                "start": "2026-12-26T06:29:15.849Z",
+                "end": "2026-12-26T06:29:16.078Z"
+              },
+              {
+                "id": "94ee81e4-3eac-4d74-9e31-da8f11aed748",
+                "pid": 97,
+                "start": "2026-12-26T06:29:15.853Z",
+                "end": "2026-12-26T06:29:16.079Z"
+              }
+            ],
+            "activeBeforeRelease": 1,
+            "replacement": "93cba898-5bfa-4168-be97-2137f8ad05ae"
+          },
+          "fencing": {
+            "status": "PASS",
+            "jobId": "d751ff4d-c6fa-4937-ac0a-9c5cf2223755",
+            "oldEpochWrites": [0, 0, 0, 0],
+            "wrongOwner": 0,
+            "wrongVersion": 0,
+            "expiredLeaseWrites": [0, 0, 0],
+            "state": "ReconciliationRequired",
+            "conflictRetained": true
+          },
+          "before-send": {
+            "status": "PASS",
+            "killed": {
+              "pid": 49005,
+              "point": "before-send",
+              "signal": "SIGKILL",
+              "event": {
+                "checkpoint": "before-send"
+              }
+            },
+            "messagesBeforeRestart": 0,
+            "jobId": "6716da4b-2997-4187-9dea-620c24308909",
+            "state": "Succeeded",
+            "intent": true,
+            "epoch": 1,
+            "deliveries": [
+              {
+                "message_id": "47e532d0-4847-4c34-a010-60e84f4c0bcc",
+                "process_id": 49033,
+                "claimed": true,
+                "observed_state": "Queued"
+              }
+            ],
+            "deliveryCount": 1,
+            "claimCount": 1,
+            "attempts": [
+              {
+                "jobId": "6716da4b-2997-4187-9dea-620c24308909",
+                "epoch": 1,
+                "pid": 49033,
+                "revision": "fixed-v1"
+              }
+            ],
+            "messages": [
+              {
+                "id": "47e532d0-4847-4c34-a010-60e84f4c0bcc",
+                "state": "completed",
+                "retry_count": 0,
+                "data": {
+                  "jobId": "6716da4b-2997-4187-9dea-620c24308909",
+                  "schemaVersion": 1
+                }
+              }
+            ]
+          },
+          "after-send": {
+            "status": "PASS",
+            "killed": {
+              "pid": 49048,
+              "point": "after-send",
+              "signal": "SIGKILL",
+              "event": {
+                "checkpoint": "after-send",
+                "messageId": "a49cd43b-1fd4-4516-88e0-6dc3d5493474"
+              }
+            },
+            "messagesBeforeRestart": 1,
+            "jobId": "cc078172-f4f5-4d06-9f89-7bb320fe6652",
+            "state": "Succeeded",
+            "intent": true,
+            "epoch": 1,
+            "deliveries": [
+              {
+                "message_id": "a49cd43b-1fd4-4516-88e0-6dc3d5493474",
+                "process_id": 49076,
+                "claimed": true,
+                "observed_state": "Queued"
+              },
+              {
+                "message_id": "4c76a2e8-a2d3-4c8e-a89a-9d0673d5dac2",
+                "process_id": 49091,
+                "claimed": false,
+                "observed_state": "Succeeded"
+              }
+            ],
+            "deliveryCount": 2,
+            "claimCount": 1,
+            "attempts": [
+              {
+                "jobId": "cc078172-f4f5-4d06-9f89-7bb320fe6652",
+                "epoch": 1,
+                "pid": 49076,
+                "revision": "fixed-v1"
+              }
+            ],
+            "messages": [
+              {
+                "id": "a49cd43b-1fd4-4516-88e0-6dc3d5493474",
+                "state": "completed",
+                "retry_count": 0,
+                "data": {
+                  "jobId": "cc078172-f4f5-4d06-9f89-7bb320fe6652",
+                  "schemaVersion": 1
+                }
+              },
+              {
+                "id": "4c76a2e8-a2d3-4c8e-a89a-9d0673d5dac2",
+                "state": "completed",
+                "retry_count": 0,
+                "data": {
+                  "jobId": "cc078172-f4f5-4d06-9f89-7bb320fe6652",
+                  "schemaVersion": 1
+                }
+              }
+            ]
+          },
+          "duplicateRace": {
+            "status": "PASS",
+            "barriers": [
+              {
+                "checkpoint": "before-claim",
+                "messageId": "6486b578-c293-4294-bde2-c472bfeac869",
+                "jobId": "3495f599-3a6f-43eb-b3ed-b060881ab0bc",
+                "version": 0
+              },
+              {
+                "checkpoint": "before-claim",
+                "messageId": "3d222c75-451d-4e3e-ac38-fad52ade7d5c",
+                "jobId": "3495f599-3a6f-43eb-b3ed-b060881ab0bc",
+                "version": 0
+              }
+            ],
+            "jobId": "3495f599-3a6f-43eb-b3ed-b060881ab0bc",
+            "state": "Succeeded",
+            "intent": true,
+            "epoch": 1,
+            "deliveries": [
+              {
+                "message_id": "3d222c75-451d-4e3e-ac38-fad52ade7d5c",
+                "process_id": 49121,
+                "claimed": true,
+                "observed_state": "Queued"
+              },
+              {
+                "message_id": "6486b578-c293-4294-bde2-c472bfeac869",
+                "process_id": 49120,
+                "claimed": false,
+                "observed_state": "Queued"
+              }
+            ],
+            "deliveryCount": 2,
+            "claimCount": 1,
+            "attempts": [
+              {
+                "jobId": "3495f599-3a6f-43eb-b3ed-b060881ab0bc",
+                "epoch": 1,
+                "pid": 49121,
+                "revision": "fixed-v1"
+              }
+            ],
+            "messages": [
+              {
+                "id": "3d222c75-451d-4e3e-ac38-fad52ade7d5c",
+                "state": "completed",
+                "retry_count": 0,
+                "data": {
+                  "jobId": "3495f599-3a6f-43eb-b3ed-b060881ab0bc",
+                  "schemaVersion": 1
+                }
+              },
+              {
+                "id": "6486b578-c293-4294-bde2-c472bfeac869",
+                "state": "completed",
+                "retry_count": 0,
+                "data": {
+                  "jobId": "3495f599-3a6f-43eb-b3ed-b060881ab0bc",
+                  "schemaVersion": 1
+                }
+              }
+            ]
+          },
+          "ackCrash": {
+            "status": "PASS",
+            "killed": {
+              "pid": 49164,
+              "point": "before-ack",
+              "signal": "SIGKILL",
+              "event": {
+                "checkpoint": "before-ack",
+                "messageId": "f4acf131-3026-45c3-9e6f-03fcbb7e2fa0",
+                "retryCount": 0
+              }
+            },
+            "retried": [
+              {
+                "completed": true,
+                "messageId": "f4acf131-3026-45c3-9e6f-03fcbb7e2fa0",
+                "retryCount": 1,
+                "claimed": false
+              }
+            ],
+            "jobId": "d5431af1-f685-4f52-9841-35c1b4ceb45e",
+            "state": "Succeeded",
+            "intent": true,
+            "epoch": 1,
+            "deliveries": [
+              {
+                "message_id": "f4acf131-3026-45c3-9e6f-03fcbb7e2fa0",
+                "process_id": 49164,
+                "claimed": true,
+                "observed_state": "Queued"
+              },
+              {
+                "message_id": "f4acf131-3026-45c3-9e6f-03fcbb7e2fa0",
+                "process_id": 49179,
+                "claimed": false,
+                "observed_state": "Succeeded"
+              }
+            ],
+            "deliveryCount": 2,
+            "claimCount": 1,
+            "attempts": [
+              {
+                "jobId": "d5431af1-f685-4f52-9841-35c1b4ceb45e",
+                "epoch": 1,
+                "pid": 49164,
+                "revision": "fixed-v1"
+              }
+            ],
+            "messages": [
+              {
+                "id": "f4acf131-3026-45c3-9e6f-03fcbb7e2fa0",
+                "state": "completed",
+                "retry_count": 1,
+                "data": {
+                  "jobId": "d5431af1-f685-4f52-9841-35c1b4ceb45e",
+                  "schemaVersion": 1
+                }
+              }
+            ]
+          },
+          "unknown": {
+            "status": "PASS",
+            "killed": {
+              "pid": 49210,
+              "point": "after-effect",
+              "signal": "SIGKILL",
+              "event": {
+                "checkpoint": "after-effect",
+                "token": {
+                  "id": "cad230ae-8349-4370-941d-e4cddf9b0264",
+                  "owner": "bf30fb7e-cdcb-4c31-8065-62ee08b3932c",
+                  "epoch": 1,
+                  "version": 1
+                }
+              }
+            },
+            "jobId": "cad230ae-8349-4370-941d-e4cddf9b0264",
+            "state": "ReconciliationRequired",
+            "intent": true,
+            "epoch": 2,
+            "deliveries": [
+              {
+                "message_id": "7ce7b558-556d-4920-b829-f341bde001b4",
+                "process_id": 49210,
+                "claimed": true,
+                "observed_state": "Queued"
+              },
+              {
+                "message_id": "7ce7b558-556d-4920-b829-f341bde001b4",
+                "process_id": 49226,
+                "claimed": false,
+                "observed_state": "ReconciliationRequired"
+              }
+            ],
+            "deliveryCount": 2,
+            "claimCount": 1,
+            "attempts": [
+              {
+                "jobId": "cad230ae-8349-4370-941d-e4cddf9b0264",
+                "epoch": 1,
+                "pid": 49210,
+                "revision": "fixed-v1"
+              }
+            ],
+            "messages": [
+              {
+                "id": "7ce7b558-556d-4920-b829-f341bde001b4",
+                "state": "completed",
+                "retry_count": 1,
+                "data": {
+                  "jobId": "cad230ae-8349-4370-941d-e4cddf9b0264",
+                  "schemaVersion": 1
+                }
+              }
+            ],
+            "conflictRetained": true
+          },
+          "databaseOutage": {
+            "status": "PASS",
+            "existingConsumer": {
+              "code": 2,
+              "signal": null
+            },
+            "newConsumer": {
+              "code": 2,
+              "signal": null
+            },
+            "effectsBefore": 5,
+            "effectsAfter": 5
+          },
+          "databaseRecovery": {
+            "status": "PASS",
+            "jobId": "868ff33a-1669-4e66-8281-6cab0b4cbe88",
+            "state": "ReconciliationRequired",
+            "intent": false,
+            "epoch": 2,
+            "deliveries": [
+              {
+                "message_id": "4014be84-b2a4-4444-971c-0fd4397f784c",
+                "process_id": 49256,
+                "claimed": true,
+                "observed_state": "Queued"
+              },
+              {
+                "message_id": "4014be84-b2a4-4444-971c-0fd4397f784c",
+                "process_id": 49482,
+                "claimed": false,
+                "observed_state": "ReconciliationRequired"
+              }
+            ],
+            "deliveryCount": 2,
+            "claimCount": 1,
+            "attempts": [],
+            "messages": [
+              {
+                "id": "4014be84-b2a4-4444-971c-0fd4397f784c",
+                "state": "completed",
+                "retry_count": 1,
+                "data": {
+                  "jobId": "868ff33a-1669-4e66-8281-6cab0b4cbe88",
+                  "schemaVersion": 1
+                }
+              }
+            ]
+          }
+        },
+        "status": "PASS",
+        "stage": "database-outage",
+        "lastChild": {
+          "mode": "consume",
+          "id": "",
+          "exit": {
+            "code": 0,
+            "signal": null
+          },
+          "events": [
+            {
+              "completed": true,
+              "messageId": "4014be84-b2a4-4444-971c-0fd4397f784c",
+              "retryCount": 1,
+              "claimed": false
+            }
+          ]
+        },
+        "restartPortMapping": "127.0.0.1:41351",
+        "simulator": [
+          {
+            "jobId": "6716da4b-2997-4187-9dea-620c24308909",
+            "epoch": 1,
+            "pid": 49033,
+            "revision": "fixed-v1"
+          },
+          {
+            "jobId": "cc078172-f4f5-4d06-9f89-7bb320fe6652",
+            "epoch": 1,
+            "pid": 49076,
+            "revision": "fixed-v1"
+          },
+          {
+            "jobId": "3495f599-3a6f-43eb-b3ed-b060881ab0bc",
+            "epoch": 1,
+            "pid": 49121,
+            "revision": "fixed-v1"
+          },
+          {
+            "jobId": "d5431af1-f685-4f52-9841-35c1b4ceb45e",
+            "epoch": 1,
+            "pid": 49164,
+            "revision": "fixed-v1"
+          },
+          {
+            "jobId": "cad230ae-8349-4370-941d-e4cddf9b0264",
+            "epoch": 1,
+            "pid": 49210,
+            "revision": "fixed-v1"
+          }
+        ],
+        "businessInventory": [
+          {
+            "id": "9c018faf-aa75-47a3-aa9e-c9f048fe06e8",
+            "conflictKey": "committed",
+            "state": "Queued",
+            "epoch": 0,
+            "intent": false
+          },
+          {
+            "id": "afd60cc6-63d8-40fe-8bd2-aa362cde8a33",
+            "conflictKey": "different-1",
+            "state": "Queued",
+            "epoch": 0,
+            "intent": false
+          },
+          {
+            "id": "f8e6278a-b5ad-4d62-b7e0-7cc7ea7ae411",
+            "conflictKey": "different-2",
+            "state": "Queued",
+            "epoch": 0,
+            "intent": false
+          },
+          {
+            "id": "6a5c26f0-2a78-4c73-a4e7-9940577901e5",
+            "conflictKey": "different-0",
+            "state": "Queued",
+            "epoch": 0,
+            "intent": false
+          },
+          {
+            "id": "a9f3336a-b9f0-4720-b495-a7fc2acb8ed4",
+            "conflictKey": "different-3",
+            "state": "Queued",
+            "epoch": 0,
+            "intent": false
+          },
+          {
+            "id": "6e517548-d472-4713-a543-5e862da08e70",
+            "conflictKey": "different-5",
+            "state": "Queued",
+            "epoch": 0,
+            "intent": false
+          },
+          {
+            "id": "501d49dd-4848-40d6-8291-afd5fcefb7b0",
+            "conflictKey": "different-6",
+            "state": "Queued",
+            "epoch": 0,
+            "intent": false
+          },
+          {
+            "id": "8daac73c-f9d9-44a4-8b7e-c56f73c30c6c",
+            "conflictKey": "different-4",
+            "state": "Queued",
+            "epoch": 0,
+            "intent": false
+          },
+          {
+            "id": "94ee81e4-3eac-4d74-9e31-da8f11aed748",
+            "conflictKey": "different-9",
+            "state": "Queued",
+            "epoch": 0,
+            "intent": false
+          },
+          {
+            "id": "10c3f1fa-40bd-4d10-88a7-0a0ea5e21af8",
+            "conflictKey": "different-7",
+            "state": "Queued",
+            "epoch": 0,
+            "intent": false
+          },
+          {
+            "id": "0ec4954f-1bcf-44e8-82a1-413230901de6",
+            "conflictKey": "different-8",
+            "state": "Queued",
+            "epoch": 0,
+            "intent": false
+          },
+          {
+            "id": "5baa5a60-c925-4a74-9d51-b70a37631c51",
+            "conflictKey": "same-key",
+            "state": "Cancelled",
+            "epoch": 0,
+            "intent": false
+          },
+          {
+            "id": "93cba898-5bfa-4168-be97-2137f8ad05ae",
+            "conflictKey": "same-key",
+            "state": "Queued",
+            "epoch": 0,
+            "intent": false
+          },
+          {
+            "id": "d5431af1-f685-4f52-9841-35c1b4ceb45e",
+            "conflictKey": "ack-crash",
+            "state": "Succeeded",
+            "epoch": 1,
+            "intent": true
+          },
+          {
+            "id": "d751ff4d-c6fa-4937-ac0a-9c5cf2223755",
+            "conflictKey": "fencing",
+            "state": "ReconciliationRequired",
+            "epoch": 3,
+            "intent": true
+          },
+          {
+            "id": "6716da4b-2997-4187-9dea-620c24308909",
+            "conflictKey": "before-send",
+            "state": "Succeeded",
+            "epoch": 1,
+            "intent": true
+          },
+          {
+            "id": "cad230ae-8349-4370-941d-e4cddf9b0264",
+            "conflictKey": "unknown",
+            "state": "ReconciliationRequired",
+            "epoch": 2,
+            "intent": true
+          },
+          {
+            "id": "cc078172-f4f5-4d06-9f89-7bb320fe6652",
+            "conflictKey": "after-send",
+            "state": "Succeeded",
+            "epoch": 1,
+            "intent": true
+          },
+          {
+            "id": "3495f599-3a6f-43eb-b3ed-b060881ab0bc",
+            "conflictKey": "duplicate-race",
+            "state": "Succeeded",
+            "epoch": 1,
+            "intent": true
+          },
+          {
+            "id": "868ff33a-1669-4e66-8281-6cab0b4cbe88",
+            "conflictKey": "db-outage",
+            "state": "ReconciliationRequired",
+            "epoch": 2,
+            "intent": false
+          }
+        ],
+        "queueInventory": [
+          {
+            "state": "completed",
+            "count": 8
+          }
+        ],
+        "finishedAt": "2026-12-26T06:29:33.138Z"
+      }
+    }
+  ],
+  "testedSource": {
+    "hashes": {
+      "packages/queue-poc/src/contracts.test.ts": "87df46f1df77ce25e1aa0934b200db3059ca0bd747b37f79bc53441eb498931a",
+      "packages/queue-poc/src/experiment.ts": "67da6259aa90a92e78d0a1dbde5d4215fa7b3e46b5c81d2aa1b8a55d8df4c315",
+      "packages/queue-poc/src/simulator.ts": "476600a17301b4ee75cb2a06d7ec2b237f015890aa24848885f23e2bb696e287",
+      "packages/queue-poc/src/processes.ts": "be52a6d4998631a6903550be651c86ed25da9e8c2684f501399a6a6a62f30384",
+      "packages/queue-poc/src/child.ts": "f28f5aacdac1014463f1b0cf8acd59845563dfa503e4af6d036ead7a54905a4a",
+      "packages/queue-poc/src/config.ts": "03d2f2840d5db06964471a2249201a007e258f278b03fe7c8af49a4df3aca3eb",
+      "packages/queue-poc/src/queue.ts": "afe88cde68dfe79385e44ae727a7e570f67d5e4ff98dfef6ea941fd96cf838be",
+      "packages/queue-poc/src/database.ts": "775273aeaf098fcfc9e2bd0ae16f1ab7b1194564eb7c35fb84ab933612f6d038",
+      "packages/queue-poc/tsconfig.build.json": "f1ea4ca9eb00d14f35b5b92bbd9a1ea763ee3e6b9f7f40a1e62d9d46c3349163",
+      "packages/queue-poc/tsconfig.json": "ecaf131aa9787830bc5a9a8282c1e1905414b10fb17647586a335f863cfafbc8",
+      "packages/queue-poc/package.json": "b73ef7f7974a2996c97156a7995ca04d3503dfbb61dd5fc7a2d1605732084b0b",
+      "packages/queue-poc/prisma.config.ts": "6fe8b5c6c65173df343d78bf7b96eecea788eccc06184bc74c699c020a21fcbf",
+      "packages/queue-poc/prisma/schema.prisma": "3801feaed125ebc6e5569e1279d2f556106066fc4006a2b040a85a1831616ac5",
+      "packages/queue-poc/prisma/migrations/migration_lock.toml": "1db17a8d051aa136110736752c5e1f8b7ed92b6ea8e803112fbbe2497047c210",
+      "packages/queue-poc/prisma/migrations/202612250001_init/migration.sql": "237e6c565ce76edef9a5577807c7391585b495157f57f11859430b7a4a09e105",
+      "tests/fixtures/m0-03/run-on-vm.sh": "ccb3270dc7d2b34a1b7f0937475efbe601b754796ec65a48491b6eab49dbcc4c",
+      "tests/fixtures/m0-03/verify-host.py": "e43b35e6b9ba10231311a4d82de4d715742c8250a7c7b0f2e7aa417dea4bb46a",
+      "pnpm-lock.yaml": "d0b59e5809e9830509daca2539c56c3a2d55d7639e822a61b99674b6f2b20b0e"
+    },
+    "versions": {
+      "prisma": {
+        "version": "7.10.1",
+        "license": "Apache-2.0",
+        "engines": {
+          "node": "^20.19 || ^22.12 || >=24.0"
+        }
+      },
+      "@prisma/client": {
+        "version": "7.10.1",
+        "license": "Apache-2.0",
+        "engines": {
+          "node": "^20.19 || ^22.12 || >=24.0"
+        }
+      },
+      "@prisma/adapter-pg": {
+        "version": "7.10.1",
+        "license": "Apache-2.0",
+        "engines": null
+      },
+      "pg-boss": {
+        "version": "12.43.0",
+        "license": "MIT",
+        "engines": {
+          "node": ">=22.12.0"
+        }
+      },
+      "pg": {
+        "version": "8.23.1",
+        "license": "MIT",
+        "engines": {
+          "node": ">= 16.0.0"
+        }
+      },
+      "zod": {
+        "version": "4.6.7",
+        "license": "MIT",
+        "engines": null
+      }
+    },
+    "checkedAt": "2026-12-26T06:32:26.504753+00:00",
+    "disk": "Filesystem       1B-blocks       Used   Available Use% Mounted on\n/dev/sda1      30083776512 6977224704 23089774592  24% /\n",
+    "containers": "8d5c2283f0f8 ddm003-ac620acb17f1a19d-pg exited\n4ae22a23942a ddm003-f1c19c8d13bad949-pg exited\n5ac2d321e84e ddm003-ac295e2f6971866f-pg exited\nf6489f74b55d ddm003-871306d9e4223568-pg exited\n"
+  },
+  "qualityChecks": {
+    "mac": {
+      "frozenInstall": 0,
+      "lint": 0,
+      "formatCheck": 0,
+      "typecheck": 0,
+      "test": 0,
+      "build": 0,
+      "tests": 106
+    },
+    "linux": {
+      "frozenInstall": 0,
+      "lint": 0,
+      "formatCheck": 0,
+      "typecheck": 0,
+      "test": 0,
+      "build": 0,
+      "tests": 106
+    },
+    "ci": "See PR for actual run; no real PG fault injection in CI"
+  }
+}

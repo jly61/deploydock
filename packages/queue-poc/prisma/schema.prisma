@@ -1,0 +1,30 @@
+generator client {
+  provider = "prisma-client"
+  output = "../src/generated/prisma"
+  importFileExtension = "js"
+}
+datasource db {
+  provider = "postgresql"
+}
+model Job {
+  id String @id @db.Uuid
+  conflictKey String @map("conflict_key")
+  input Json
+  state String @default("Queued")
+  version Int @default(0)
+  epoch Int @default(0)
+  owner String?
+  leaseUntil DateTime? @map("lease_until") @db.Timestamptz
+  heartbeatAt DateTime? @map("heartbeat_at") @db.Timestamptz
+  progress Int @default(0)
+  intent Boolean @default(false)
+  outbox Outbox?
+  @@map("jobs")
+}
+model Outbox {
+  jobId String @id @map("job_id") @db.Uuid
+  job Job @relation(fields:[jobId], references:[id], onDelete:Restrict)
+  schemaVersion Int @default(1) @map("schema_version")
+  sentAt DateTime? @map("sent_at") @db.Timestamptz
+  @@map("outbox")
+}
