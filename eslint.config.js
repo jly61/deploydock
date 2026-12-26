@@ -4,13 +4,28 @@ import globals from 'globals';
 import reactHooks from 'eslint-plugin-react-hooks';
 
 export default tseslint.config(
-  { ignores: ['**/dist/**', '**/node_modules/**', 'docs/**', '.idea/**'] },
+  {
+    ignores: [
+      '**/dist/**',
+      '**/node_modules/**',
+      'docs/**',
+      '.idea/**',
+      'packages/queue-poc/src/generated/**',
+    ],
+  },
   {
     files: ['apps/api/**/*.ts', 'apps/worker/**/*.ts'],
     rules: {
       'no-restricted-imports': [
         'error',
-        { patterns: ['@deploydock/docker-poc', '**/docker-poc/**'] },
+        {
+          patterns: [
+            '@deploydock/docker-poc',
+            '@deploydock/queue-poc',
+            '**/queue-poc/**',
+            '**/docker-poc/**',
+          ],
+        },
       ],
     },
   },
@@ -33,6 +48,8 @@ export default tseslint.config(
             '**/api/**',
             '**/worker/**',
             '@deploydock/docker-poc',
+            '@deploydock/queue-poc',
+            '**/queue-poc/**',
             '**/docker-poc/**',
           ],
         },

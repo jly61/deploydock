@@ -5,3 +5,5 @@ docs/ux/
 docs/engineering/engineering-standards.md
 docs/engineering/m0-plan.md
 AGENTS.md
+
+packages/queue-poc/src/generated/

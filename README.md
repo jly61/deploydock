@@ -122,3 +122,9 @@ node packages/docker-poc/scripts/package-linux.mjs
 ```
 
 将输出的 archive 通过已有 SSH 配置传到 VM 的新 `bundle-*` 目录，然后在 VM 中执行包内 `run-on-vm.sh`。它检查主机/架构/磁盘，创建新 runId，使用非 root Worker、专属工作目录和明确授权的 Unix socket；不开放 Docker TCP、不操作 Mac Docker。执行命令及只读收尾核对见报告。脚本不是通用远程部署工具，失败后不得重放同一 run，所有数据卷默认保留。
+
+## M0-03 PostgreSQL 队列 PoC（显式运行）
+
+独立服务端 `packages/queue-poc` 验证 Prisma 事务、部分唯一索引、CAS/epoch、pg-boss 与 outbox，以及真实子进程故障恢复；不接入正式应用。请先阅读 [M0-03 报告与复跑步骤](docs/engineering/poc/m0-03.md)。
+
+在授权 `deploydock-test` VM 的新 `source-*` 目录安装、构建后执行 `sh tests/fixtures/m0-03/run-on-vm.sh`。每次创建专属 PostgreSQL 容器、固定回环端口、数据库、网络及数据卷；实验会停止/恢复本轮数据库，结束时只停止自有容器并保留数据。不得在现有开发数据库运行迁移或故障注入。普通 `pnpm test` 仅执行无数据库单元测试，不能替代真实PG验收。
