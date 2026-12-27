@@ -4,7 +4,9 @@ CREATE TABLE jobs (
  kind text NOT NULL CHECK(kind IN ('DEPLOY','ROLLBACK')),
  state text NOT NULL DEFAULT 'Queued' CHECK(state IN ('Queued','Running','ReconciliationRequired','Succeeded','Cancelled')),
  version integer NOT NULL DEFAULT 0, epoch integer NOT NULL DEFAULT 0,
- owner text, lease_until timestamptz, intent jsonb
+ owner text, lease_until timestamptz, intent jsonb,
+ execution_epoch integer NOT NULL DEFAULT 0,
+ dispatch_count integer NOT NULL DEFAULT 0 CHECK(dispatch_count BETWEEN 0 AND 2)
 );
 CREATE UNIQUE INDEX jobs_active ON jobs(conflict_key) WHERE state IN ('Queued','Running','ReconciliationRequired');
 CREATE FUNCTION immutable_input() RETURNS trigger LANGUAGE plpgsql AS $$ BEGIN

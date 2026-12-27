@@ -3,7 +3,7 @@ import { capacity, recoveryDecision, rollbackPreflight } from './model.js';
 describe('recovery refuses uncertain effects', () => {
   const evidence = {
     executorStopped: true,
-    calls: 1,
+    callStatus: 'completed' as const,
     intent: true,
     targetVerified: true,
     unchanged: false,
@@ -22,13 +22,13 @@ describe('recovery refuses uncertain effects', () => {
     expect(recoveryDecision(evidence)).toBe('Succeeded');
   });
   it('only cancels confirmed unstarted work', () => {
-    expect(recoveryDecision({ ...evidence, calls: 0, unchanged: true })).toBe(
-      'Cancelled',
-    );
+    expect(
+      recoveryDecision({ ...evidence, callStatus: 'zero', unchanged: true }),
+    ).toBe('Cancelled');
     expect(
       recoveryDecision({
         ...evidence,
-        calls: 1,
+        callStatus: 'completed' as const,
         unchanged: true,
         targetVerified: false,
       }),

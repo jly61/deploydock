@@ -4,7 +4,15 @@ import { createHash } from 'node:crypto';
 import { open, readFile, unlink } from 'node:fs/promises';
 import { isDeepStrictEqual } from 'node:util';
 import { identity } from '../resources.js';
-import { allowed, claim, database, finish, intent, job } from './db.js';
+import {
+  allowed,
+  claim,
+  database,
+  dispatch,
+  finish,
+  intent,
+  job,
+} from './db.js';
 import {
   composeArgs,
   docker,
@@ -15,6 +23,7 @@ import {
   save,
 } from './io.js';
 import { artifactSchema, recoveryDecision } from './model.js';
+import { inspectCalls } from './calls.js';
 const [root = '', id = '', mode = '', breakpoint = ''] = process.argv.slice(2);
 async function checkpoint(name: string) {
   if (name !== breakpoint) return;
@@ -60,16 +69,6 @@ async function run() {
         if (e instanceof Error && 'code' in e && e.code === 'ESRCH')
           dead = true;
       }
-      const calls = (
-        await readFile(`${root}/${id}.calls`, 'utf8').catch((e: unknown) => {
-          if (e instanceof Error && 'code' in e && e.code === 'ENOENT')
-            return '';
-          throw e;
-        })
-      )
-        .split('\n')
-        .filter(Boolean)
-        .map((line) => JSON.parse(line) as { phase: string; side: string });
       let j = await job(p, id);
       if (j.state === 'Running') {
         await p.query(
@@ -109,12 +108,22 @@ async function run() {
             )?.id
         );
       });
-      const starts = calls.filter((x) => x.phase === 'start');
-      const completed = calls.filter((x) => x.phase === 'complete');
+      const raw = await readFile(`${root}/${id}.calls`, 'utf8').catch(
+        (e: unknown) => {
+          if (e instanceof Error && 'code' in e && e.code === 'ENOENT')
+            return undefined;
+          throw e;
+        },
+      );
+      const calls = inspectCalls(raw, {
+        job: id,
+        epoch: j.execution_epoch,
+        pid: Number(j.owner),
+        dispatchCount: j.dispatch_count,
+      });
       const decision = recoveryDecision({
-        executorStopped:
-          dead && stopped.exited && starts.length === completed.length,
-        calls: starts.length,
+        executorStopped: dead && stopped.exited,
+        callStatus: calls.status,
         intent: j.intent !== null,
         targetVerified: observations.every((o) => healthy(o, manifest)),
         unchanged,
@@ -129,8 +138,10 @@ async function run() {
         decision,
         state: (await job(p, id)).state,
         executorStopped: dead,
-        starts: starts.length,
-        completed: completed.length,
+        starts: calls.starts,
+        completed: calls.completed,
+        callStatus: calls.status,
+        dispatchCount: j.dispatch_count,
         observations,
       });
       return;
@@ -149,6 +160,28 @@ async function run() {
         const b = baseline[side];
         assert.ok(b);
         await observe(root, c, side, identity(b.inventory));
+      }
+      const initialized = await open(`${root}/${id}.calls`, 'wx', 0o600);
+      try {
+        await initialized.writeFile(
+          JSON.stringify({
+            job: id,
+            epoch: j.epoch,
+            pid: process.pid,
+            at: new Date().toISOString(),
+            phase: 'init',
+            side: 'none',
+          }) + '\n',
+        );
+        await initialized.sync();
+      } finally {
+        await initialized.close();
+      }
+      const directory = await open(root, 'r');
+      try {
+        await directory.sync();
+      } finally {
+        await directory.close();
       }
       await checkpoint('before-intent');
       await intent(
@@ -171,7 +204,9 @@ async function run() {
         const b = baseline[side];
         assert.ok(b);
         await observe(root, c, side, identity(b.inventory));
+        await dispatch(p, j, side === 'primary' ? 0 : 1);
         await journal({
+          job: id,
           phase: 'start',
           side,
           at: new Date().toISOString(),
@@ -194,6 +229,9 @@ async function run() {
           60000,
         );
         await journal({
+          job: id,
+          epoch: j.epoch,
+          pid: process.pid,
           phase: 'complete',
           side,
           at: new Date().toISOString(),
@@ -223,13 +261,23 @@ void run().then(
     await save(root, `${id}.worker-error.json`, {
       name: e instanceof Error ? e.name : 'unknown',
       code: e instanceof Error && 'code' in e ? e.code : null,
+      failure:
+        e instanceof Error && e.message === 'Query read timeout'
+          ? 'PG_QUERY_TIMEOUT'
+          : 'WORKER_FAILED',
+      activeResources: process.getActiveResourcesInfo(),
       assertion:
         e instanceof assert.AssertionError
           ? { actual: e.actual, expected: e.expected }
           : null,
     });
-    process.send?.({ error: 'WORKER_FAILED' });
-    process.exitCode = 2;
-    process.disconnect?.();
+    // Dedicated PoC child: after durable failure evidence and settled run(),
+    // do not let a stalled PG socket keep a failed executor alive indefinitely.
+    // This exits only this process; it does NOT imply Docker work was cancelled.
+    const deadline = setTimeout(() => process.exit(2), 1000);
+    deadline.unref();
+    if (process.connected)
+      process.send?.({ error: 'WORKER_FAILED' }, () => process.exit(2));
+    else process.exit(2);
   },
 );

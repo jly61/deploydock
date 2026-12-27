@@ -26,6 +26,8 @@ export interface Job {
   owner: string | null;
   input: Artifact;
   intent: unknown;
+  execution_epoch: number;
+  dispatch_count: number;
 }
 export async function job(p: Pool, id: string) {
   const r = await p.query<Job>('SELECT * FROM jobs WHERE id=$1', [id]);
@@ -34,7 +36,7 @@ export async function job(p: Pool, id: string) {
 }
 export async function claim(p: Pool, id: string) {
   const r = await p.query<Job>(
-    "UPDATE jobs SET state='Running',epoch=epoch+1,version=version+1,owner=$2,lease_until=clock_timestamp()+interval '5 minutes' WHERE id=$1 AND state='Queued' AND version=0 RETURNING *",
+    "UPDATE jobs SET state='Running',epoch=epoch+1,execution_epoch=epoch+1,version=version+1,owner=$2,lease_until=clock_timestamp()+interval '5 minutes' WHERE id=$1 AND state='Queued' AND version=0 RETURNING *",
     [id, String(process.pid)],
   );
   assert.equal(r.rowCount, 1);
@@ -45,6 +47,13 @@ export async function allowed(p: Pool, j: Job) {
   const r = await p.query(
     "SELECT id FROM jobs WHERE id=$1 AND state='Running' AND epoch=$2 AND owner=$3 AND version=$4 AND lease_until>clock_timestamp()",
     [j.id, j.epoch, j.owner, j.version],
+  );
+  assert.equal(r.rowCount, 1);
+}
+export async function dispatch(p: Pool, j: Job, index: number) {
+  const r = await p.query(
+    "UPDATE jobs SET dispatch_count=dispatch_count+1 WHERE id=$1 AND state='Running' AND epoch=$2 AND owner=$3 AND version=$4 AND lease_until>clock_timestamp() AND intent IS NOT NULL AND dispatch_count=$5",
+    [j.id, j.epoch, j.owner, j.version, index],
   );
   assert.equal(r.rowCount, 1);
 }

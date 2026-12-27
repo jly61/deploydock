@@ -43,6 +43,11 @@ for run in runs:
         record['buildLogTail']=(root/'build.log').read_text()[-6000:]
     if (root/'app-error.txt').exists():
         record['appFailureLog']=(root/'app-error.txt').read_text()[-3000:]
+    record['workerErrors'] = {}
+    for error_file in sorted(root.glob('*.worker-error.json')):
+        if re.fullmatch(r'[0-9a-f-]{36}\.worker-error\.json', error_file.name):
+            error = json.loads(error_file.read_text())
+            record['workerErrors'][error_file.name] = {key:error[key] for key in ['name','code','failure','activeResources'] if key in error}
     result['runs'].append(record)
 paths = list(repo.glob('packages/docker-poc/src/recovery/*.ts')) + list(repo.glob('tests/fixtures/m0-04/*'))
 paths += [repo/p for p in ['pnpm-lock.yaml','packages/docker-poc/package.json','packages/docker-poc/src/resources.ts','packages/docker-poc/src/docker.ts','packages/docker-poc/src/runner.ts','packages/docker-poc/src/policy.ts']]

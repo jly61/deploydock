@@ -1,10 +1,11 @@
 import { z } from 'zod';
+import type { CallStatus } from './calls.js';
 export const artifactSchema = z
   .object({
     version: z.enum(['A', 'B']),
     sha: z.string().regex(/^[a-f0-9]{40}$/),
     image: z.string().regex(/^sha256:[a-f0-9]{64}$/),
-    tag: z.string().regex(/^ddm004-[a-f0-9]{16}:[ab]$/),
+    tag: z.string().regex(/^ddm004-[a-f0-9]{16}:(?:[ab]|isolated-copy)$/),
     databaseImage: z.string().regex(/^sha256:[a-f0-9]{64}$/),
     configVersion: z.literal('config-1'),
     configDigests: z
@@ -38,7 +39,7 @@ export function rollbackPreflight(input: {
 }
 export function recoveryDecision(input: {
   executorStopped: boolean;
-  calls: number;
+  callStatus: CallStatus;
   intent: boolean;
   targetVerified: boolean;
   unchanged: boolean;
@@ -46,8 +47,8 @@ export function recoveryDecision(input: {
 }): 'Succeeded' | 'Cancelled' | 'ReconciliationRequired' {
   if (!input.executorStopped || !input.dataProven)
     return 'ReconciliationRequired';
-  if (input.calls === 0 && input.unchanged) return 'Cancelled';
-  if (input.intent && input.calls > 0 && input.targetVerified)
+  if (input.callStatus === 'zero' && input.unchanged) return 'Cancelled';
+  if (input.intent && input.callStatus === 'completed' && input.targetVerified)
     return 'Succeeded';
   return 'ReconciliationRequired';
 }

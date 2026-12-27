@@ -17,7 +17,8 @@ import {
   requireCapacity,
   save,
 } from './io.js';
-import { rollbackPreflight } from './model.js';
+import type { Artifact } from './model.js';
+import { executeRollback } from './rollback.js';
 import { launch } from './process.js';
 import { setup, sourceFailures } from './fixture.js';
 const repo = process.cwd();
@@ -168,11 +169,14 @@ async function main() {
     assert.ok(Object.values(s).every((o) => healthy(o, c.artifacts[version])));
     return s;
   }
-  async function create(version: 'A' | 'B', kind = 'DEPLOY') {
+  async function create(
+    version: 'A' | 'B',
+    artifact: Artifact = c.artifacts[version],
+  ) {
     const id = randomUUID();
     await p.query(
       'INSERT INTO jobs(id,conflict_key,input,kind) VALUES($1,$2,$3,$4)',
-      [id, 'fixture-environment', JSON.stringify(c.artifacts[version]), kind],
+      [id, 'fixture-environment', JSON.stringify(artifact), 'DEPLOY'],
     );
     await save(root, `${id}.baseline`, await snapshots());
     return id;
@@ -202,10 +206,16 @@ async function main() {
     assert.equal((await w.exit).code, 0);
     return JSON.parse(
       await readFile(`${root}/${id}.recovery.json`, 'utf8'),
-    ) as { state: string; decision: string; starts: number; completed: number };
+    ) as {
+      state: string;
+      decision: string;
+      starts: number;
+      completed: number;
+      callStatus: string;
+    };
   }
-  async function deploy(version: 'A' | 'B', kind = 'DEPLOY') {
-    const id = await create(version, kind);
+  async function deploy(version: 'A' | 'B') {
+    const id = await create(version);
     const w = launch(root, id);
     assert.equal((await w.exit).code, 0);
     assert.equal((await job(p, id)).state, 'Succeeded');
@@ -429,6 +439,91 @@ async function main() {
       expiredLeaseDoesNotPermitTakeover: true,
     };
     await deploy('A');
+    stage = 'call-evidence-faults';
+    const callFaults = [];
+    for (const checkpoint of ['after-intent', 'after-apply']) {
+      const id = await create('B');
+      const w = launch(root, id, 'apply', checkpoint);
+      await w.stoppedAt();
+      await stopped(id, w, true);
+      const original = await readFile(`${root}/${id}.calls`, 'utf8');
+      const before = await snapshots();
+      for (const fault of checkpoint === 'after-intent'
+        ? ['missing', 'empty', 'malformed', 'wrong-job']
+        : [
+            'missing',
+            'wrong-epoch',
+            'wrong-side',
+            'reordered',
+            'unfinished',
+            'truncated-to-init',
+          ]) {
+        const records = original
+          .trimEnd()
+          .split('\n')
+          .map((line) => JSON.parse(line) as Record<string, unknown>);
+        if (fault === 'wrong-job' && records[0]) records[0].job = randomUUID();
+        if (fault === 'wrong-epoch' && records[2]) records[2].epoch = 999;
+        if (fault === 'wrong-side' && records[2]) records[2].side = 'peer';
+        if (fault === 'reordered') {
+          const start = records[1],
+            complete = records[2];
+          assert.ok(start && complete);
+          [records[1], records[2]] = [complete, start];
+        }
+        const bytes =
+          fault === 'empty'
+            ? ''
+            : fault === 'malformed'
+              ? '{broken}\n'
+              : (fault === 'unfinished'
+                  ? records.slice(0, -1)
+                  : fault === 'truncated-to-init'
+                    ? records.slice(0, 1)
+                    : records
+                )
+                  .map((r) => JSON.stringify(r))
+                  .join('\n') + '\n';
+        if (fault === 'missing') await unlink(`${root}/${id}.calls`);
+        else await writeFile(`${root}/${id}.calls`, bytes);
+        const first = await recover(id);
+        assert.equal(first.state, 'ReconciliationRequired');
+        await assert.rejects(() => create('A'));
+        assert.equal(
+          (await p.query('SELECT count(*) FROM releases WHERE job_id=$1', [id]))
+            .rows[0]?.count,
+          '0',
+        );
+        assert.deepEqual(await snapshots(), before);
+        const second = await recover(id);
+        assert.equal(second.state, 'ReconciliationRequired');
+        callFaults.push({
+          checkpoint,
+          fault,
+          id,
+          first,
+          second,
+          conflictRetained: true,
+          releaseCount: 0,
+          injectedBytes: fault === 'missing' ? null : bytes,
+        });
+        await writeFile(`${root}/${id}.calls`, original);
+      }
+      // Recovery may resume only after restoring the harness-retained authentic evidence.
+      const restored = await recover(id);
+      assert.equal(
+        restored.state,
+        checkpoint === 'after-intent' ? 'Cancelled' : 'Succeeded',
+      );
+      callFaults.push({
+        checkpoint,
+        id,
+        restored,
+        restoredFromOriginalHarnessEvidence: true,
+      });
+      if (checkpoint === 'after-apply') await deploy('A');
+    }
+    cases.callEvidenceFaults = callFaults;
     stage = 'rollback';
     const releaseA = await deploy('A');
     const releaseB = await deploy('B');
@@ -463,57 +558,9 @@ async function main() {
       active: true,
       compatibility: 'compatible',
     });
-    async function precheck(image = c.artifacts.A.image) {
-      const policy = JSON.parse(
-        await readFile(`${root}/rollback-policy.json`, 'utf8'),
-      ) as {
-        credentialVersion: string;
-        active: boolean;
-        compatibility: string;
-      };
-      const current = await snapshots();
-      const configsValid = (
-        await Promise.all(
-          (['primary', 'peer'] as const).map(
-            async (side) =>
-              createHash('sha256')
-                .update(await readFile(`${root}/${side}-A.json`))
-                .digest('hex') === c.artifacts.A.configDigests[side],
-          ),
-        )
-      ).every(Boolean);
-      const config = JSON.parse(
-        await readFile(`${root}/primary-A.json`, 'utf8'),
-      ) as { services: { app: { image: string }; db: { image: string } } };
-      return {
-        historicalVerified: historical.rowCount === 1,
-        artifactPresent: (await d.call(['image', 'inspect', image])).code === 0,
-        configPresent:
-          configsValid &&
-          createHash('sha256')
-            .update(await readFile(`${root}/primary-A.json`))
-            .digest('hex') === c.artifacts.A.configDigests.primary &&
-          config.services.app.image === c.artifacts.A.image &&
-          config.services.db.image === c.artifacts.A.databaseImage,
-        credentialActive:
-          policy.active &&
-          policy.credentialVersion === c.artifacts.A.credentialVersion,
-        compatibility: policy.compatibility,
-        volumeMatches: Object.entries(current).every(([side, o]) => {
-          const b = baseline[side];
-          return (
-            b &&
-            isDeepStrictEqual(
-              identity(o.inventory).volume,
-              identity(b.inventory).volume,
-            )
-          );
-        }),
-      };
-    }
-    const preflight = await precheck();
-    assert.equal(rollbackPreflight(preflight), undefined);
-    const rollback = await deploy('A', 'ROLLBACK');
+    const rollback = await executeRollback(root, c, p, releaseA);
+    assert.ok(rollback.id);
+    assert.equal(rollback.rejection, undefined);
     const afterRollback = await state('A');
     for (const side of ['primary', 'peer']) {
       const b = beforeRollback[side],
@@ -537,7 +584,7 @@ async function main() {
       releaseA,
       releaseB,
       rollback,
-      preflight,
+      preflight: rollback.checked,
       beforeRollback,
       afterRollback,
       historicalBStillRecorded: (
@@ -582,6 +629,36 @@ async function main() {
       ).trim(),
       runId,
     );
+    const savedConfigs = await Promise.all(
+      ['primary', 'peer'].map((side) => readFile(`${root}/${side}-A.json`)),
+    );
+    const copyArtifact = structuredClone(c.artifacts.A);
+    const copyConfigs: Buffer[] = [];
+    copyArtifact.image = copyId;
+    copyArtifact.tag = copyTag;
+    for (const [index, side] of (['primary', 'peer'] as const).entries()) {
+      const original = savedConfigs[index];
+      assert.ok(original);
+      const config = JSON.parse(original.toString()) as {
+        services: { app: { image: string } };
+      };
+      config.services.app.image = copyId;
+      await save(root, `${side}-A.json`, config);
+      copyConfigs.push(await readFile(`${root}/${side}-A.json`));
+      copyArtifact.configDigests[side] = createHash('sha256')
+        .update(await readFile(`${root}/${side}-A.json`))
+        .digest('hex');
+    }
+    const copyRelease = await create('A', copyArtifact);
+    assert.equal((await launch(root, copyRelease).exit).code, 0);
+    assert.equal((await job(p, copyRelease)).state, 'Succeeded');
+    for (const [index, side] of ['primary', 'peer'].entries()) {
+      const original = savedConfigs[index];
+      assert.ok(original);
+      await writeFile(`${root}/${side}-A.json`, original);
+    }
+    await deploy('A');
+    const refusalBaseline = await state('A');
     await d.text(['image', 'rm', copyTag]);
     assert.notEqual((await d.call(['image', 'inspect', copyId])).code, 0);
     const denied = [];
@@ -591,6 +668,7 @@ async function main() {
       'incompatible',
       'revoked',
       'configChanged',
+      'volumeChanged',
     ]) {
       await save(root, 'rollback-policy.json', {
         credentialVersion: 'fixture-1',
@@ -600,33 +678,148 @@ async function main() {
           : 'compatible',
       });
       const originalConfig = await readFile(`${root}/primary-A.json`);
-      let checked;
+      const release = reason === 'missing' ? copyRelease : releaseA;
+      const originalHistory = (
+        await p.query<{ evidence: unknown }>(
+          'SELECT evidence FROM releases WHERE job_id=$1',
+          [release],
+        )
+      ).rows[0];
+      assert.ok(originalHistory);
+      const beforeCounts = (
+        await p.query(
+          'SELECT (SELECT count(*) FROM jobs) AS jobs,(SELECT count(*) FROM releases) AS releases',
+        )
+      ).rows;
+      const beforeCommands = (await readFile(`${root}/commands.jsonl`, 'utf8'))
+        .trimEnd()
+        .split('\n').length;
+      let result;
       try {
+        if (reason === 'missing') {
+          for (const [index, side] of ['primary', 'peer'].entries()) {
+            const historicalConfig = copyConfigs[index];
+            assert.ok(historicalConfig);
+            await writeFile(`${root}/${side}-A.json`, historicalConfig);
+          }
+        }
         if (reason === 'configChanged')
           await writeFile(
             `${root}/primary-A.json`,
             Buffer.concat([originalConfig, Buffer.from('\n')]),
           );
-        checked = await precheck(
-          reason === 'missing' ? copyId : c.artifacts.A.image,
-        );
+        if (reason === 'volumeChanged') {
+          // Corrupt only the isolated control DB's historical volume reference;
+          // never detach, replace or delete a real data volume to inject this mismatch.
+          const changed = structuredClone(originalHistory.evidence) as {
+            inventory: { volume: { name: string } };
+          }[];
+          assert.ok(changed[0]);
+          changed[0].inventory.volume.name += '-unexpected';
+          await p.query('UPDATE releases SET evidence=$2 WHERE job_id=$1', [
+            release,
+            JSON.stringify(changed),
+          ]);
+        }
+        result = await executeRollback(root, c, p, release);
       } finally {
+        if (reason === 'missing') {
+          for (const [index, side] of ['primary', 'peer'].entries()) {
+            const original = savedConfigs[index];
+            assert.ok(original);
+            await writeFile(`${root}/${side}-A.json`, original);
+          }
+        }
         if (reason === 'configChanged')
           await writeFile(`${root}/primary-A.json`, originalConfig);
+        if (reason === 'volumeChanged')
+          await p.query('UPDATE releases SET evidence=$2 WHERE job_id=$1', [
+            release,
+            JSON.stringify(originalHistory.evidence),
+          ]);
       }
-
-      const rejection = rollbackPreflight(checked);
-      assert.ok(rejection);
-      assert.deepEqual(await state('A'), afterRollback);
+      assert.equal(
+        result.rejection,
+        {
+          missing: 'ARTIFACT_MISSING',
+          unknown: 'DATA_COMPATIBILITY_UNPROVEN',
+          incompatible: 'DATA_COMPATIBILITY_UNPROVEN',
+          revoked: 'CREDENTIAL_REVOKED',
+          configChanged: 'CONFIG_MISSING',
+          volumeChanged: 'VOLUME_CHANGED',
+        }[reason],
+      );
+      assert.ok(result.rejection);
+      assert.deepEqual(result.checked, {
+        historicalVerified: true,
+        artifactPresent: reason !== 'missing',
+        configPresent: reason !== 'configChanged',
+        credentialActive: reason !== 'revoked',
+        compatibility: ['unknown', 'incompatible'].includes(reason)
+          ? reason
+          : 'compatible',
+        volumeMatches: reason !== 'volumeChanged',
+      });
+      assert.equal(result.id, undefined);
+      const commands = (await readFile(`${root}/commands.jsonl`, 'utf8'))
+        .trimEnd()
+        .split('\n')
+        .slice(beforeCommands)
+        .map((line) => JSON.parse(line) as { args: string[] });
+      // Read-only subcommands plus exactly the two fixture observation programs.
+      const query = [
+        'psql',
+        '-U',
+        'postgres',
+        '-d',
+        'fixture',
+        '-Atc',
+        'SELECT marker FROM markers ORDER BY marker',
+      ];
+      const probe = [
+        'node',
+        '-e',
+        "fetch('http://127.0.0.1:3000').then(async r=>{if(!r.ok)process.exit(1);console.log(await r.text())}).catch(()=>process.exit(1))",
+      ];
+      assert.ok(
+        commands.every(
+          ({ args }) =>
+            (['container', 'network', 'volume', 'image'].includes(
+              args[4] ?? '',
+            ) &&
+              ['ls', 'inspect'].includes(args[5] ?? '')) ||
+            (args[4] === 'exec' &&
+              (isDeepStrictEqual(args.slice(6), query) ||
+                isDeepStrictEqual(args.slice(6), probe))),
+        ),
+      );
+      const afterCounts = (
+        await p.query(
+          'SELECT (SELECT count(*) FROM jobs) AS jobs,(SELECT count(*) FROM releases) AS releases',
+        )
+      ).rows;
+      assert.deepEqual(afterCounts, beforeCounts);
+      const after = await state('A');
+      assert.deepEqual(after, refusalBaseline);
+      assert.ok(
+        Object.values(after).every((o) =>
+          isDeepStrictEqual(o.data, ['new-B', 'old-A']),
+        ),
+      );
       denied.push({
         reason,
-        rejection,
-        checked,
+        release,
+        result,
+        beforeCounts,
+        afterCounts,
+        dockerMutationCalls: 0,
+        commands,
+        observations: after,
         missingCopyId: reason === 'missing' ? copyId : undefined,
+        volumeMismatchInjection:
+          reason === 'volumeChanged' ? 'historical-reference-only' : undefined,
         recoveryAdvice:
-          reason === 'missing'
-            ? 'Restore and verify the retained artifact from a trusted source; never rebuild a moving branch.'
-            : 'Restore the approved credential version or review compatibility before creating a new job.',
+          'Restore and verify the approved artifact/configuration/credential and volume identity, or review data compatibility before submitting a new rollback.',
       });
     }
     cases.rollbackRefusals = denied;
