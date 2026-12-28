@@ -1,0 +1,187 @@
+{
+  "run": "4e4e9e089769c939",
+  "root": "/home/ubuntu/dd05/4e4e9e089769c939",
+  "diskFreeBeforeBytes": 21385498624,
+  "historicalCountsBefore": {
+    "container": 74,
+    "network": 48,
+    "volume": 42
+  },
+  "commands": [
+    [
+      "node",
+      "/home/ubuntu/deploydock-m0-05/source-20261228a/packages/auth-poc/dist/experiment.js",
+      "/home/ubuntu/dd05/4e4e9e089769c939"
+    ]
+  ],
+  "versions": {
+    "kernel": "6.8.0-155-generic",
+    "arch": "aarch64",
+    "node": "v22.19.0",
+    "docker": "Docker version 29.1.3, build 29.1.3-0ubuntu3~24.04.2",
+    "git": "git version 2.43.0"
+  },
+  "resources": {
+    "containerId": "dbee6f11311f1e85ad853f540704d7c4b39e8f15947ba8d213e7870c398f2aca",
+    "containerName": "dd05-4e4e9e089769c939-pg",
+    "networkId": "ef6b8dc09d245781c12bd7354ec89e16ad8303469643a8c3030f1e3719b363d7",
+    "networkName": "dd05-4e4e9e089769c939",
+    "subnet": "10.240.31.208/28",
+    "volume": "dd05-4e4e9e089769c939-pg",
+    "postgresImageId": "sha256:b05ed042e6779f57c6a9b67eb475035c254a7ac8b6dfb1280491aa5bd83da3b8",
+    "port": "127.0.0.1:35783",
+    "memoryBytes": 268435456,
+    "cpus": 0.5
+  },
+  "postgresVersion": "17.12 (Debian 17.12-1.pgdg12+1)",
+  "experimentExitCode": 0,
+  "experiment": {
+    "run": "4e4e9e089769c939",
+    "startedAt": "2026-12-28T11:20:38.650Z",
+    "platform": "linux/arm64",
+    "node": "v22.19.0",
+    "realPrivateGitHub": {
+      "status": "BLOCKED",
+      "reason": "Separate test repository and dedicated GitHub App authorization not provided"
+    },
+    "bootstrapRollback": {
+      "status": "PASS",
+      "administrators": 0,
+      "audit": 0,
+      "injection": "after insert and audit, before COMMIT"
+    },
+    "bootstrapConcurrency": {
+      "status": "PASS",
+      "processes": 8,
+      "successes": 1,
+      "closed": 7,
+      "elapsedMs": 1087,
+      "restartCli": "CLOSED",
+      "hash": "Argon2id m=19456 KiB,t=2,p=1"
+    },
+    "sessionsPersistenceRotation": {
+      "status": "PASS",
+      "oldSessionStatus": 401,
+      "newSessionStatus": 200,
+      "afterHttpRestart": 200,
+      "initializeAfterRestart": 404,
+      "httpOnly": true,
+      "sameSite": "Strict",
+      "productionSecureConfiguration": "PASS",
+      "realHttps": "NOT RUN"
+    },
+    "httpCsrfOrigin": {
+      "status": "PASS",
+      "rejects": [
+        {
+          "scenario": "missing-csrf",
+          "status": 403,
+          "value": 0
+        },
+        {
+          "scenario": "wrong-csrf",
+          "status": 403,
+          "value": 0
+        },
+        {
+          "scenario": "untrusted-origin",
+          "status": 403,
+          "value": 0
+        },
+        {
+          "scenario": "missing-origin",
+          "status": 403,
+          "value": 0
+        }
+      ],
+      "authorizedWriteValue": 1,
+      "anonymousStatus": 401
+    },
+    "sessionEndings": {
+      "status": "PASS",
+      "logout": 401,
+      "activeRevocation": 401,
+      "databaseExpiry": 401,
+      "unauthorizedWrites": 401,
+      "businessValue": 1
+    },
+    "loginRateLimit": {
+      "status": "PASS",
+      "concurrentRequests": 10,
+      "denied": 5,
+      "throttled": 5,
+      "afterRestart": 429,
+      "policy": "global single-admin bucket: 5/min; no forwarded-IP trust"
+    },
+    "anonymousGit": {
+      "url": "https://github.com/octocat/Hello-World.git",
+      "branch": "master",
+      "expected": "7fd1a60b01f91b314f59955a4e4d4e80d8edf11d",
+      "actual": "7fd1a60b01f91b314f59955a4e4d4e80d8edf11d",
+      "status": "PASS",
+      "inheritedCredentialEnvironment": false,
+      "globalConfiguration": false,
+      "executedSourceScripts": false,
+      "transport": "direct"
+    },
+    "mockGitApp": {
+      "status": "PASS",
+      "kind": "LOCAL MOCK ONLY",
+      "expectedSha": "ed1a65f472df2b52d5ec42fd4ddda87b8e23b851",
+      "actualSha": "ed1a65f472df2b52d5ec42fd4ddda87b8e23b851",
+      "scopedRepositoryCount": 1,
+      "permissions": {
+        "contents": "read",
+        "metadata": "read"
+      },
+      "extraRepository": "DENIED",
+      "writePermission": "DENIED",
+      "expiredToken": "FETCH_DENIED",
+      "revokedToken": "FETCH_DENIED",
+      "independentToken": "FETCH_SUCCEEDED",
+      "installationRevoked": "FETCH_DENIED",
+      "badSha": "FETCH_DENIED",
+      "cleanCheckoutPerAttempt": true,
+      "helperCleanupNormalAndFailure": true
+    },
+    "secretScan": {
+      "status": "PASS",
+      "syntheticCanaries": 9,
+      "variantsPerCanary": 4,
+      "filesScanned": 198,
+      "gitUrlArgvEnvironment": "PASS",
+      "persistentConfiguration": "PASS",
+      "databasePlaintext": "ABSENT",
+      "logsAndErrorResponses": "ABSENT",
+      "buildContext": "ABSENT",
+      "imageConfigurationAndLayers": "ABSENT",
+      "imageScan": {
+        "status": "PASS",
+        "tarArchives": 2,
+        "gzipBlobs": 1,
+        "files": 11,
+        "archiveBytes": 13824
+      },
+      "scannerPositiveControl": "DETECTED",
+      "image": "deploydock-m005:4e4e9e089769c939",
+      "imageId": "sha256:b1b5bef1caa10fd9d9120d3b3aacfc099f5da79d499ce62c2e5ae151ec305ecc"
+    },
+    "status": "A_PASS_EXCEPT_ANY_EXPLICIT_BLOCKERS",
+    "finishedAt": "2026-12-28T11:20:45.183Z"
+  },
+  "postgresBusinessValue": "1",
+  "containerFinal": {
+    "id": "dbee6f11311f1e85ad853f540704d7c4b39e8f15947ba8d213e7870c398f2aca",
+    "status": "exited",
+    "exitCode": 0
+  },
+  "historicalResourcesUnchanged": true,
+  "diskFreeAfterBytes": 21335547904,
+  "diskGrowthBytes": 49950720,
+  "historicalCountsAfter": {
+    "container": 75,
+    "network": 49,
+    "volume": 43
+  },
+  "retention": "Own container stopped; own network, volume and fixture image retained. No delete or global cleanup."
+}

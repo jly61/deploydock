@@ -1,0 +1,139 @@
+{
+  "run": "3a012e35c3ca60d5",
+  "root": "/home/ubuntu/dd05/3a012e35c3ca60d5",
+  "diskFreeBeforeBytes": 21485199360,
+  "historicalCountsBefore": {
+    "container": 72,
+    "network": 46,
+    "volume": 40
+  },
+  "commands": [
+    [
+      "node",
+      "/home/ubuntu/deploydock-m0-05/source-20261228a/packages/auth-poc/dist/experiment.js",
+      "/home/ubuntu/dd05/3a012e35c3ca60d5"
+    ]
+  ],
+  "versions": {
+    "kernel": "6.8.0-155-generic",
+    "arch": "aarch64",
+    "node": "v22.19.0",
+    "docker": "Docker version 29.1.3, build 29.1.3-0ubuntu3~24.04.2",
+    "git": "git version 2.43.0"
+  },
+  "resources": {
+    "containerId": "0127fee51574d35558a8d318bfb705e2947571b691399d4173251a73706cb833",
+    "containerName": "dd05-3a012e35c3ca60d5-pg",
+    "networkId": "2ac63a6552fa38627e8617f7c470e75e5fee04ae570a3e7d8816e2d1a0a1896d",
+    "networkName": "dd05-3a012e35c3ca60d5",
+    "subnet": "10.240.91.16/28",
+    "volume": "dd05-3a012e35c3ca60d5-pg",
+    "postgresImageId": "sha256:b05ed042e6779f57c6a9b67eb475035c254a7ac8b6dfb1280491aa5bd83da3b8",
+    "port": "127.0.0.1:38431",
+    "memoryBytes": 268435456,
+    "cpus": 0.5
+  },
+  "postgresVersion": "17.12 (Debian 17.12-1.pgdg12+1)",
+  "experimentExitCode": 1,
+  "experiment": {
+    "run": "3a012e35c3ca60d5",
+    "startedAt": "2026-12-28T11:14:07.335Z",
+    "platform": "linux/arm64",
+    "node": "v22.19.0",
+    "realPrivateGitHub": {
+      "status": "BLOCKED",
+      "reason": "Separate test repository and dedicated GitHub App authorization not provided"
+    },
+    "bootstrapRollback": {
+      "status": "PASS",
+      "administrators": 0,
+      "audit": 0,
+      "injection": "after insert and audit, before COMMIT"
+    },
+    "bootstrapConcurrency": {
+      "status": "PASS",
+      "processes": 8,
+      "successes": 1,
+      "closed": 7,
+      "elapsedMs": 430,
+      "restartCli": "CLOSED",
+      "hash": "Argon2id m=19456 KiB,t=2,p=1"
+    },
+    "sessionsPersistenceRotation": {
+      "status": "PASS",
+      "oldSessionStatus": 401,
+      "newSessionStatus": 200,
+      "afterHttpRestart": 200,
+      "initializeAfterRestart": 404,
+      "httpOnly": true,
+      "sameSite": "Strict",
+      "productionSecureConfiguration": "PASS",
+      "realHttps": "NOT RUN"
+    },
+    "httpCsrfOrigin": {
+      "status": "PASS",
+      "rejects": [
+        {
+          "scenario": "missing-csrf",
+          "status": 403,
+          "value": 0
+        },
+        {
+          "scenario": "wrong-csrf",
+          "status": 403,
+          "value": 0
+        },
+        {
+          "scenario": "untrusted-origin",
+          "status": 403,
+          "value": 0
+        },
+        {
+          "scenario": "missing-origin",
+          "status": 403,
+          "value": 0
+        }
+      ],
+      "authorizedWriteValue": 1,
+      "anonymousStatus": 401
+    },
+    "sessionEndings": {
+      "status": "PASS",
+      "logout": 401,
+      "activeRevocation": 401,
+      "databaseExpiry": 401
+    },
+    "loginRateLimit": {
+      "status": "PASS",
+      "concurrentRequests": 10,
+      "denied": 5,
+      "throttled": 5,
+      "afterRestart": 429,
+      "policy": "global single-admin bucket: 5/min; no forwarded-IP trust"
+    },
+    "anonymousGit": {
+      "status": "BLOCKED",
+      "reason": "Anonymous public Git transport failed; no fallback credentials used"
+    },
+    "status": "FAIL",
+    "failure": {
+      "systemCode": "UNAVAILABLE",
+      "code": "PROCESS_FAILED"
+    },
+    "finishedAt": "2026-12-28T11:15:31.716Z"
+  },
+  "containerFinal": {
+    "id": "0127fee51574d35558a8d318bfb705e2947571b691399d4173251a73706cb833",
+    "status": "exited",
+    "exitCode": 0
+  },
+  "historicalResourcesUnchanged": true,
+  "diskFreeAfterBytes": 21435699200,
+  "diskGrowthBytes": 49500160,
+  "historicalCountsAfter": {
+    "container": 73,
+    "network": 47,
+    "volume": 41
+  },
+  "retention": "Own container stopped; own network, volume and fixture image retained. No delete or global cleanup."
+}

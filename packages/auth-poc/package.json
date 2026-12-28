@@ -1,0 +1,19 @@
+{
+  "name": "@deploydock/auth-poc",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "experiment": "node dist/experiment.js"
+  },
+  "dependencies": {
+    "@node-rs/argon2": "2.2.2",
+    "pg": "8.23.1"
+  },
+  "devDependencies": {
+    "@types/pg": "8.23.1"
+  }
+}

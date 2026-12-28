@@ -1,0 +1,60 @@
+{
+  "recordedAt": "2026-12-28T13:14:55.489225+00:00",
+  "diskFreeBytes": 21335404544,
+  "runningContainers": [],
+  "containers": [
+    {
+      "id": "dbee6f11311f1e85ad853f540704d7c4b39e8f15947ba8d213e7870c398f2aca",
+      "name": "/dd05-4e4e9e089769c939-pg",
+      "run": "4e4e9e089769c939",
+      "status": "exited",
+      "exitCode": 0
+    },
+    {
+      "id": "4e37c60df9d6e5df3af30022bace60864fd945c96cce6df0bea7dbd315775dc4",
+      "name": "/dd05-e8751b9a62aabf2f-pg",
+      "run": "e8751b9a62aabf2f",
+      "status": "exited",
+      "exitCode": 0
+    },
+    {
+      "id": "0127fee51574d35558a8d318bfb705e2947571b691399d4173251a73706cb833",
+      "name": "/dd05-3a012e35c3ca60d5-pg",
+      "run": "3a012e35c3ca60d5",
+      "status": "exited",
+      "exitCode": 0
+    },
+    {
+      "id": "d88437f07452205c127c689ca93187fc0844eb9117e6eba077df3558252e4c70",
+      "name": "/dd05-dc533cef044906b7-pg",
+      "run": "dc533cef044906b7",
+      "status": "exited",
+      "exitCode": 0
+    },
+    {
+      "id": "7169bb2c1f4a7ed93e52a93d9acf10cea94933cf3bdbbf6f40a88245dd552dd3",
+      "name": "/dd05-155f88900dec319c-pg",
+      "run": "155f88900dec319c",
+      "status": "exited",
+      "exitCode": 0
+    }
+  ],
+  "networks": [
+    "2ac63a6552fa dd05-3a012e35c3ca60d5",
+    "ef6b8dc09d24 dd05-4e4e9e089769c939",
+    "9cf0815721cb dd05-155f88900dec319c",
+    "079e8dc68b7a dd05-dc533cef044906b7",
+    "9318009f6855 dd05-e8751b9a62aabf2f"
+  ],
+  "volumes": [
+    "dd05-3a012e35c3ca60d5-pg",
+    "dd05-4e4e9e089769c939-pg",
+    "dd05-155f88900dec319c-pg",
+    "dd05-dc533cef044906b7-pg",
+    "dd05-e8751b9a62aabf2f-pg"
+  ],
+  "images": [
+    "947ca335edb0 deploydock-m005:e8751b9a62aabf2f 10.9kB",
+    "b1b5bef1caa1 deploydock-m005:4e4e9e089769c939 10.9kB"
+  ]
+}
