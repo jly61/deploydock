@@ -128,3 +128,7 @@ node packages/docker-poc/scripts/package-linux.mjs
 独立服务端 `packages/queue-poc` 验证 Prisma 事务、部分唯一索引、CAS/epoch、pg-boss 与 outbox，以及真实子进程故障恢复；不接入正式应用。请先阅读 [M0-03 报告与复跑步骤](docs/engineering/poc/m0-03.md)。
 
 在授权 `deploydock-test` VM 的新 `source-*` 目录安装、构建后执行 `sh tests/fixtures/m0-03/run-on-vm.sh`。每次创建专属 PostgreSQL 容器、固定回环端口、数据库、网络及数据卷；实验会停止/恢复本轮数据库，结束时只停止自有容器并保留数据。不得在现有开发数据库运行迁移或故障注入。普通 `pnpm test` 仅执行无数据库单元测试，不能替代真实PG验收。
+
+## M0-04 中断恢复与制品回滚 PoC（显式运行）
+
+`packages/docker-poc/src/recovery` 复用资源归属检查，在专用 Linux VM 上使用真实 Compose 和独立 PostgreSQL 验证 intent 断点、控制库暂停、状态核对及固定制品回滚。禁止在 Mac Docker 或现有项目上运行；入口每次创建新 run，收尾停止自身容器并保留数据卷。详见 [M0-04 报告、故障矩阵与复跑步骤](docs/engineering/poc/m0-04.md)。CI 不代替 VM 真实故障实验。
