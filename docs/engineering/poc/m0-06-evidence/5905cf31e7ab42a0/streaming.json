@@ -1,0 +1,157 @@
+{
+  "startedAt": "2026-12-29T23:53:34.290Z",
+  "status": "PASS",
+  "phase": "streaming",
+  "recovery": {
+    "restartRecoveredRevision": 2,
+    "repeatIdempotent": true,
+    "unknownActualBlocked": true,
+    "blindOverwrite": false
+  },
+  "ordering": {
+    "heldTransactionMs": 200,
+    "laterWriterBlocked": true,
+    "seq": [1, 2, 3],
+    "rollbackNoHole": true,
+    "persistedRedaction": true
+  },
+  "normal": {
+    "persistedContentSha256": "4321ba9a86be9f27af4f681054e72f60120053451f88dad9c3e174593a3bd008",
+    "proxyContentSha256": "4321ba9a86be9f27af4f681054e72f60120053451f88dad9c3e174593a3bd008",
+    "directContentSha256": "4321ba9a86be9f27af4f681054e72f60120053451f88dad9c3e174593a3bd008",
+    "writerElapsedMs": 14176.550070000001,
+    "measuredWriteRate": 70.5390236032228,
+    "events": 1000,
+    "payload": "short lines",
+    "concurrentStreams": 2,
+    "batch": 10,
+    "delayBetweenBatchesMs": 100,
+    "measuredEventsPerSecond": 68.85165053841574,
+    "writeStartToReceiveMs": {
+      "direct": {
+        "samples": 1000,
+        "p50": 43,
+        "p95": 165,
+        "p99": 184,
+        "max": 199
+      },
+      "proxyWithReconnect": {
+        "samples": 1000,
+        "p50": 43,
+        "p95": 174,
+        "p99": 203,
+        "max": 362
+      }
+    },
+    "commitAckToReceiveMs": {
+      "direct": {
+        "samples": 1000,
+        "p50": 38,
+        "p95": 159,
+        "p99": 175,
+        "max": 190
+      },
+      "proxy": {
+        "samples": 1000,
+        "p50": 37,
+        "p95": 168,
+        "p99": 194,
+        "max": 360
+      }
+    },
+    "missing": 0,
+    "duplicates": 0,
+    "ordered": true,
+    "disconnectedWhileWriterContinuedMs": 350,
+    "heartbeats": 41
+  },
+  "admissionProxyOnly": {
+    "concurrency": 4,
+    "ms": {
+      "samples": 100,
+      "p50": 3.090269000000262,
+      "p95": 5.98883300000125,
+      "p99": 22.780941999999413,
+      "max": 24.462824000000182
+    },
+    "actualDeploymentApi": "NOT RUN"
+  },
+  "retention": {
+    "status": "PASS",
+    "gap": {
+      "oldestAvailableSeq": 6,
+      "resumeAfter": 5
+    },
+    "resumedSeq": [6, 7, 8, 9, 10]
+  },
+  "session": {
+    "unauthenticated": 401,
+    "unauthorizedTask": 403,
+    "illegalCursor": 400,
+    "futureCursor": 400,
+    "expiryFromOpenMs": 834,
+    "revokeFromRequestMs": 30,
+    "reconnectAfterBoth": 401,
+    "liveEventsBeforeExpiry": 17,
+    "liveEventsBeforeRevoke": 2,
+    "eventsAfterClosedWhileWriterContinued": 0
+  },
+  "burst": {
+    "persistedContentSha256": "45d628d027de450bfa1fe34721d21cdadc2582f6282209b268ca254546cecf1e",
+    "normalContentSha256": "45d628d027de450bfa1fe34721d21cdadc2582f6282209b268ca254546cecf1e",
+    "replayContentSha256": "45d628d027de450bfa1fe34721d21cdadc2582f6282209b268ca254546cecf1e",
+    "writerElapsedMs": 3753.6111039999996,
+    "measuredWriteRate": 2131.280992715222,
+    "events": 8000,
+    "payloadBytesApprox": 3906,
+    "concurrentStreams": 3,
+    "stoppedReaders": 2,
+    "measuredEventsPerSecond": 1136.2627394603912,
+    "normalClientLatencyMs": {
+      "samples": 8000,
+      "p50": 15,
+      "p95": 28,
+      "p99": 62,
+      "max": 75
+    },
+    "metrics": {
+      "active": 1,
+      "peakActive": 3,
+      "peakWritable": 63968,
+      "peakBatchBytes": 31737,
+      "slowClosed": 2,
+      "authClosed": 2,
+      "frames": 10715,
+      "peakRss": 78700544,
+      "rss": 78700544,
+      "poolTotal": 4,
+      "poolIdle": 4,
+      "poolWaiting": 0
+    },
+    "resumeFrom": 0,
+    "replayed": 8000,
+    "missing": 0,
+    "duplicates": 0
+  },
+  "released": {
+    "active": 0,
+    "peakActive": 3,
+    "peakWritable": 63968,
+    "peakBatchBytes": 31737,
+    "slowClosed": 2,
+    "authClosed": 2,
+    "frames": 18723,
+    "peakRss": 78962688,
+    "rss": 78962688,
+    "poolTotal": 4,
+    "poolIdle": 4,
+    "poolWaiting": 0
+  },
+  "postgres": {
+    "table_bytes": "1048576",
+    "index_bytes": "499712",
+    "total_bytes": "1548288",
+    "connections": 6
+  },
+  "finishedAt": "2026-12-29T23:53:58.162Z"
+}

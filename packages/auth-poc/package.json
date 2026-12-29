@@ -15,5 +15,10 @@
   },
   "devDependencies": {
     "@types/pg": "8.23.1"
+  },
+  "exports": {
+    "./security": "./dist/security.js",
+    "./store": "./dist/store.js",
+    "./git": "./dist/git.js"
   }
 }

@@ -1,0 +1,60 @@
+{
+  "status": "FAIL",
+  "failure": "PermissionError",
+  "run": "2918798881f90735",
+  "historicalContainers": 76,
+  "historicalUnchanged": true,
+  "diskBeforeBytes": 21213839360,
+  "diskAfterBytes": 21117468672,
+  "containers": [
+    {
+      "id": "905adee7c80dea1b0f98b61ef4dc9d57baa267021fe0125031b9bc90e949ca91",
+      "name": "/dd06-2918798881f90735-caddy-1",
+      "status": "exited",
+      "exitCode": 0,
+      "oomKilled": false
+    },
+    {
+      "id": "bce96520610ba4c50f20eb53b380b7e2143f1b4a20046c6881a9f0fcb8876ace",
+      "name": "/dd06-2918798881f90735-stream-1",
+      "status": "exited",
+      "exitCode": 0,
+      "oomKilled": false
+    },
+    {
+      "id": "0e57e2621a22f433116b71c2b2911288b79820b24747fea7ac1fffa5fbcbcb4b",
+      "name": "/dd06-2918798881f90735-postgres-1",
+      "status": "exited",
+      "exitCode": 0,
+      "oomKilled": false
+    },
+    {
+      "id": "df7500603f9d006cbe000aa4f299c35dafbc80e3484b2252fbe97456195e3a89",
+      "name": "/dd06-2918798881f90735-app-a-1",
+      "status": "exited",
+      "exitCode": 137,
+      "oomKilled": false
+    },
+    {
+      "id": "5f9c20f2571a553b8eb0232e63f01b991b73df4c7cef865d7cb696b7776b6ec2",
+      "name": "/dd06-2918798881f90735-init-1",
+      "status": "exited",
+      "exitCode": 0,
+      "oomKilled": false
+    },
+    {
+      "id": "c9de957150c1be3be2f138a479afd37b47a4b66ff37d8c4ec416e7f38bdd9504",
+      "name": "/dd06-2918798881f90735-app-b-1",
+      "status": "exited",
+      "exitCode": 137,
+      "oomKilled": false
+    }
+  ],
+  "volumes": [
+    "dd06-2918798881f90735_admin",
+    "dd06-2918798881f90735_pg",
+    "dd06-2918798881f90735_state"
+  ],
+  "networks": ["b5cbcc7a1a0d", "ffbc47b8d5bc", "321ecdc959a0"],
+  "volumesPreserved": true
+}

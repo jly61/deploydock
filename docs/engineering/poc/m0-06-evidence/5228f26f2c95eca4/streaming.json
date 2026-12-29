@@ -1,0 +1,144 @@
+{
+  "startedAt": "2026-12-29T23:51:05.266Z",
+  "status": "PASS",
+  "phase": "streaming",
+  "recovery": {
+    "restartRecoveredRevision": 2,
+    "repeatIdempotent": true,
+    "unknownActualBlocked": true,
+    "blindOverwrite": false
+  },
+  "ordering": {
+    "heldTransactionMs": 200,
+    "laterWriterBlocked": true,
+    "seq": [1, 2, 3],
+    "rollbackNoHole": true,
+    "persistedRedaction": true
+  },
+  "normal": {
+    "events": 1000,
+    "payload": "short lines",
+    "concurrentStreams": 2,
+    "batch": 10,
+    "delayBetweenBatchesMs": 100,
+    "measuredEventsPerSecond": 78.04349076852657,
+    "writeStartToReceiveMs": {
+      "direct": {
+        "samples": 1000,
+        "p50": 42,
+        "p95": 97,
+        "p99": 108,
+        "max": 121
+      },
+      "proxyWithReconnect": {
+        "samples": 1000,
+        "p50": 42,
+        "p95": 102,
+        "p99": 204,
+        "max": 313
+      }
+    },
+    "commitAckToReceiveMs": {
+      "direct": {
+        "samples": 1000,
+        "p50": 36,
+        "p95": 89,
+        "p99": 102,
+        "max": 112
+      },
+      "proxy": {
+        "samples": 1000,
+        "p50": 36,
+        "p95": 97,
+        "p99": 203,
+        "max": 307
+      }
+    },
+    "missing": 0,
+    "duplicates": 0,
+    "ordered": true,
+    "disconnectedWhileWriterContinuedMs": 350,
+    "heartbeats": 39
+  },
+  "admissionProxyOnly": {
+    "concurrency": 4,
+    "ms": {
+      "samples": 100,
+      "p50": 3.8853390000003856,
+      "p95": 8.865332000001217,
+      "p99": 28.157978999999614,
+      "max": 29.547593000001143
+    },
+    "actualDeploymentApi": "NOT RUN"
+  },
+  "retention": {
+    "status": "PASS",
+    "gap": {
+      "oldestAvailableSeq": 6,
+      "resumeAfter": 5
+    },
+    "resumedSeq": [6, 7, 8, 9, 10]
+  },
+  "session": {
+    "unauthenticated": 401,
+    "unauthorizedTask": 403,
+    "illegalCursor": 400,
+    "futureCursor": 400,
+    "expiryFromOpenMs": 831,
+    "revokeFromRequestMs": 43,
+    "reconnectAfterBoth": 401
+  },
+  "burst": {
+    "events": 8000,
+    "payloadBytesApprox": 3906,
+    "concurrentStreams": 3,
+    "stoppedReaders": 2,
+    "measuredEventsPerSecond": 1150.305283789773,
+    "normalClientLatencyMs": {
+      "samples": 8000,
+      "p50": 16,
+      "p95": 33,
+      "p99": 111,
+      "max": 209
+    },
+    "metrics": {
+      "active": 1,
+      "peakActive": 3,
+      "peakWritable": 64016,
+      "peakBatchBytes": 31737,
+      "slowClosed": 2,
+      "authClosed": 2,
+      "frames": 13723,
+      "peakRss": 78811136,
+      "rss": 78774272,
+      "poolTotal": 4,
+      "poolIdle": 4,
+      "poolWaiting": 0
+    },
+    "resumeFrom": 0,
+    "replayed": 8000,
+    "missing": 0,
+    "duplicates": 0
+  },
+  "released": {
+    "active": 0,
+    "peakActive": 3,
+    "peakWritable": 64016,
+    "peakBatchBytes": 31737,
+    "slowClosed": 2,
+    "authClosed": 2,
+    "frames": 21731,
+    "peakRss": 81817600,
+    "rss": 81817600,
+    "poolTotal": 4,
+    "poolIdle": 4,
+    "poolWaiting": 0
+  },
+  "postgres": {
+    "table_bytes": "1040384",
+    "index_bytes": "499712",
+    "total_bytes": "1540096",
+    "connections": 5
+  },
+  "finishedAt": "2026-12-29T23:51:26.850Z"
+}

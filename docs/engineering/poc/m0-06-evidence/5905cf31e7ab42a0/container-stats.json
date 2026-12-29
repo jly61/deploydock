@@ -1,0 +1,57 @@
+[
+  {
+    "BlockIO": "0B / 0B",
+    "CPUPerc": "0.00%",
+    "Container": "8efb6f704408",
+    "ID": "8efb6f704408",
+    "MemPerc": "11.23%",
+    "MemUsage": "28.75MiB / 256MiB",
+    "Name": "dd06-5905cf31e7ab42a0-stream-1",
+    "NetIO": "67.9MB / 69.5MB",
+    "PIDs": "11"
+  },
+  {
+    "BlockIO": "0B / 0B",
+    "CPUPerc": "0.00%",
+    "Container": "a4fa554d5421",
+    "ID": "a4fa554d5421",
+    "MemPerc": "9.11%",
+    "MemUsage": "11.66MiB / 128MiB",
+    "Name": "dd06-5905cf31e7ab42a0-caddy-1",
+    "NetIO": "65.5MB / 65.5MB",
+    "PIDs": "8"
+  },
+  {
+    "BlockIO": "0B / 67.6MB",
+    "CPUPerc": "3.82%",
+    "Container": "6a93bd9a3b36",
+    "ID": "6a93bd9a3b36",
+    "MemPerc": "8.37%",
+    "MemUsage": "32.16MiB / 384MiB",
+    "Name": "dd06-5905cf31e7ab42a0-postgres-1",
+    "NetIO": "35MB / 100MB",
+    "PIDs": "9"
+  },
+  {
+    "BlockIO": "0B / 0B",
+    "CPUPerc": "0.00%",
+    "Container": "7fb38c54d421",
+    "ID": "7fb38c54d421",
+    "MemPerc": "28.48%",
+    "MemUsage": "9.113MiB / 32MiB",
+    "Name": "dd06-5905cf31e7ab42a0-app-b-1",
+    "NetIO": "14.2kB / 10.7kB",
+    "PIDs": "7"
+  },
+  {
+    "BlockIO": "0B / 0B",
+    "CPUPerc": "0.00%",
+    "Container": "ba49c494e2f5",
+    "ID": "ba49c494e2f5",
+    "MemPerc": "26.29%",
+    "MemUsage": "8.414MiB / 32MiB",
+    "Name": "dd06-5905cf31e7ab42a0-app-a-1",
+    "NetIO": "2.65kB / 1.04kB",
+    "PIDs": "7"
+  }
+]
