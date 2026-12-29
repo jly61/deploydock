@@ -208,6 +208,7 @@ export const githubTransport: ApiTransport = async (
 export class InstallationAdapter {
   halted = false;
   verified = false;
+  private removalVerified = false;
   readonly statuses: { operation: string; status: number }[] = [];
   constructor(
     readonly config: AppConfig,
@@ -235,7 +236,7 @@ export class InstallationAdapter {
       throw error;
     }
   }
-  async verifyIdentity() {
+  private async verifyApp(expectedInstallations: number) {
     const app = await this.call('app.identity', 'GET', '/app', this.jwt());
     this.guarded(() => {
       requireCheck(app.status === 200, 'APP_IDENTITY_FAILED');
@@ -249,10 +250,13 @@ export class InstallationAdapter {
       checkPermissions(data['permissions']);
       requireCheck(
         data['installations_count'] === undefined ||
-          data['installations_count'] === 1,
+          data['installations_count'] === expectedInstallations,
         'INSTALLATION_SCOPE_EXCEEDED',
       );
     });
+  }
+  async verifyIdentity() {
+    await this.verifyApp(1);
     const install = await this.call(
       'installation.identity',
       'GET',
@@ -277,6 +281,34 @@ export class InstallationAdapter {
       checkPermissions(data['permissions']);
     });
     this.verified = true;
+  }
+  async verifyRemovedInstallation() {
+    this.verified = false;
+    await this.verifyApp(0);
+    const result = await this.call(
+      'installation.removed',
+      'GET',
+      `/app/installations/${this.config.installationId}`,
+      this.jwt(),
+    );
+    this.guarded(() =>
+      requireCheck(result.status === 404, 'REMOVAL_NOT_CONFIRMED'),
+    );
+    this.removalVerified = true;
+  }
+  async probeRemovedToken(): Promise<string> {
+    requireCheck(this.removalVerified && !this.halted, 'REMOVAL_NOT_VERIFIED');
+    const result = await this.call(
+      'removed.token.issue',
+      'POST',
+      `/app/installations/${this.config.installationId}/access_tokens`,
+      this.jwt(),
+      { repository_ids: [this.config.repositoryId], permissions },
+    );
+    this.guarded(() =>
+      requireCheck(result.status === 404, 'TOKEN_DENIAL_NOT_CONFIRMED'),
+    );
+    throw new AppFailure('INSTALLATION_REMOVED');
   }
   private checkRepository(value: unknown) {
     const repo = object(value);

@@ -1,0 +1,25 @@
+{
+  "run": "0d3c728294ac91eb",
+  "verifiedLocalEqualsVm": true,
+  "files": {
+    "packages/auth-poc/src/bootstrap.ts": "e524a71858a82ed4eac2fe1a7155a28c23c2999cf43d226081819858352cfcb6",
+    "packages/auth-poc/src/experiment.ts": "2bfb620c983338f1d4ea16334deb5065c0c9bd887e7d8981db1c7dfe79e2693d",
+    "packages/auth-poc/src/git.test.ts": "109565154989ce4a11730b9a298f3393ea597eb63a4e0697c84099c94c7c81dd",
+    "packages/auth-poc/src/git.ts": "d7e44d5bc54e35f6c3e2ad6123a755ff971d09fafae848146709e8938f5bd8d9",
+    "packages/auth-poc/src/github-app.test.ts": "634a9f4f1e0376ddd5da0e2d8664a1a910748fefb16914977108aa79da712960",
+    "packages/auth-poc/src/github-app.ts": "933755c426f125047d912192ea34fc3e1be35b58b652f92d6a3c151a9ed44c3a",
+    "packages/auth-poc/src/github-experiment.ts": "15506b38fdc913b8a901ff951b406e9b18f966bd0f44e6cf2d6b50552201fac5",
+    "packages/auth-poc/src/github-fixture.ts": "5325951bcbd1f20053279e63b095d29d7e416b3162f5a8b8a9f25d644e26129c",
+    "packages/auth-poc/src/github-removal-experiment.ts": "3238c508a8c1c92a8ab2ddc02d90b228c063c60792c21375546ddb0147df28c8",
+    "packages/auth-poc/src/http.ts": "8ac70356c05dd9a28c91b4d4bc5b01726a0c95cc872e0554e26a0cddd63298b5",
+    "packages/auth-poc/src/identity-experiment.ts": "02a0d329253dcbf6a86032f18e768c1b9c108d57a1b06836ce2e5933d15ae254",
+    "packages/auth-poc/src/installation-fetch.test.ts": "29c7e469ffe4a03205d8ba94fb532df515e00e731b67aa769a26dbf33e27dce1",
+    "packages/auth-poc/src/installation-fetch.ts": "f4ee6f36b4e95b644f423a99c75d400d10597445a7e7524b25475892c31ff19f",
+    "packages/auth-poc/src/mock-app.ts": "02e0da6ec53f53b4ae92907170feb7e259342ff80be7a290bdbc474ed49aaf57",
+    "packages/auth-poc/src/public-experiment.ts": "0e493d0bdd64de0d37f0a20ad2f19367c6a0454b61d291749cdd7d3d51cb41f0",
+    "packages/auth-poc/src/security.test.ts": "40acf418753f3bc6219c3057ae9f567136b5ce791498b356a1968c1cbc309939",
+    "packages/auth-poc/src/security.ts": "021559f85d33cee78ef833fc7ce09d751543a00267064118288e312106f00989",
+    "packages/auth-poc/src/source-experiment.ts": "fc39e3a25e72f0ae675b9e75f4c7c565c2bca64a9834afcad3c7012cb6c4cb1b",
+    "packages/auth-poc/src/store.ts": "5e5d8a2ab1778f5f0302ff049f5282e5f73bb6088fd4c202eef2ff26171a9f16"
+  }
+}

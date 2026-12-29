@@ -1,0 +1,14 @@
+{
+  "recordedAt": "2026-12-29T11:15:43.283559+00:00",
+  "historicalContainers": 75,
+  "historicalContainersUnchanged": true,
+  "containersAddedSinceBaseline": 1,
+  "fixtureRunning": true,
+  "networkMode": "none",
+  "memoryLimitBytes": 67108864,
+  "nanoCpus": 250000000,
+  "pidsLimit": 32,
+  "fixtureVolumeRetained": "dd05b-0d3c728294ac91eb",
+  "dockerMutatingCommandsInRemovalExperiment": 0,
+  "diskFreeBytes": 21313396736
+}

@@ -234,3 +234,81 @@ describe('real App adapter without real credentials in tests', () => {
     expect(await adapter.confirmDenied('synthetic')).toBe(401);
   });
 });
+
+describe('removed installation evidence', () => {
+  function removed(overrides: Record<string, ApiResult> = {}) {
+    return fixture({
+      '/app': {
+        status: 200,
+        body: { ...app, installations_count: 0 },
+        paginated: false,
+      },
+      '/app/installations/2': { status: 404, body: null, paginated: false },
+      '/app/installations/2/access_tokens': {
+        status: 404,
+        body: null,
+        paginated: false,
+      },
+      ...overrides,
+    });
+  }
+  it('requires verified App and original installation 404 before scoped issuance probe', async () => {
+    const { adapter, calls } = removed();
+    await expect(adapter.probeRemovedToken()).rejects.toThrow(
+      'REMOVAL_NOT_VERIFIED',
+    );
+    expect(calls).toHaveLength(0);
+    await adapter.verifyRemovedInstallation();
+    await expect(adapter.probeRemovedToken()).rejects.toThrow(
+      'INSTALLATION_REMOVED',
+    );
+    expect(calls.at(-1)).toEqual({
+      method: 'POST',
+      path: '/app/installations/2/access_tokens',
+      body: { repository_ids: [3], permissions },
+    });
+    expect(adapter.verified).toBe(false);
+    await expect(adapter.issue()).rejects.toThrow('IDENTITY_NOT_VERIFIED');
+  });
+  it.each([200, 401, 403, 500])(
+    'does not label installation status %s as removed',
+    async (status) => {
+      const { adapter, calls } = removed({
+        '/app/installations/2': { status, body: null, paginated: false },
+      });
+      await expect(adapter.verifyRemovedInstallation()).rejects.toThrow(
+        'REMOVAL_NOT_CONFIRMED',
+      );
+      await expect(adapter.probeRemovedToken()).rejects.toThrow(
+        'REMOVAL_NOT_VERIFIED',
+      );
+      expect(calls).toHaveLength(2);
+    },
+  );
+  it.each([201, 401, 403, 500])(
+    'does not label issuance status %s as expected denial',
+    async (status) => {
+      const { adapter } = removed({
+        '/app/installations/2/access_tokens': {
+          status,
+          body: tokenResult(),
+          paginated: false,
+        },
+      });
+      await adapter.verifyRemovedInstallation();
+      await expect(adapter.probeRemovedToken()).rejects.toThrow(
+        'TOKEN_DENIAL_NOT_CONFIRMED',
+      );
+      expect(adapter.halted).toBe(true);
+    },
+  );
+  it('stops before installation access if App scope exceeds expected removal state', async () => {
+    const { adapter, calls } = removed({
+      '/app': { status: 200, body: app, paginated: false },
+    });
+    await expect(adapter.verifyRemovedInstallation()).rejects.toThrow(
+      'INSTALLATION_SCOPE_EXCEEDED',
+    );
+    expect(calls).toHaveLength(1);
+  });
+});
