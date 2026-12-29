@@ -130,6 +130,7 @@ export async function credentialFetch(
   token: string,
   suffix: string,
   observations: string[],
+  operation: 'fetch' | 'refs' = 'fetch',
 ) {
   const temporary = join(root, `credential-${suffix}`);
   const checkout = join(root, `fetch-${suffix}`);
@@ -190,6 +191,13 @@ export async function credentialFetch(
     ];
     observations.push(JSON.stringify({ url, args, env }));
     await command('/usr/bin/git', [...args, 'init', '--quiet'], checkout, env);
+    if (operation === 'refs')
+      return await command(
+        '/usr/bin/git',
+        [...args, 'ls-remote', '--symref', url, 'HEAD', 'refs/heads/*'],
+        checkout,
+        env,
+      );
     await command(
       '/usr/bin/git',
       [...args, 'fetch', '--quiet', '--depth=1', url, sha],

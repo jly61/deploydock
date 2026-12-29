@@ -1,0 +1,10 @@
+{
+  "recordedAt": "2026-12-29T11:01:03.877485+00:00",
+  "historicalContainers": 75,
+  "historicalContainersUnchanged": true,
+  "newContainers": 1,
+  "diskFreeBytes": 21323194368,
+  "newNetworks": 0,
+  "newVolumes": 1,
+  "containerRetainedRunningForManualUninstall": true
+}
