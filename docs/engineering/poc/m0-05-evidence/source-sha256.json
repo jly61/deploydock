@@ -1,0 +1,26 @@
+{
+  "verifiedLocalEqualsVm": true,
+  "run": "4e4e9e089769c939",
+  "files": {
+    "packages/auth-poc/package.json": "85cb1bcd48cb71f11b657c21bacb92149a90e47c3ea3090d228c628b2b066a60",
+    "packages/auth-poc/src/bootstrap.ts": "e524a71858a82ed4eac2fe1a7155a28c23c2999cf43d226081819858352cfcb6",
+    "packages/auth-poc/src/experiment.ts": "2bfb620c983338f1d4ea16334deb5065c0c9bd887e7d8981db1c7dfe79e2693d",
+    "packages/auth-poc/src/git.test.ts": "109565154989ce4a11730b9a298f3393ea597eb63a4e0697c84099c94c7c81dd",
+    "packages/auth-poc/src/git.ts": "e588f3c84c8ea005ec8a8e98aefdae714198124cb1d96880a7f0145b7f759f08",
+    "packages/auth-poc/src/http.ts": "8ac70356c05dd9a28c91b4d4bc5b01726a0c95cc872e0554e26a0cddd63298b5",
+    "packages/auth-poc/src/identity-experiment.ts": "02a0d329253dcbf6a86032f18e768c1b9c108d57a1b06836ce2e5933d15ae254",
+    "packages/auth-poc/src/mock-app.ts": "02e0da6ec53f53b4ae92907170feb7e259342ff80be7a290bdbc474ed49aaf57",
+    "packages/auth-poc/src/public-experiment.ts": "0e493d0bdd64de0d37f0a20ad2f19367c6a0454b61d291749cdd7d3d51cb41f0",
+    "packages/auth-poc/src/security.test.ts": "40acf418753f3bc6219c3057ae9f567136b5ce791498b356a1968c1cbc309939",
+    "packages/auth-poc/src/security.ts": "021559f85d33cee78ef833fc7ce09d751543a00267064118288e312106f00989",
+    "packages/auth-poc/src/source-experiment.ts": "fc39e3a25e72f0ae675b9e75f4c7c565c2bca64a9834afcad3c7012cb6c4cb1b",
+    "packages/auth-poc/src/store.ts": "5e5d8a2ab1778f5f0302ff049f5282e5f73bb6088fd4c202eef2ff26171a9f16",
+    "packages/auth-poc/tsconfig.build.json": "f1ea4ca9eb00d14f35b5b92bbd9a1ea763ee3e6b9f7f40a1e62d9d46c3349163",
+    "packages/auth-poc/tsconfig.json": "ecaf131aa9787830bc5a9a8282c1e1905414b10fb17647586a335f863cfafbc8",
+    "tests/fixtures/m0-05/run-on-vm.py": "5837032be612ece2f514aa89090ff413c0d53297caf097694657a640a95b6f05",
+    "tests/fixtures/m0-05/scan-image.py": "96ef1cfa7422979bec5c3d423fc61f70e07743a6247aaeb0fc9b15c7c43904f5",
+    "tests/fixtures/m0-04/select-subnets.py": "7ac17b0fc377887ffeb5def16d0cebdd941456452c0cddb02f1aa570260e3c0c",
+    "pnpm-lock.yaml": "4490a28162082cad1ee16f17057fad84b5a8383a98e7be9165cec6f49f6f9186",
+    "tsconfig.base.json": "16fed12878a1d5f4ff83f5421f12039a6317ca2e325458c62d4c41e4d568e953"
+  }
+}

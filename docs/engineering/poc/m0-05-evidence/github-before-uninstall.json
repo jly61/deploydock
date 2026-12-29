@@ -1,0 +1,135 @@
+{
+  "run": "0d3c728294ac91eb",
+  "startedAt": "2026-12-29T10:59:46.462Z",
+  "stage": "human-checkpoint",
+  "installationRemoval": "BLOCKED_WAITING_FOR_MANUAL_UNINSTALL",
+  "naturalExpiry": "NOT RUN: one-hour TTL not artificially shortened",
+  "diskFreeBeforeBytes": 21323919360,
+  "identity": {
+    "status": "PASS",
+    "app": "MATCH",
+    "installation": "MATCH",
+    "repositorySelection": "selected",
+    "permissions": {
+      "contents": "read",
+      "metadata": "read"
+    },
+    "privateKeyLocation": "VM_ONLY",
+    "configMode": "0600",
+    "keyMode": "0600"
+  },
+  "tokenScope": {
+    "status": "PASS",
+    "repositories": 1,
+    "requestedRepositoryIds": 1,
+    "actualIdentity": "MATCH",
+    "expiresAt": "2026-12-29T11:59:48Z",
+    "issuedAt": "2026-12-29T10:59:49.187Z",
+    "permissions": {
+      "contents": "read",
+      "metadata": "read"
+    },
+    "installationWideRepositoryCount": "Not enumerated with an unrestricted token"
+  },
+  "fixedCommit": {
+    "status": "PASS",
+    "expected": "fd9911c84dde7ff4150a79c32c99175690b85389",
+    "actual": "fd9911c84dde7ff4150a79c32c99175690b85389",
+    "refsCount": 3,
+    "executedSourceScripts": false
+  },
+  "beforeTokenRevocation": {
+    "containerId": "aa3d8777a4d9e5846c7c03f84804d35eada244ab4d39f26347fc75c846c3fa65",
+    "name": "dd05b-0d3c728294ac91eb",
+    "running": true,
+    "startedAt": "2026-12-29T10:59:54.124218997Z",
+    "restartCount": 0,
+    "imageId": "sha256:4a4884e8a44826194dff92ba316264f392056cbe243dcc9fd3551e71cea02b90",
+    "volume": "dd05b-0d3c728294ac91eb",
+    "volumeCreatedAt": "2026-12-29T18:59:53+08:00",
+    "dataSha256": "e07d3310a01d1e95d1e73b780bf4470d07fd040c39eadd9c0f7116f5c2d97e4e"
+  },
+  "tokenRevocation": {
+    "status": "PASS",
+    "revokeHttp": 204,
+    "invalidTokenHttp": 401,
+    "cleanDirectoryFetch": "DENIED",
+    "fallbackIdentity": false
+  },
+  "tokenReissue": {
+    "status": "PASS",
+    "newTokenDistinct": true,
+    "fixedShaFetch": "PASS",
+    "expiresAt": "2026-12-29T12:00:04Z",
+    "containerAndDataUnchanged": true
+  },
+  "beforeManualUninstall": {
+    "containerId": "aa3d8777a4d9e5846c7c03f84804d35eada244ab4d39f26347fc75c846c3fa65",
+    "name": "dd05b-0d3c728294ac91eb",
+    "running": true,
+    "startedAt": "2026-12-29T10:59:54.124218997Z",
+    "restartCount": 0,
+    "imageId": "sha256:4a4884e8a44826194dff92ba316264f392056cbe243dcc9fd3551e71cea02b90",
+    "volume": "dd05b-0d3c728294ac91eb",
+    "volumeCreatedAt": "2026-12-29T18:59:53+08:00",
+    "dataSha256": "e07d3310a01d1e95d1e73b780bf4470d07fd040c39eadd9c0f7116f5c2d97e4e"
+  },
+  "secretHandling": {
+    "status": "PASS",
+    "scannedFiles": 87,
+    "jwtAndTokensPersisted": false,
+    "allIssuedTokensRevoked": true,
+    "credentialHelpersRemoved": true,
+    "keyCopiedToMacOrImage": false,
+    "authorizationIdentityFingerprint": "b4cb41f599db9f83ace2455809702277a78c99e796998b3ae0a86e47fef19c0f"
+  },
+  "status": "READY_FOR_MANUAL_UNINSTALL",
+  "tokenCleanup": {
+    "remainingUnconfirmed": 0,
+    "accessHalted": false
+  },
+  "apiStatusEvidence": [
+    {
+      "operation": "app.identity",
+      "status": 200
+    },
+    {
+      "operation": "installation.identity",
+      "status": 200
+    },
+    {
+      "operation": "token.issue",
+      "status": 201
+    },
+    {
+      "operation": "token.repositories",
+      "status": 200
+    },
+    {
+      "operation": "token.revoke",
+      "status": 204
+    },
+    {
+      "operation": "token.denied",
+      "status": 401
+    },
+    {
+      "operation": "token.issue",
+      "status": 201
+    },
+    {
+      "operation": "token.repositories",
+      "status": 200
+    },
+    {
+      "operation": "token.revoke",
+      "status": 204
+    },
+    {
+      "operation": "token.denied",
+      "status": 401
+    }
+  ],
+  "diskFreeAfterBytes": 21323202560,
+  "finishedAt": "2026-12-29T11:00:14.937Z"
+}

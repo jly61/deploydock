@@ -1,0 +1,56 @@
+{
+  "run": "155f88900dec319c",
+  "root": "/home/ubuntu/dd05/155f88900dec319c",
+  "diskFreeBeforeBytes": 21581795328,
+  "historicalCountsBefore": {
+    "container": 70,
+    "network": 44,
+    "volume": 38
+  },
+  "commands": [
+    [
+      "node",
+      "/home/ubuntu/deploydock-m0-05/source-20261228a/packages/auth-poc/dist/experiment.js",
+      "/home/ubuntu/dd05/155f88900dec319c"
+    ]
+  ],
+  "versions": {
+    "kernel": "6.8.0-155-generic",
+    "arch": "aarch64",
+    "node": "v22.19.0",
+    "docker": "Docker version 29.1.3, build 29.1.3-0ubuntu3~24.04.2",
+    "git": "git version 2.43.0"
+  },
+  "postgresVersion": "17.12 (Debian 17.12-1.pgdg12+1)",
+  "experimentExitCode": 1,
+  "experiment": {
+    "run": "155f88900dec319c",
+    "startedAt": "2026-12-28T11:12:44.226Z",
+    "platform": "linux/arm64",
+    "node": "v22.19.0",
+    "realPrivateGitHub": {
+      "status": "BLOCKED",
+      "reason": "Separate test repository and dedicated GitHub App authorization not provided"
+    },
+    "status": "FAIL",
+    "failure": {
+      "code": "EXPERIMENT_FAILED"
+    },
+    "finishedAt": "2026-12-28T11:12:44.232Z"
+  },
+  "harnessFailure": "COMMAND_FAILED: /usr/bin/sudo -n docker exec",
+  "containerFinal": {
+    "id": "7169bb2c1f4a7ed93e52a93d9acf10cea94933cf3bdbbf6f40a88245dd552dd3",
+    "status": "exited",
+    "exitCode": 0
+  },
+  "historicalResourcesUnchanged": true,
+  "diskFreeAfterBytes": 21533515776,
+  "diskGrowthBytes": 48279552,
+  "historicalCountsAfter": {
+    "container": 71,
+    "network": 45,
+    "volume": 39
+  },
+  "retention": "Own container stopped; own network, volume and fixture image retained. No delete or global cleanup."
+}

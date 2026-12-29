@@ -1,0 +1,68 @@
+{
+  "run": "dc533cef044906b7",
+  "root": "/home/ubuntu/dd05/dc533cef044906b7",
+  "diskFreeBeforeBytes": 21533499392,
+  "historicalCountsBefore": {
+    "container": 71,
+    "network": 45,
+    "volume": 39
+  },
+  "commands": [
+    [
+      "node",
+      "/home/ubuntu/deploydock-m0-05/source-20261228a/packages/auth-poc/dist/experiment.js",
+      "/home/ubuntu/dd05/dc533cef044906b7"
+    ]
+  ],
+  "versions": {
+    "kernel": "6.8.0-155-generic",
+    "arch": "aarch64",
+    "node": "v22.19.0",
+    "docker": "Docker version 29.1.3, build 29.1.3-0ubuntu3~24.04.2",
+    "git": "git version 2.43.0"
+  },
+  "resources": {
+    "containerId": "d88437f07452205c127c689ca93187fc0844eb9117e6eba077df3558252e4c70",
+    "containerName": "dd05-dc533cef044906b7-pg",
+    "networkId": "079e8dc68b7ac4682f1e81feaedbb516eccdc4c04a4c7342e76e3c480e94140d",
+    "networkName": "dd05-dc533cef044906b7",
+    "subnet": "10.240.43.32/28",
+    "volume": "dd05-dc533cef044906b7-pg",
+    "postgresImageId": "sha256:b05ed042e6779f57c6a9b67eb475035c254a7ac8b6dfb1280491aa5bd83da3b8",
+    "port": "127.0.0.1:49831",
+    "memoryBytes": 268435456,
+    "cpus": 0.5
+  },
+  "postgresVersion": "17.12 (Debian 17.12-1.pgdg12+1)",
+  "experimentExitCode": 1,
+  "experiment": {
+    "run": "dc533cef044906b7",
+    "startedAt": "2026-12-28T11:13:18.598Z",
+    "platform": "linux/arm64",
+    "node": "v22.19.0",
+    "realPrivateGitHub": {
+      "status": "BLOCKED",
+      "reason": "Separate test repository and dedicated GitHub App authorization not provided"
+    },
+    "status": "FAIL",
+    "failure": {
+      "code": "EXPERIMENT_FAILED"
+    },
+    "finishedAt": "2026-12-28T11:13:18.602Z"
+  },
+  "harnessFailure": "COMMAND_FAILED: /usr/bin/sudo -n docker exec",
+  "containerFinal": {
+    "id": "d88437f07452205c127c689ca93187fc0844eb9117e6eba077df3558252e4c70",
+    "status": "exited",
+    "exitCode": 0
+  },
+  "historicalResourcesUnchanged": true,
+  "diskFreeAfterBytes": 21485223936,
+  "diskGrowthBytes": 48275456,
+  "historicalCountsAfter": {
+    "container": 72,
+    "network": 46,
+    "volume": 40
+  },
+  "retention": "Own container stopped; own network, volume and fixture image retained. No delete or global cleanup."
+}

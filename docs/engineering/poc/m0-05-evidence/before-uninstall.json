@@ -1,0 +1,15 @@
+{
+  "run": "0d3c728294ac91eb",
+  "fixedSha": "fd9911c84dde7ff4150a79c32c99175690b85389",
+  "baseline": {
+    "containerId": "aa3d8777a4d9e5846c7c03f84804d35eada244ab4d39f26347fc75c846c3fa65",
+    "name": "dd05b-0d3c728294ac91eb",
+    "running": true,
+    "startedAt": "2026-12-29T10:59:54.124218997Z",
+    "restartCount": 0,
+    "imageId": "sha256:4a4884e8a44826194dff92ba316264f392056cbe243dcc9fd3551e71cea02b90",
+    "volume": "dd05b-0d3c728294ac91eb",
+    "volumeCreatedAt": "2026-12-29T18:59:53+08:00",
+    "dataSha256": "e07d3310a01d1e95d1e73b780bf4470d07fd040c39eadd9c0f7116f5c2d97e4e"
+  }
+}

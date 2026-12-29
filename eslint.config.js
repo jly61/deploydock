@@ -21,6 +21,8 @@ export default tseslint.config(
         {
           patterns: [
             '@deploydock/docker-poc',
+            '@deploydock/auth-poc',
+            '**/auth-poc/**',
             '@deploydock/queue-poc',
             '**/queue-poc/**',
             '**/docker-poc/**',
@@ -48,6 +50,8 @@ export default tseslint.config(
             '**/api/**',
             '**/worker/**',
             '@deploydock/docker-poc',
+            '@deploydock/auth-poc',
+            '**/auth-poc/**',
             '@deploydock/queue-poc',
             '**/queue-poc/**',
             '**/docker-poc/**',
