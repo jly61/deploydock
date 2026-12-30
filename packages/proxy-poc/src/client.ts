@@ -1,5 +1,6 @@
 import { request, type IncomingMessage } from 'node:http';
 import { setTimeout as sleep } from 'node:timers/promises';
+import { errorEvidence } from './probe.js';
 import { check } from './model.js';
 export type Event = {
   seq: number;
@@ -15,6 +16,11 @@ export class Client {
   status = 0;
   response?: IncomingMessage;
   closedAt = 0;
+  readonly lifecycle: {
+    event: string;
+    at: string;
+    error?: ReturnType<typeof errorEvidence>;
+  }[] = [];
   constructor(
     readonly host: string,
     readonly job: string,
@@ -36,15 +42,21 @@ export class Client {
           },
         },
         (res) => {
+          this.lifecycle.push({ event: 'open', at: new Date().toISOString() });
           this.status = res.statusCode ?? 0;
           this.response = res;
-          const close = () => {
+          const close = (event: string, error?: unknown) => {
+            this.lifecycle.push({
+              event,
+              at: new Date().toISOString(),
+              ...(error ? { error: errorEvidence(error) } : {}),
+            });
             this.ended = true;
             this.closedAt ||= Date.now();
           };
-          res.on('close', close);
-          res.on('end', close);
-          res.on('error', close);
+          res.on('close', () => close('close'));
+          res.on('end', () => close('end'));
+          res.on('error', (error) => close('error', error));
           if (this.paused) {
             res.pause();
             resolve();
@@ -83,6 +95,10 @@ export class Client {
     });
   }
   close() {
+    this.lifecycle.push({
+      event: 'clientCloseRequested',
+      at: new Date().toISOString(),
+    });
     this.response?.destroy();
   }
   async count(n: number, timeout = 15000) {

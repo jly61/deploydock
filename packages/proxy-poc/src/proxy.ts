@@ -59,7 +59,15 @@ export async function validate(candidate: unknown) {
   }
 }
 export class ProxyControl {
-  constructor(readonly db: pg.Pool) {}
+  constructor(
+    readonly db: pg.Pool,
+    readonly trace: (event: {
+      event: string;
+      at: string;
+      revision: number;
+      status?: number;
+    }) => void = () => {},
+  ) {}
   async locked<T>(fn: (tx: pg.PoolClient) => Promise<T>) {
     const tx = await this.db.connect();
     await tx.query('SELECT pg_advisory_lock(6006)');
@@ -123,6 +131,11 @@ export class ProxyControl {
         "UPDATE proxy_state SET pending=$1,status='ReconciliationRequired' WHERE id=1",
         [candidate],
       );
+      this.trace({
+        event: 'loadStarted',
+        at: new Date().toISOString(),
+        revision: expected + 1,
+      });
       const loaded = await admin(
         'POST',
         '/load',
@@ -130,6 +143,12 @@ export class ProxyControl {
           ? { ...candidate, apps: { non_existing_module: {} } }
           : candidate,
       );
+      this.trace({
+        event: 'loadCompleted',
+        at: new Date().toISOString(),
+        revision: expected + 1,
+        status: loaded.status,
+      });
       check(loaded.status === 200, 'LOAD_FAILED');
       check(
         hash((await admin('GET', '/config/')).body) === hash(candidate),
@@ -137,10 +156,20 @@ export class ProxyControl {
       );
       if (fault === 'writeback')
         throw new Error('INJECTED_WRITEBACK_INTERRUPTION');
+      this.trace({
+        event: 'revisionWriteStarted',
+        at: new Date().toISOString(),
+        revision: expected + 1,
+      });
       await tx.query(
         "UPDATE proxy_state SET revision=$1,config=pending,pending=null,status='Ready' WHERE id=1",
         [expected + 1],
       );
+      this.trace({
+        event: 'revisionWriteAcknowledged',
+        at: new Date().toISOString(),
+        revision: expected + 1,
+      });
       return expected + 1;
     });
   }

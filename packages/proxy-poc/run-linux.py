@@ -3,6 +3,8 @@
 import datetime, hashlib, json, os, pathlib, secrets, socket, subprocess, sys, time
 assert socket.gethostname() == 'deploydock-test' and os.getuid() == 1000
 source = pathlib.Path(__file__).resolve().parents[2]
+review = len(sys.argv)>1 and sys.argv[1]=='reload-review'
+assert len(sys.argv)==1 or (len(sys.argv)==2 and review)
 run = secrets.token_hex(8)
 root = pathlib.Path('/home/ubuntu/deploydock-m0-06') / run
 root.mkdir(parents=True, mode=0o700)
@@ -74,14 +76,17 @@ try:
     data=json.loads(docker('inspect',cid))[0]
     assert set(data['HostConfig']['PortBindings'])=={'8080/tcp'}
     save('boundaries.json',{'apps':boundaries,'published':data['HostConfig']['PortBindings'],'adminPublished':False})
-    for phase in ['routing','streaming']:
+    for phase in (['reload'] if review else ['routing','streaming']):
         if phase=='streaming':
             old=json.loads(docker('inspect',cid))[0]['State']['StartedAt'];docker('restart',cid);time.sleep(1)
             new=json.loads(docker('inspect',cid))[0]['State']['StartedAt'];assert old!=new
             save('restart.json',{'containerId':cid,'beforeStartedAt':old,'afterStartedAt':new})
         name=prefix+'-'+phase
         owned.append(name)
-        try: output=docker(*base,'run','--name',name,'--no-deps','controller',phase,timeout=180); print(output,flush=True)
+        try:
+            args=['--entrypoint','node'] if review else []
+            command=['packages/proxy-poc/dist/reload-experiment.js'] if review else [phase]
+            output=docker(*base,'run','--name',name,'--no-deps',*args,'controller',*command,timeout=180); print(output,flush=True)
         except subprocess.CalledProcessError:
             p=evidence/(phase+'.json')
             if p.exists(): print(p.read_text(),flush=True)
@@ -93,6 +98,22 @@ try:
 except Exception as e:
     failure=type(e).__name__ # No command/env/raw container log disclosure.
 finally:
+    if review and 'cid' in locals():
+        try:
+            # Runtime logs only: allowlisted fields, never request headers/config/env.
+            raw=subprocess.run(['sudo','-n','docker','logs',cid],capture_output=True,text=True,timeout=10)
+            import re
+            logs=[]
+            for line in (raw.stdout+'\n'+raw.stderr).splitlines():
+                try: item=json.loads(line)
+                except ValueError: continue
+                item={k:v for k,v in item.items() if k in ['ts','level','logger','msg','error','duration']}
+                clean=re.sub(r'(?i)(bearer\s+|dd_session=|token=|password=|secret=)[^\s;"\\]+','[REDACTED]',json.dumps(item))
+                logs.append(json.loads(clean))
+            save('caddy-runtime.json',logs)
+        except Exception as error:
+            outcome='FAIL';failure='LOG_EVIDENCE_'+type(error).__name__
+            # Evidence failure must not skip stopping this run's containers.
     docker(*base,'stop',timeout=60)
     for name in owned:
         try:

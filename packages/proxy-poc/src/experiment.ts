@@ -5,6 +5,8 @@ import { AuthStore } from '@deploydock/auth-poc/store';
 import { check, config, hash, summary } from './model.js';
 import { db, schema, append, session } from './db.js';
 import { admin, validate, ProxyControl } from './proxy.js';
+import { probe, probeSummary, type Probe } from './probe.js';
+import { globalAgent } from 'node:http';
 import { Client, http, until } from './client.js';
 const pool = db();
 const result: Record<string, unknown> = {
@@ -69,7 +71,14 @@ async function routing() {
     'INSERT INTO proxy_state(id,revision,config) VALUES(1,0,$1)',
     [config(0)],
   );
-  const control = new ProxyControl(pool);
+  const timeline: {
+    event: string;
+    at: string;
+    revision: number;
+    status?: number;
+  }[] = [];
+  result['configurationTimeline'] = timeline;
+  const control = new ProxyControl(pool, (e) => timeline.push(e));
   await control.reconcile();
   check((await http('caddy', 'a.test')).text === 'A:a1', 'ROUTE_A');
   check((await http('caddy', 'b.test')).text === 'B', 'ROUTE_B');
@@ -94,14 +103,10 @@ async function routing() {
     'INVALID_CONFIG_CHANGED',
   );
   let probing = true;
-  const probes: { status: number; text: string; ms: number }[] = [];
-  const probe = (async () => {
+  const probes: Probe[] = [];
+  const probingTask = (async () => {
     while (probing) {
-      try {
-        probes.push(await http('caddy', 'b.test'));
-      } catch {
-        probes.push({ status: 0, text: 'FAILED', ms: 0 });
-      }
+      probes.push(await probe('caddy', globalAgent));
       await sleep(5);
     }
   })();
@@ -111,7 +116,7 @@ async function routing() {
   ]);
   await until(() => probes.length >= 50);
   probing = false;
-  await probe;
+  await probingTask;
   check(
     concurrent.filter((x) => x.status === 'fulfilled').length === 1,
     'CAS_WINNERS',
@@ -126,10 +131,7 @@ async function routing() {
     'CAS_CONFLICT',
   );
   result['bProbeEvidence'] = probes;
-  check(
-    probes.every((x) => x.status !== 200 || x.text === 'B'),
-    'B_ROUTE_MISROUTED',
-  );
+  check(probeSummary(probes).wrongRoute === 0, 'B_ROUTE_MISROUTED');
   check((await http('caddy', 'b.test')).text === 'B', 'B_ROUTE_NOT_RECOVERED');
   check((await http('caddy', 'a.test')).text === 'A:a2', 'A_NOT_SWITCHED');
   result['routing'] = {
@@ -139,8 +141,8 @@ async function routing() {
     concurrentWinners: 1,
     staleRejected: 1,
     bProbeSamples: probes.length,
-    bInterruptions: probes.filter((x) => x.status !== 200).length,
-    bLatencyMs: summary(probes.map((x) => x.ms)),
+    bInterruptions: probeSummary(probes).failures,
+    bStatistics: probeSummary(probes),
   };
   await rejection(() => control.apply(1, 'a1', 'load'), 'LOAD_FAILED');
   check(

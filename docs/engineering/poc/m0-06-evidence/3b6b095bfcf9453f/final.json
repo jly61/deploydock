@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "failure": null,
+  "run": "3b6b095bfcf9453f",
+  "historicalContainers": 112,
+  "historicalUnchanged": true,
+  "diskBeforeBytes": 20723625984,
+  "diskAfterBytes": 20623622144,
+  "containers": [
+    {
+      "id": "c6ff0a27117a3b5747acead9d570f7bfbed585834368a43d8d3f40a7aabbb97b",
+      "name": "/dd06-3b6b095bfcf9453f-reload",
+      "status": "exited",
+      "exitCode": 0,
+      "oomKilled": false
+    },
+    {
+      "id": "18dadabddc1d063502cbce1b36644241cf33afdc65668a0db9abe75d35e270ce",
+      "name": "/dd06-3b6b095bfcf9453f-stream-1",
+      "status": "exited",
+      "exitCode": 0,
+      "oomKilled": false
+    },
+    {
+      "id": "4f8dc0d617c7cf221ce584d701acbd3e00b8f3a266bb9c00feaacaa9aa60ccef",
+      "name": "/dd06-3b6b095bfcf9453f-caddy-1",
+      "status": "exited",
+      "exitCode": 0,
+      "oomKilled": false
+    },
+    {
+      "id": "8ed62cf50132029a7bed6e8d4fd010be31005b6d144edabb2209d6f2ec42a4f6",
+      "name": "/dd06-3b6b095bfcf9453f-postgres-1",
+      "status": "exited",
+      "exitCode": 0,
+      "oomKilled": false
+    },
+    {
+      "id": "8aeb707ccb49bbf24621e153808e7053cfe8241f7a0d351cbef0126db7dd9ce5",
+      "name": "/dd06-3b6b095bfcf9453f-app-a-1",
+      "status": "exited",
+      "exitCode": 0,
+      "oomKilled": false
+    },
+    {
+      "id": "bd8266954fbbf70ceb876893a11f9e04fb657dbb69b1d8a4c2c104d2eceb9df2",
+      "name": "/dd06-3b6b095bfcf9453f-init-1",
+      "status": "exited",
+      "exitCode": 0,
+      "oomKilled": false
+    },
+    {
+      "id": "20beeb2a2398c2b4116b964e9f1b1c06d45a2bb4892abd295dcaf16e9b8ec05a",
+      "name": "/dd06-3b6b095bfcf9453f-app-b-1",
+      "status": "exited",
+      "exitCode": 0,
+      "oomKilled": false
+    }
+  ],
+  "volumes": [
+    "dd06-3b6b095bfcf9453f_admin",
+    "dd06-3b6b095bfcf9453f_pg",
+    "dd06-3b6b095bfcf9453f_state"
+  ],
+  "networks": ["e6fa716b633a", "a1d7ca11f8ff", "0f722f585e28"],
+  "volumesPreserved": true
+}

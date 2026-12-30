@@ -1,0 +1,1646 @@
+{
+  "runStatus": "PASS",
+  "switches": 80,
+  "clock": "same VM UTC; wall timestamps 1ms resolution, durations monotonic",
+  "cells": [
+    {
+      "id": "baseline-reuse-1",
+      "summary": {
+        "requests": 500,
+        "success": 500,
+        "failures": 0,
+        "successLatencyMs": {
+          "samples": 500,
+          "p50": 1.4748529999997118,
+          "p95": 8.699373999999807,
+          "p99": 18.07621999999992,
+          "max": 37.824748
+        },
+        "failureLatencyMs": null,
+        "reused": 499,
+        "connections": 1,
+        "wrongRoute": 0,
+        "resets": 0,
+        "timeouts": 0,
+        "http5xx": 0
+      },
+      "sse": {
+        "written": 324,
+        "received": 324,
+        "reconnects": [],
+        "streams": [
+          {
+            "lifecycle": [
+              {
+                "event": "open",
+                "at": "2026-12-30T13:47:31.090Z"
+              },
+              {
+                "event": "clientCloseRequested",
+                "at": "2026-12-30T13:47:41.558Z"
+              },
+              {
+                "event": "close",
+                "at": "2026-12-30T13:47:41.560Z"
+              }
+            ],
+            "received": 324,
+            "first": 1,
+            "last": 324
+          }
+        ],
+        "persistedSha256": "e384c18b00d0cac37449cfafd128c36c556e040d44e60d3addc3383f968dcb13",
+        "receivedSha256": "e384c18b00d0cac37449cfafd128c36c556e040d44e60d3addc3383f968dcb13",
+        "observedDisconnects": 0,
+        "complete": true,
+        "duplicates": 0
+      }
+    },
+    {
+      "id": "switch-reuse-1",
+      "summary": {
+        "requests": 500,
+        "success": 493,
+        "failures": 7,
+        "successLatencyMs": {
+          "samples": 493,
+          "p50": 1.4250040000006265,
+          "p95": 6.870366000001013,
+          "p99": 24.027688999998645,
+          "max": 53.63848499999949
+        },
+        "failureLatencyMs": {
+          "samples": 7,
+          "p50": 0.3268950000001496,
+          "p95": 2.574797999999646,
+          "p99": 2.574797999999646,
+          "max": 2.574797999999646
+        },
+        "reused": 479,
+        "connections": 21,
+        "wrongRoute": 0,
+        "resets": 7,
+        "timeouts": 0,
+        "http5xx": 0
+      },
+      "sse": {
+        "written": 310,
+        "received": 310,
+        "reconnects": [],
+        "streams": [
+          {
+            "lifecycle": [
+              {
+                "event": "open",
+                "at": "2026-12-30T13:47:41.580Z"
+              },
+              {
+                "event": "clientCloseRequested",
+                "at": "2026-12-30T13:47:51.438Z"
+              },
+              {
+                "event": "close",
+                "at": "2026-12-30T13:47:51.439Z"
+              }
+            ],
+            "received": 310,
+            "first": 1,
+            "last": 310
+          }
+        ],
+        "persistedSha256": "576f496e628e7a77c3adbf70237228fafb9966b9d1c92a2edc44fb8cb9e4046b",
+        "receivedSha256": "576f496e628e7a77c3adbf70237228fafb9966b9d1c92a2edc44fb8cb9e4046b",
+        "observedDisconnects": 0,
+        "complete": true,
+        "duplicates": 0
+      }
+    },
+    {
+      "id": "baseline-new-1",
+      "summary": {
+        "requests": 500,
+        "success": 500,
+        "failures": 0,
+        "successLatencyMs": {
+          "samples": 500,
+          "p50": 1.9735550000004878,
+          "p95": 4.8339390000001,
+          "p99": 12.823688999997103,
+          "max": 49.535682999998244
+        },
+        "failureLatencyMs": null,
+        "reused": 0,
+        "connections": 500,
+        "wrongRoute": 0,
+        "resets": 0,
+        "timeouts": 0,
+        "http5xx": 0
+      },
+      "sse": {
+        "written": 301,
+        "received": 301,
+        "reconnects": [],
+        "streams": [
+          {
+            "lifecycle": [
+              {
+                "event": "open",
+                "at": "2026-12-30T13:47:51.451Z"
+              },
+              {
+                "event": "clientCloseRequested",
+                "at": "2026-12-30T13:47:59.061Z"
+              },
+              {
+                "event": "close",
+                "at": "2026-12-30T13:47:59.062Z"
+              }
+            ],
+            "received": 301,
+            "first": 1,
+            "last": 301
+          }
+        ],
+        "persistedSha256": "1e63d519b798d875d9f0bb46f439272581257a5e9e37143ef9ffc298ae9de562",
+        "receivedSha256": "1e63d519b798d875d9f0bb46f439272581257a5e9e37143ef9ffc298ae9de562",
+        "observedDisconnects": 0,
+        "complete": true,
+        "duplicates": 0
+      }
+    },
+    {
+      "id": "switch-new-1",
+      "summary": {
+        "requests": 500,
+        "success": 496,
+        "failures": 4,
+        "successLatencyMs": {
+          "samples": 496,
+          "p50": 1.9172230000040145,
+          "p95": 4.788876999999047,
+          "p99": 9.644313000000693,
+          "max": 334.6688380000014
+        },
+        "failureLatencyMs": {
+          "samples": 4,
+          "p50": 1.6153290000002016,
+          "p95": 1.7871540000014647,
+          "p99": 1.7871540000014647,
+          "max": 1.7871540000014647
+        },
+        "reused": 0,
+        "connections": 500,
+        "wrongRoute": 0,
+        "resets": 4,
+        "timeouts": 0,
+        "http5xx": 0
+      },
+      "sse": {
+        "written": 295,
+        "received": 295,
+        "reconnects": [],
+        "streams": [
+          {
+            "lifecycle": [
+              {
+                "event": "open",
+                "at": "2026-12-30T13:47:59.072Z"
+              },
+              {
+                "event": "clientCloseRequested",
+                "at": "2026-12-30T13:48:06.629Z"
+              },
+              {
+                "event": "close",
+                "at": "2026-12-30T13:48:06.629Z"
+              }
+            ],
+            "received": 295,
+            "first": 1,
+            "last": 295
+          }
+        ],
+        "persistedSha256": "532773d4f65ca5f19ec0cbbe2bd86d9dac75191b55b83d2e97b30569d3d12a54",
+        "receivedSha256": "532773d4f65ca5f19ec0cbbe2bd86d9dac75191b55b83d2e97b30569d3d12a54",
+        "observedDisconnects": 0,
+        "complete": true,
+        "duplicates": 0
+      }
+    },
+    {
+      "id": "baseline-reuse-4",
+      "summary": {
+        "requests": 500,
+        "success": 500,
+        "failures": 0,
+        "successLatencyMs": {
+          "samples": 500,
+          "p50": 1.1525209999963408,
+          "p95": 5.55657799999608,
+          "p99": 9.211063999995531,
+          "max": 14.171936999999161
+        },
+        "failureLatencyMs": null,
+        "reused": 496,
+        "connections": 4,
+        "wrongRoute": 0,
+        "resets": 0,
+        "timeouts": 0,
+        "http5xx": 0
+      },
+      "sse": {
+        "written": 84,
+        "received": 84,
+        "reconnects": [],
+        "streams": [
+          {
+            "lifecycle": [
+              {
+                "event": "open",
+                "at": "2026-12-30T13:48:06.643Z"
+              },
+              {
+                "event": "clientCloseRequested",
+                "at": "2026-12-30T13:48:09.436Z"
+              },
+              {
+                "event": "close",
+                "at": "2026-12-30T13:48:09.437Z"
+              }
+            ],
+            "received": 84,
+            "first": 1,
+            "last": 84
+          }
+        ],
+        "persistedSha256": "7b4cb4a6566b1fb4cb81c49eddad7f4163761ee591a7348bc645999cfd95fc16",
+        "receivedSha256": "7b4cb4a6566b1fb4cb81c49eddad7f4163761ee591a7348bc645999cfd95fc16",
+        "observedDisconnects": 0,
+        "complete": true,
+        "duplicates": 0
+      }
+    },
+    {
+      "id": "switch-reuse-4",
+      "summary": {
+        "requests": 746,
+        "success": 725,
+        "failures": 21,
+        "successLatencyMs": {
+          "samples": 725,
+          "p50": 1.2560389999998733,
+          "p95": 9.555707999999868,
+          "p99": 36.94312699999864,
+          "max": 198.163953999996
+        },
+        "failureLatencyMs": {
+          "samples": 21,
+          "p50": 1.3300690000032773,
+          "p95": 3.0692389999967418,
+          "p99": 3.4705319999993662,
+          "max": 3.4705319999993662
+        },
+        "reused": 662,
+        "connections": 84,
+        "wrongRoute": 0,
+        "resets": 21,
+        "timeouts": 0,
+        "http5xx": 0
+      },
+      "sse": {
+        "written": 115,
+        "received": 115,
+        "reconnects": [],
+        "streams": [
+          {
+            "lifecycle": [
+              {
+                "event": "open",
+                "at": "2026-12-30T13:48:09.452Z"
+              },
+              {
+                "event": "clientCloseRequested",
+                "at": "2026-12-30T13:48:13.223Z"
+              },
+              {
+                "event": "close",
+                "at": "2026-12-30T13:48:13.229Z"
+              }
+            ],
+            "received": 115,
+            "first": 1,
+            "last": 115
+          }
+        ],
+        "persistedSha256": "a924ace6798a4334b72345b5734aebebd8773a0513c4ea9d7ae2506a45704130",
+        "receivedSha256": "a924ace6798a4334b72345b5734aebebd8773a0513c4ea9d7ae2506a45704130",
+        "observedDisconnects": 0,
+        "complete": true,
+        "duplicates": 0
+      }
+    },
+    {
+      "id": "baseline-new-4",
+      "summary": {
+        "requests": 539,
+        "success": 539,
+        "failures": 0,
+        "successLatencyMs": {
+          "samples": 539,
+          "p50": 2.579455000006419,
+          "p95": 11.593593000005058,
+          "p99": 16.747293000000354,
+          "max": 21.716269999997166
+        },
+        "failureLatencyMs": null,
+        "reused": 0,
+        "connections": 539,
+        "wrongRoute": 0,
+        "resets": 0,
+        "timeouts": 0,
+        "http5xx": 0
+      },
+      "sse": {
+        "written": 78,
+        "received": 78,
+        "reconnects": [],
+        "streams": [
+          {
+            "lifecycle": [
+              {
+                "event": "open",
+                "at": "2026-12-30T13:48:13.273Z"
+              },
+              {
+                "event": "clientCloseRequested",
+                "at": "2026-12-30T13:48:15.365Z"
+              },
+              {
+                "event": "close",
+                "at": "2026-12-30T13:48:15.367Z"
+              }
+            ],
+            "received": 78,
+            "first": 1,
+            "last": 78
+          }
+        ],
+        "persistedSha256": "4fea273367d3358a7eed053c8dadb4872189bd3124ddf0748c0e595550dc3291",
+        "receivedSha256": "4fea273367d3358a7eed053c8dadb4872189bd3124ddf0748c0e595550dc3291",
+        "observedDisconnects": 0,
+        "complete": true,
+        "duplicates": 0
+      }
+    },
+    {
+      "id": "switch-new-4",
+      "summary": {
+        "requests": 870,
+        "success": 848,
+        "failures": 22,
+        "successLatencyMs": {
+          "samples": 848,
+          "p50": 4.149382999996305,
+          "p95": 74.59787800000049,
+          "p99": 299.6269570000004,
+          "max": 1006.1155650000001
+        },
+        "failureLatencyMs": {
+          "samples": 22,
+          "p50": 10.429494999996678,
+          "p95": 24.969779999999446,
+          "p99": 29.337149999999383,
+          "max": 29.337149999999383
+        },
+        "reused": 0,
+        "connections": 870,
+        "wrongRoute": 0,
+        "resets": 22,
+        "timeouts": 0,
+        "http5xx": 0
+      },
+      "sse": {
+        "written": 149,
+        "received": 149,
+        "reconnects": [],
+        "streams": [
+          {
+            "lifecycle": [
+              {
+                "event": "open",
+                "at": "2026-12-30T13:48:15.376Z"
+              },
+              {
+                "event": "clientCloseRequested",
+                "at": "2026-12-30T13:48:22.810Z"
+              }
+            ],
+            "received": 149,
+            "first": 1,
+            "last": 149
+          }
+        ],
+        "persistedSha256": "26a274b41a2f248923b0490e596b4abb50318f37f901eb8dbe56ceafb1fa206b",
+        "receivedSha256": "26a274b41a2f248923b0490e596b4abb50318f37f901eb8dbe56ceafb1fa206b",
+        "observedDisconnects": 0,
+        "complete": true,
+        "duplicates": 0
+      }
+    }
+  ],
+  "requests": 4655,
+  "failures": 54,
+  "failedRequestsOverlappingLoad": 54,
+  "failureCorrelation": [
+    {
+      "cell": "switch-reuse-1",
+      "client": 0,
+      "request": 43,
+      "startedAt": "2026-12-30T13:47:42.237Z",
+      "endedAt": "2026-12-30T13:47:42.238Z",
+      "ms": 0.3268950000001496,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "socket hang up"
+      },
+      "reusedSocket": true,
+      "overlappingLoadRevisions": [4],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638462.237525,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -0.52490234375
+    },
+    {
+      "cell": "switch-reuse-1",
+      "client": 0,
+      "request": 60,
+      "startedAt": "2026-12-30T13:47:42.561Z",
+      "endedAt": "2026-12-30T13:47:42.561Z",
+      "ms": 0.3116069999996398,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "socket hang up"
+      },
+      "reusedSocket": true,
+      "overlappingLoadRevisions": [6],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638462.5613878,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -0.3876953125
+    },
+    {
+      "cell": "switch-reuse-1",
+      "client": 0,
+      "request": 105,
+      "startedAt": "2026-12-30T13:47:43.312Z",
+      "endedAt": "2026-12-30T13:47:43.315Z",
+      "ms": 2.574797999999646,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "read ECONNRESET"
+      },
+      "reusedSocket": true,
+      "overlappingLoadRevisions": [11],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638463.3142824,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -2.282470703125
+    },
+    {
+      "cell": "switch-reuse-1",
+      "client": 0,
+      "request": 148,
+      "startedAt": "2026-12-30T13:47:44.081Z",
+      "endedAt": "2026-12-30T13:47:44.081Z",
+      "ms": 0.256626000000324,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "socket hang up"
+      },
+      "reusedSocket": true,
+      "overlappingLoadRevisions": [16],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638464.0812147,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -0.214599609375
+    },
+    {
+      "cell": "switch-reuse-1",
+      "client": 0,
+      "request": 156,
+      "startedAt": "2026-12-30T13:47:44.222Z",
+      "endedAt": "2026-12-30T13:47:44.223Z",
+      "ms": 0.13699799999994866,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "socket hang up"
+      },
+      "reusedSocket": true,
+      "overlappingLoadRevisions": [17],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638464.2226558,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -0.65576171875
+    },
+    {
+      "cell": "switch-reuse-1",
+      "client": 0,
+      "request": 165,
+      "startedAt": "2026-12-30T13:47:44.380Z",
+      "endedAt": "2026-12-30T13:47:44.381Z",
+      "ms": 1.165127999998731,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "read ECONNRESET"
+      },
+      "reusedSocket": true,
+      "overlappingLoadRevisions": [18],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638464.38116,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -1.159912109375
+    },
+    {
+      "cell": "switch-reuse-1",
+      "client": 0,
+      "request": 185,
+      "startedAt": "2026-12-30T13:47:44.663Z",
+      "endedAt": "2026-12-30T13:47:44.664Z",
+      "ms": 1.236231000000771,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "read ECONNRESET"
+      },
+      "reusedSocket": true,
+      "overlappingLoadRevisions": [20],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638464.664507,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -1.5068359375
+    },
+    {
+      "cell": "switch-new-1",
+      "client": 0,
+      "request": 12,
+      "startedAt": "2026-12-30T13:47:59.239Z",
+      "endedAt": "2026-12-30T13:47:59.241Z",
+      "ms": 1.7871540000014647,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "write ECONNRESET"
+      },
+      "reusedSocket": false,
+      "overlappingLoadRevisions": [21],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638479.2398212,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -0.8212890625
+    },
+    {
+      "cell": "switch-new-1",
+      "client": 0,
+      "request": 35,
+      "startedAt": "2026-12-30T13:47:59.515Z",
+      "endedAt": "2026-12-30T13:47:59.517Z",
+      "ms": 1.5409330000002228,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "read ECONNRESET"
+      },
+      "reusedSocket": false,
+      "overlappingLoadRevisions": [23],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638479.5171447,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -2.144775390625
+    },
+    {
+      "cell": "switch-new-1",
+      "client": 0,
+      "request": 55,
+      "startedAt": "2026-12-30T13:47:59.830Z",
+      "endedAt": "2026-12-30T13:47:59.832Z",
+      "ms": 1.6153290000002016,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "read ECONNRESET"
+      },
+      "reusedSocket": false,
+      "overlappingLoadRevisions": [25],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638479.8319488,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -1.94873046875
+    },
+    {
+      "cell": "switch-new-1",
+      "client": 0,
+      "request": 66,
+      "startedAt": "2026-12-30T13:47:59.976Z",
+      "endedAt": "2026-12-30T13:47:59.978Z",
+      "ms": 1.6264510000000882,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "read ECONNRESET"
+      },
+      "reusedSocket": false,
+      "overlappingLoadRevisions": [26],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638479.977987,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -1.987060546875
+    },
+    {
+      "cell": "switch-reuse-4",
+      "client": 0,
+      "request": 10,
+      "startedAt": "2026-12-30T13:48:09.641Z",
+      "endedAt": "2026-12-30T13:48:09.645Z",
+      "ms": 3.4705319999993662,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "read ECONNRESET"
+      },
+      "reusedSocket": true,
+      "overlappingLoadRevisions": [41],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638489.6442707,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -3.270751953125
+    },
+    {
+      "cell": "switch-reuse-4",
+      "client": 3,
+      "request": 23,
+      "startedAt": "2026-12-30T13:48:09.791Z",
+      "endedAt": "2026-12-30T13:48:09.793Z",
+      "ms": 1.3233130000007804,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "socket hang up"
+      },
+      "reusedSocket": true,
+      "overlappingLoadRevisions": [42],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638489.791788,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -0.7880859375
+    },
+    {
+      "cell": "switch-reuse-4",
+      "client": 0,
+      "request": 23,
+      "startedAt": "2026-12-30T13:48:09.793Z",
+      "endedAt": "2026-12-30T13:48:09.793Z",
+      "ms": 0.598214999998163,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "socket hang up"
+      },
+      "reusedSocket": true,
+      "overlappingLoadRevisions": [42],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638489.791788,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": 1.2119140625
+    },
+    {
+      "cell": "switch-reuse-4",
+      "client": 1,
+      "request": 30,
+      "startedAt": "2026-12-30T13:48:09.930Z",
+      "endedAt": "2026-12-30T13:48:09.932Z",
+      "ms": 1.452487000002293,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "read ECONNRESET"
+      },
+      "reusedSocket": true,
+      "overlappingLoadRevisions": [43],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638489.9318213,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -1.8212890625
+    },
+    {
+      "cell": "switch-reuse-4",
+      "client": 3,
+      "request": 30,
+      "startedAt": "2026-12-30T13:48:09.930Z",
+      "endedAt": "2026-12-30T13:48:09.932Z",
+      "ms": 1.5612080000064452,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "read ECONNRESET"
+      },
+      "reusedSocket": true,
+      "overlappingLoadRevisions": [43],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638489.9318213,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -1.8212890625
+    },
+    {
+      "cell": "switch-reuse-4",
+      "client": 0,
+      "request": 72,
+      "startedAt": "2026-12-30T13:48:10.690Z",
+      "endedAt": "2026-12-30T13:48:10.691Z",
+      "ms": 1.828680999999051,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "read ECONNRESET"
+      },
+      "reusedSocket": true,
+      "overlappingLoadRevisions": [48],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638490.6910598,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -1.059814453125
+    },
+    {
+      "cell": "switch-reuse-4",
+      "client": 3,
+      "request": 104,
+      "startedAt": "2026-12-30T13:48:11.611Z",
+      "endedAt": "2026-12-30T13:48:11.612Z",
+      "ms": 0.19878100000642007,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "socket hang up"
+      },
+      "reusedSocket": true,
+      "overlappingLoadRevisions": [51],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638491.611783,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -0.782958984375
+    },
+    {
+      "cell": "switch-reuse-4",
+      "client": 1,
+      "request": 103,
+      "startedAt": "2026-12-30T13:48:11.611Z",
+      "endedAt": "2026-12-30T13:48:11.612Z",
+      "ms": 0.4947859999956563,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "read ECONNRESET"
+      },
+      "reusedSocket": true,
+      "overlappingLoadRevisions": [51],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638491.611783,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -0.782958984375
+    },
+    {
+      "cell": "switch-reuse-4",
+      "client": 2,
+      "request": 102,
+      "startedAt": "2026-12-30T13:48:11.610Z",
+      "endedAt": "2026-12-30T13:48:11.612Z",
+      "ms": 1.9032070000030217,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "read ECONNRESET"
+      },
+      "reusedSocket": true,
+      "overlappingLoadRevisions": [51],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638491.611783,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -1.782958984375
+    },
+    {
+      "cell": "switch-reuse-4",
+      "client": 0,
+      "request": 104,
+      "startedAt": "2026-12-30T13:48:11.610Z",
+      "endedAt": "2026-12-30T13:48:11.612Z",
+      "ms": 1.7665349999952014,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "read ECONNRESET"
+      },
+      "reusedSocket": true,
+      "overlappingLoadRevisions": [51],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638491.611783,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -1.782958984375
+    },
+    {
+      "cell": "switch-reuse-4",
+      "client": 0,
+      "request": 113,
+      "startedAt": "2026-12-30T13:48:11.753Z",
+      "endedAt": "2026-12-30T13:48:11.753Z",
+      "ms": 0.15016900000046007,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "socket hang up"
+      },
+      "reusedSocket": true,
+      "overlappingLoadRevisions": [52],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638491.7530806,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -0.08056640625
+    },
+    {
+      "cell": "switch-reuse-4",
+      "client": 1,
+      "request": 132,
+      "startedAt": "2026-12-30T13:48:12.143Z",
+      "endedAt": "2026-12-30T13:48:12.143Z",
+      "ms": 0.3661130000036792,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "socket hang up"
+      },
+      "reusedSocket": true,
+      "overlappingLoadRevisions": [54],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638492.1413217,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": 1.67822265625
+    },
+    {
+      "cell": "switch-reuse-4",
+      "client": 2,
+      "request": 131,
+      "startedAt": "2026-12-30T13:48:12.140Z",
+      "endedAt": "2026-12-30T13:48:12.143Z",
+      "ms": 2.8426309999995283,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "read ECONNRESET"
+      },
+      "reusedSocket": true,
+      "overlappingLoadRevisions": [54],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638492.1413217,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -1.32177734375
+    },
+    {
+      "cell": "switch-reuse-4",
+      "client": 3,
+      "request": 133,
+      "startedAt": "2026-12-30T13:48:12.140Z",
+      "endedAt": "2026-12-30T13:48:12.143Z",
+      "ms": 3.0692389999967418,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "read ECONNRESET"
+      },
+      "reusedSocket": true,
+      "overlappingLoadRevisions": [54],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638492.1413217,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -1.32177734375
+    },
+    {
+      "cell": "switch-reuse-4",
+      "client": 1,
+      "request": 149,
+      "startedAt": "2026-12-30T13:48:12.453Z",
+      "endedAt": "2026-12-30T13:48:12.454Z",
+      "ms": 1.161113000001933,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "read ECONNRESET"
+      },
+      "reusedSocket": true,
+      "overlappingLoadRevisions": [56],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638492.4541194,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -1.119384765625
+    },
+    {
+      "cell": "switch-reuse-4",
+      "client": 0,
+      "request": 150,
+      "startedAt": "2026-12-30T13:48:12.453Z",
+      "endedAt": "2026-12-30T13:48:12.454Z",
+      "ms": 1.2700849999964703,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "read ECONNRESET"
+      },
+      "reusedSocket": true,
+      "overlappingLoadRevisions": [56],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638492.4541194,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -1.119384765625
+    },
+    {
+      "cell": "switch-reuse-4",
+      "client": 2,
+      "request": 148,
+      "startedAt": "2026-12-30T13:48:12.453Z",
+      "endedAt": "2026-12-30T13:48:12.454Z",
+      "ms": 1.2511730000042007,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "read ECONNRESET"
+      },
+      "reusedSocket": true,
+      "overlappingLoadRevisions": [56],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638492.4541194,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -1.119384765625
+    },
+    {
+      "cell": "switch-reuse-4",
+      "client": 3,
+      "request": 158,
+      "startedAt": "2026-12-30T13:48:12.590Z",
+      "endedAt": "2026-12-30T13:48:12.591Z",
+      "ms": 0.981618999998318,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "read ECONNRESET"
+      },
+      "reusedSocket": true,
+      "overlappingLoadRevisions": [57],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638492.591062,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -1.06201171875
+    },
+    {
+      "cell": "switch-reuse-4",
+      "client": 1,
+      "request": 156,
+      "startedAt": "2026-12-30T13:48:12.590Z",
+      "endedAt": "2026-12-30T13:48:12.591Z",
+      "ms": 1.3827220000021043,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "read ECONNRESET"
+      },
+      "reusedSocket": true,
+      "overlappingLoadRevisions": [57],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638492.591062,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -1.06201171875
+    },
+    {
+      "cell": "switch-reuse-4",
+      "client": 2,
+      "request": 155,
+      "startedAt": "2026-12-30T13:48:12.590Z",
+      "endedAt": "2026-12-30T13:48:12.591Z",
+      "ms": 1.3300690000032773,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "read ECONNRESET"
+      },
+      "reusedSocket": true,
+      "overlappingLoadRevisions": [57],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638492.591062,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -1.06201171875
+    },
+    {
+      "cell": "switch-reuse-4",
+      "client": 0,
+      "request": 157,
+      "startedAt": "2026-12-30T13:48:12.590Z",
+      "endedAt": "2026-12-30T13:48:12.591Z",
+      "ms": 1.4461220000011963,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "read ECONNRESET"
+      },
+      "reusedSocket": true,
+      "overlappingLoadRevisions": [57],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638492.591062,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -1.06201171875
+    },
+    {
+      "cell": "switch-new-4",
+      "client": 1,
+      "request": 16,
+      "startedAt": "2026-12-30T13:48:15.645Z",
+      "endedAt": "2026-12-30T13:48:15.655Z",
+      "ms": 10.429494999996678,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "read ECONNRESET"
+      },
+      "reusedSocket": false,
+      "overlappingLoadRevisions": [61],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638495.6544352,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -9.43505859375
+    },
+    {
+      "cell": "switch-new-4",
+      "client": 3,
+      "request": 16,
+      "startedAt": "2026-12-30T13:48:15.644Z",
+      "endedAt": "2026-12-30T13:48:15.655Z",
+      "ms": 10.784904000000097,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "read ECONNRESET"
+      },
+      "reusedSocket": false,
+      "overlappingLoadRevisions": [61],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638495.6544352,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -10.43505859375
+    },
+    {
+      "cell": "switch-new-4",
+      "client": 0,
+      "request": 16,
+      "startedAt": "2026-12-30T13:48:15.645Z",
+      "endedAt": "2026-12-30T13:48:15.655Z",
+      "ms": 10.551588999995147,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "read ECONNRESET"
+      },
+      "reusedSocket": false,
+      "overlappingLoadRevisions": [61],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638495.6544352,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -9.43505859375
+    },
+    {
+      "cell": "switch-new-4",
+      "client": 1,
+      "request": 66,
+      "startedAt": "2026-12-30T13:48:18.881Z",
+      "endedAt": "2026-12-30T13:48:18.902Z",
+      "ms": 21.38601000000199,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "read ECONNRESET"
+      },
+      "reusedSocket": false,
+      "overlappingLoadRevisions": [66],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638498.8950531,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -14.05322265625
+    },
+    {
+      "cell": "switch-new-4",
+      "client": 2,
+      "request": 76,
+      "startedAt": "2026-12-30T13:48:19.293Z",
+      "endedAt": "2026-12-30T13:48:19.322Z",
+      "ms": 29.337149999999383,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "read ECONNRESET"
+      },
+      "reusedSocket": false,
+      "overlappingLoadRevisions": [67],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638499.322484,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -29.484130859375
+    },
+    {
+      "cell": "switch-new-4",
+      "client": 3,
+      "request": 76,
+      "startedAt": "2026-12-30T13:48:19.306Z",
+      "endedAt": "2026-12-30T13:48:19.322Z",
+      "ms": 15.326348000002326,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "read ECONNRESET"
+      },
+      "reusedSocket": false,
+      "overlappingLoadRevisions": [67],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638499.322484,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -16.484130859375
+    },
+    {
+      "cell": "switch-new-4",
+      "client": 0,
+      "request": 76,
+      "startedAt": "2026-12-30T13:48:19.309Z",
+      "endedAt": "2026-12-30T13:48:19.322Z",
+      "ms": 13.8258050000004,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "read ECONNRESET"
+      },
+      "reusedSocket": false,
+      "overlappingLoadRevisions": [67],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638499.322484,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -13.484130859375
+    },
+    {
+      "cell": "switch-new-4",
+      "client": 1,
+      "request": 79,
+      "startedAt": "2026-12-30T13:48:19.309Z",
+      "endedAt": "2026-12-30T13:48:19.322Z",
+      "ms": 13.694837999995798,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "read ECONNRESET"
+      },
+      "reusedSocket": false,
+      "overlappingLoadRevisions": [67],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638499.322484,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -13.484130859375
+    },
+    {
+      "cell": "switch-new-4",
+      "client": 3,
+      "request": 97,
+      "startedAt": "2026-12-30T13:48:19.668Z",
+      "endedAt": "2026-12-30T13:48:19.679Z",
+      "ms": 11.176716000001761,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "read ECONNRESET"
+      },
+      "reusedSocket": false,
+      "overlappingLoadRevisions": [69],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638499.6783094,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -10.309326171875
+    },
+    {
+      "cell": "switch-new-4",
+      "client": 3,
+      "request": 109,
+      "startedAt": "2026-12-30T13:48:19.884Z",
+      "endedAt": "2026-12-30T13:48:19.896Z",
+      "ms": 12.190213000001677,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "connect ECONNRESET 10.240.100.131:8080"
+      },
+      "reusedSocket": false,
+      "overlappingLoadRevisions": [70],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638499.8919985,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -7.99853515625
+    },
+    {
+      "cell": "switch-new-4",
+      "client": 0,
+      "request": 108,
+      "startedAt": "2026-12-30T13:48:19.881Z",
+      "endedAt": "2026-12-30T13:48:19.896Z",
+      "ms": 15.493847999998252,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "connect ECONNRESET 10.240.100.131:8080"
+      },
+      "reusedSocket": false,
+      "overlappingLoadRevisions": [70],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638499.8919985,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -10.99853515625
+    },
+    {
+      "cell": "switch-new-4",
+      "client": 2,
+      "request": 109,
+      "startedAt": "2026-12-30T13:48:19.873Z",
+      "endedAt": "2026-12-30T13:48:19.898Z",
+      "ms": 24.969779999999446,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "socket hang up"
+      },
+      "reusedSocket": false,
+      "overlappingLoadRevisions": [70],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638499.8919985,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -18.99853515625
+    },
+    {
+      "cell": "switch-new-4",
+      "client": 2,
+      "request": 120,
+      "startedAt": "2026-12-30T13:48:20.039Z",
+      "endedAt": "2026-12-30T13:48:20.041Z",
+      "ms": 1.5843580000000657,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "read ECONNRESET"
+      },
+      "reusedSocket": false,
+      "overlappingLoadRevisions": [71],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638500.0409112,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -1.9111328125
+    },
+    {
+      "cell": "switch-new-4",
+      "client": 1,
+      "request": 135,
+      "startedAt": "2026-12-30T13:48:20.370Z",
+      "endedAt": "2026-12-30T13:48:20.371Z",
+      "ms": 1.8123849999974482,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "read ECONNRESET"
+      },
+      "reusedSocket": false,
+      "overlappingLoadRevisions": [72],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638500.3715823,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -1.582275390625
+    },
+    {
+      "cell": "switch-new-4",
+      "client": 0,
+      "request": 131,
+      "startedAt": "2026-12-30T13:48:20.369Z",
+      "endedAt": "2026-12-30T13:48:20.372Z",
+      "ms": 2.0396200000031968,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "read ECONNRESET"
+      },
+      "reusedSocket": false,
+      "overlappingLoadRevisions": [72],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638500.3715823,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -2.582275390625
+    },
+    {
+      "cell": "switch-new-4",
+      "client": 1,
+      "request": 164,
+      "startedAt": "2026-12-30T13:48:21.565Z",
+      "endedAt": "2026-12-30T13:48:21.567Z",
+      "ms": 2.6117340000055265,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "read ECONNRESET"
+      },
+      "reusedSocket": false,
+      "overlappingLoadRevisions": [75],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638501.5669816,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -1.9814453125
+    },
+    {
+      "cell": "switch-new-4",
+      "client": 0,
+      "request": 159,
+      "startedAt": "2026-12-30T13:48:21.565Z",
+      "endedAt": "2026-12-30T13:48:21.567Z",
+      "ms": 2.560537999997905,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "read ECONNRESET"
+      },
+      "reusedSocket": false,
+      "overlappingLoadRevisions": [75],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638501.5669816,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -1.9814453125
+    },
+    {
+      "cell": "switch-new-4",
+      "client": 2,
+      "request": 161,
+      "startedAt": "2026-12-30T13:48:21.564Z",
+      "endedAt": "2026-12-30T13:48:21.568Z",
+      "ms": 3.5537939999994705,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "socket hang up"
+      },
+      "reusedSocket": false,
+      "overlappingLoadRevisions": [75],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638501.5669816,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -2.9814453125
+    },
+    {
+      "cell": "switch-new-4",
+      "client": 3,
+      "request": 161,
+      "startedAt": "2026-12-30T13:48:21.563Z",
+      "endedAt": "2026-12-30T13:48:21.568Z",
+      "ms": 5.323317000002135,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "socket hang up"
+      },
+      "reusedSocket": false,
+      "overlappingLoadRevisions": [75],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638501.5669816,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -3.9814453125
+    },
+    {
+      "cell": "switch-new-4",
+      "client": 3,
+      "request": 186,
+      "startedAt": "2026-12-30T13:48:21.970Z",
+      "endedAt": "2026-12-30T13:48:21.975Z",
+      "ms": 4.978069000004325,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "read ECONNRESET"
+      },
+      "reusedSocket": false,
+      "overlappingLoadRevisions": [77],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638501.9746516,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -4.651611328125
+    },
+    {
+      "cell": "switch-new-4",
+      "client": 2,
+      "request": 186,
+      "startedAt": "2026-12-30T13:48:21.968Z",
+      "endedAt": "2026-12-30T13:48:21.976Z",
+      "ms": 7.506904999994731,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "socket hang up"
+      },
+      "reusedSocket": false,
+      "overlappingLoadRevisions": [77],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638501.9746516,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -6.651611328125
+    },
+    {
+      "cell": "switch-new-4",
+      "client": 3,
+      "request": 198,
+      "startedAt": "2026-12-30T13:48:22.307Z",
+      "endedAt": "2026-12-30T13:48:22.316Z",
+      "ms": 8.984600000003411,
+      "error": {
+        "type": "Error",
+        "code": "ECONNRESET",
+        "message": "socket hang up"
+      },
+      "reusedSocket": false,
+      "overlappingLoadRevisions": [78],
+      "nearestShutdown": {
+        "level": "info",
+        "ts": 1798638502.3135967,
+        "logger": "http",
+        "msg": "servers shutting down with eternal grace period"
+      },
+      "requestStartMinusShutdownMs": -6.5966796875
+    }
+  ],
+  "caddyRuntimeRecords": 1064,
+  "shutdownRecords": 80
+}

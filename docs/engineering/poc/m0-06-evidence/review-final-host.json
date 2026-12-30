@@ -1,0 +1,15 @@
+{
+  "at": "2026-12-30T13:49:15.320994+00:00",
+  "historicalContainers": 112,
+  "historicalUnchanged": true,
+  "ownStopped": 21,
+  "ownOom": 0,
+  "listenerWarnings": {
+    "557e3445cbb6f452": 0,
+    "127b04c27cffa9b7": 13,
+    "3b6b095bfcf9453f": 44
+  },
+  "freeBytes": 20423618560,
+  "newVolumesRetained": 9,
+  "newNetworksRetained": 9
+}

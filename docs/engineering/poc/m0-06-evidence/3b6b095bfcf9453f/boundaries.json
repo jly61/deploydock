@@ -1,0 +1,23 @@
+{
+  "apps": [
+    {
+      "app": "app-a",
+      "adminMount": false,
+      "tcpAdmin": "DENIED"
+    },
+    {
+      "app": "app-b",
+      "adminMount": false,
+      "tcpAdmin": "DENIED"
+    }
+  ],
+  "published": {
+    "8080/tcp": [
+      {
+        "HostIp": "127.0.0.1",
+        "HostPort": ""
+      }
+    ]
+  },
+  "adminPublished": false
+}
