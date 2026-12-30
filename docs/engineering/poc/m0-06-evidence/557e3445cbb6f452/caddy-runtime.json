@@ -1,0 +1,6316 @@
+[
+  {
+    "level": "info",
+    "ts": 1798638446.7062123,
+    "msg": "maxprocs: Updating GOMAXPROCS=1: using minimum allowed GOMAXPROCS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638446.7062757,
+    "msg": "GOMEMLIMIT is updated"
+  },
+  {
+    "level": "info",
+    "ts": 1798638446.7062795,
+    "msg": "no autosave file exists"
+  },
+  {
+    "level": "info",
+    "ts": 1798638446.7062807,
+    "msg": "using config from file"
+  },
+  {
+    "level": "info",
+    "ts": 1798638446.7067065,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638446.7067218,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638446.7070372,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638446.7082107,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638446.7082322,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638446.708234,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638446.709166,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638446.7091885,
+    "msg": "serving initial configuration"
+  },
+  {
+    "level": "info",
+    "ts": 1798638446.7106943,
+    "logger": "tls.cache.maintenance",
+    "msg": "started background certificate maintenance"
+  },
+  {
+    "level": "info",
+    "ts": 1798638446.7123492,
+    "logger": "tls",
+    "msg": "cleaning storage unit"
+  },
+  {
+    "level": "info",
+    "ts": 1798638446.7125397,
+    "logger": "tls",
+    "msg": "finished cleaning storage units"
+  },
+  {
+    "level": "info",
+    "ts": 1798638451.0212975,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638461.5591083,
+    "logger": "http.handlers.reverse_proxy",
+    "msg": "aborting with incomplete response",
+    "duration": 0.043589445,
+    "error": "reading: context canceled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638461.686603,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638461.768424,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638461.7718658,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638461.7718928,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638461.7724216,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638461.7730005,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638461.7730172,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638461.7730184,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638461.7730918,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638461.7740455,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638461.7741282,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638461.7752717,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638461.7763445,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638461.8970041,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638461.9371197,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638461.9376094,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638461.937623,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638461.9377158,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638461.937909,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638461.9379227,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638461.9379241,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638461.9379385,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638461.9382055,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638461.938259,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638461.9392147,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638461.9394684,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.0512502,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.083031,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.0835743,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638462.0835931,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.083697,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638462.083947,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638462.083962,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.0839634,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.0839827,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.0845044,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.084521,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.085588,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.0861216,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.2051961,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.2366667,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.2371423,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638462.2371602,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.237237,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638462.2374547,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638462.237496,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.2375085,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.237525,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.2378957,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.2379088,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.238696,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.238761,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.3646786,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.4083402,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.4091568,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638462.409172,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.409275,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638462.4102604,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638462.4102697,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.410271,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.4102926,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.4113495,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.4115527,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.4123414,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.4131942,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.5284736,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.5604124,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.5608673,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638462.5608797,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.561072,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638462.5613334,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638462.5613527,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.5613542,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.5613878,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.561635,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.5617042,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.5629191,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.5630233,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.6771705,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.7058089,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.7061965,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638462.7062182,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.7062962,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638462.7065809,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638462.7065995,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.706601,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.7066169,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.7068615,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.706874,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.707332,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.7086039,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.8156483,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.8467624,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.8471792,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638462.8471942,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.8472831,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638462.8474545,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638462.847469,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.8474703,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.8474848,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.8476975,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.8477087,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.8483295,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.8486323,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638462.96902,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.0008411,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.0013425,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638463.0013614,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.0015488,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638463.001724,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638463.0017364,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.0017378,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.0017557,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.0019727,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.0019832,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.0027683,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.0034013,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.112877,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.1501048,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.150742,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638463.1507633,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.150891,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638463.1510866,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638463.15109,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.1510909,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.1511083,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.1514049,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.1514103,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.1522617,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.152389,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.267566,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.3129354,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.313707,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638463.3137202,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.313897,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638463.314237,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638463.314258,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.3142598,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.3142824,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.3148482,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.3148654,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.3159523,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.316055,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.4234233,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.4715376,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.4724433,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638463.4725206,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.4726856,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638463.473027,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638463.4730499,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.473053,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.4731302,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.4738934,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.4740062,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.4746885,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.474979,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.589826,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.6206856,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.6211216,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638463.6211374,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.621214,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638463.6213593,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638463.6214294,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.6214414,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.6214879,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.6217692,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.621782,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.6222868,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.622757,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.7405808,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.7688093,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.7693148,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638463.7693338,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.7694726,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638463.7697237,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638463.7697387,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.7697406,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.76976,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.770015,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.7700284,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.770689,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.7708073,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.8820632,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.9404893,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.9409256,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638463.9409378,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.941016,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638463.9411569,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638463.941171,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.9411721,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.9411855,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.9414635,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.9414923,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.941938,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638463.9432106,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.0486174,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.0802217,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.0808215,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638464.0808444,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.0810099,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638464.0811934,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638464.0811996,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.0812008,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.0812147,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.0814142,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.0814192,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.081945,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.0833204,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.1905334,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.2218168,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.222353,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638464.2223861,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.222486,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638464.2226381,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638464.222641,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.222642,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.2226558,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.2228615,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.222867,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.2235126,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.223715,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.3469026,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.3804667,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.3809175,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638464.3809333,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.381011,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638464.3811445,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638464.381147,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.3811479,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.38116,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.3815472,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.381561,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.3820379,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.3834956,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.487861,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.5214212,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.5225105,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638464.5225568,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.5226483,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638464.5227933,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638464.5228088,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.5228102,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.522824,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.52303,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.5230405,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.5240502,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.524605,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.6340075,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.6636305,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.6641207,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638464.664138,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.6642644,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638464.6644733,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638464.6644876,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.6644895,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.664507,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.6647394,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.6648107,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.6652803,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638464.666848,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638471.4389277,
+    "logger": "http.handlers.reverse_proxy",
+    "msg": "aborting with incomplete response",
+    "duration": 0.005742837,
+    "error": "reading: context canceled"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638479.0618134,
+    "logger": "http.handlers.reverse_proxy",
+    "msg": "aborting with incomplete response",
+    "duration": 0.004003077,
+    "error": "reading: context canceled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.1815178,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.2370746,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.2388911,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638479.2389328,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.239301,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638479.2397401,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638479.239755,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.2397563,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.2398212,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.240246,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.2402594,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.2415555,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.2417452,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.3475108,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.3771882,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.3777971,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638479.3778224,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.3779383,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638479.3781507,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638479.3781614,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.3781626,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.3781855,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.3784285,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.3785884,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.3790884,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.3804898,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.4837303,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.5161612,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.5167513,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638479.5167658,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.5168526,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638479.5171058,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638479.5171254,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.5171266,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.5171447,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.5175703,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.5175805,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.5181127,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.5182493,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.6232593,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.6524692,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.6529515,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638479.6529636,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.6530466,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638479.6532295,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638479.6532326,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.6532338,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.6532466,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.6535485,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.6535645,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.654142,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.654345,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.761265,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.8307614,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.8315594,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638479.831592,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.8317516,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638479.8319318,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638479.8319347,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.8319356,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.8319488,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.8322825,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.832291,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.8331206,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.8332398,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.9413602,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.9771683,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.9777043,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638479.977719,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.9778163,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638479.9779742,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638479.977977,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.9779782,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.977987,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.9782197,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.9782257,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.9790182,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638479.9791121,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.0848207,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.1147854,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.115208,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638480.1152315,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.1153603,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638480.115541,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638480.1155558,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.1155572,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.1155715,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.1157937,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.1158051,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.1162572,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.117771,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.224277,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.2577558,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.2582147,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638480.258228,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.2583187,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638480.2584856,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638480.2584877,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.258489,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.2585073,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.2586937,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.2586975,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.259472,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.2595692,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.3637905,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.394852,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.3952792,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638480.395293,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.3954644,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638480.3956206,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638480.395624,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.3956249,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.3956387,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.3958497,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.3958542,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.396576,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.3970194,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.5008845,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.536232,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.536717,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638480.5367327,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.5368152,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638480.537036,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638480.5370438,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.537045,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.5370588,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.5372603,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.5372667,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.5378706,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.539114,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.6428175,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.6717074,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.6722965,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638480.6723232,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.6725209,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638480.6727462,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638480.67275,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.6727514,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.6727655,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.6729507,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.6729553,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.673633,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.6738331,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638480.7950377,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.1818953,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.1825347,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638481.1825795,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.182743,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638481.183044,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638481.1831284,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.1831403,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.1831746,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.1839328,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.1851537,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.1907861,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.191362,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.3002827,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.330383,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.3309512,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638481.3309681,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.3310483,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638481.331253,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638481.3312688,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.3312702,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.3312845,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.3315723,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.3315969,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.3321013,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.3335776,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.437285,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.4674242,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.4680033,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638481.4680195,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.468125,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638481.4682674,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638481.4682796,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.4682815,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.4682972,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.4685798,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.46863,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.4691162,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.4703298,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.579345,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.6177144,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.6187878,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638481.61881,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.6190538,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638481.61944,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638481.6194448,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.619446,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.6194727,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.6197646,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.6197696,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.6207037,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.6207728,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.7257247,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.75396,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.7544081,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638481.7544181,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.7545083,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638481.754664,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638481.754674,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.7546751,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.7546887,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.7548916,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.7549002,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.7558036,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.7558742,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.86189,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.8912365,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.8917787,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638481.8918073,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.8919208,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638481.8921149,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638481.892129,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.8921304,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.8921466,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.8924584,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.8925378,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.893213,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.89335,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638481.9993305,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638482.0407882,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638482.0416658,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638482.0419993,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638482.0421746,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638482.0423512,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638482.0423841,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638482.0423906,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638482.0424237,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638482.0426896,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638482.042751,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638482.0433884,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638482.0435493,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638482.1504467,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638482.1816478,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638482.182139,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638482.1821508,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638482.182276,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638482.1824825,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638482.1824946,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638482.1824958,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638482.1825142,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638482.1827173,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638482.1827364,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638482.1835406,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638482.1836102,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638482.2899032,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638482.32049,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638482.320951,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638482.3209739,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638482.3210523,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638482.3211968,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638482.3212113,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638482.3212128,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638482.3212247,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638482.3214388,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638482.3215313,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638482.3221016,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638482.3233178,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638486.6298552,
+    "logger": "http.handlers.reverse_proxy",
+    "msg": "aborting with incomplete response",
+    "duration": 0.004975407,
+    "error": "reading: context canceled"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638489.4372616,
+    "logger": "http.handlers.reverse_proxy",
+    "msg": "aborting with incomplete response",
+    "duration": 0.008850794,
+    "error": "reading: context canceled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638489.575807,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638489.6383922,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638489.6398659,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638489.6398978,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638489.6420116,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638489.644122,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638489.6441636,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638489.6441655,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638489.6442707,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638489.6452076,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638489.6452284,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638489.6461287,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638489.6464963,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638489.7531776,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638489.7884367,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638489.7910492,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638489.7910855,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638489.79134,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638489.7917652,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638489.7917757,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638489.7917774,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638489.791788,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638489.792353,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638489.7924664,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638489.7937346,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638489.7948067,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638489.9003427,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638489.9309442,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638489.9314997,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638489.9315221,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638489.9316323,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638489.9317951,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638489.9318056,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638489.931807,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638489.9318213,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638489.9320767,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638489.932097,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638489.9329767,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638489.9330335,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.0577455,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.0877159,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.0883007,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638490.0883272,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.088473,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638490.0886867,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638490.0887017,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.088703,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.0887206,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.0890393,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.0891407,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.089915,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.0902028,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.209717,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.2406688,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.24112,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638490.2411284,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.2412202,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638490.24141,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638490.2414138,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.241415,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.2414293,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.2417197,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.2417252,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.242316,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.2425807,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.3506505,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.379761,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.3802693,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638490.3802917,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.3804584,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638490.3806622,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638490.3806753,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.3806765,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.3806877,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.3809083,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.3809767,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.3815331,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.3817725,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.494356,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.5219235,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.522327,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638490.522342,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.5224414,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638490.5225885,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638490.5226026,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.5226038,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.5226173,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.5228367,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.522852,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.5235345,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.5236878,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.6375687,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.6901484,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.6907165,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638490.6907322,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.690821,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638490.6910298,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638490.6910446,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.691046,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.6910598,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.6915815,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.6916735,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.6925075,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.693281,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638490.855026,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.2489693,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.2498808,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638491.249923,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.2501252,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638491.2504704,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638491.2504954,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.250502,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.2505317,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.2511785,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.2515194,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.2518485,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.2530391,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.370654,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.431654,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.432198,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638491.432243,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.4324684,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638491.4327738,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638491.432803,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.432808,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.432826,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.433322,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.4333467,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.4344308,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.4357111,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.5652602,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.6106627,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.6112835,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638491.6113076,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.6114902,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638491.6117504,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638491.6117647,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.611766,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.611783,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.61229,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.61231,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.613042,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.6131597,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.7187254,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.7522986,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.752776,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638491.7527933,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.7528837,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638491.753059,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638491.7530656,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.7530668,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.7530806,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.7533023,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.753308,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.7542841,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.7550144,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.8767343,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.9061806,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.9066036,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638491.9066184,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.9067018,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638491.9068353,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638491.906838,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.9068398,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.906853,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.9070785,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.9070828,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.907851,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638491.9079387,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.0161004,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.1382275,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.1395564,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638492.139585,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.1398616,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638492.1409876,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638492.1410336,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.1410398,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.1413217,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.1443055,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.1446319,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.146115,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.146916,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.268638,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.3031518,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.3036168,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638492.3036325,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.3037302,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638492.3038902,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638492.3038988,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.3039012,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.3039155,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.304246,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.304256,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.3051221,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.3052368,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.4203057,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.4533384,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.4538112,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638492.4538279,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.453928,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638492.4540906,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638492.4541032,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.4541047,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.4541194,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.454405,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.4544487,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.4551764,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.4552863,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.5603266,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.5902865,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.5907662,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638492.5907793,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.5908663,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638492.591048,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638492.591052,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.591053,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.591062,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.5916088,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.5916176,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.5920246,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.592435,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.707219,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.7456946,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.7462559,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638492.74628,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.746405,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638492.7465672,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638492.7465796,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.746581,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.746596,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.7470853,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.7471526,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.7476213,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.7481186,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.8710341,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.9409678,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.9416277,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638492.9416847,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.9418135,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638492.9420104,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638492.942018,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.942019,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.9420388,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.9423766,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.9423819,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.94347,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638492.943552,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638493.0769548,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638493.1189902,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638493.1206641,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638493.1207497,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638493.1211565,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638493.1217072,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638493.1217418,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638493.1217508,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638493.1218765,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638493.1226792,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638493.1229947,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638493.1262102,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638493.129953,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638493.2248,
+    "logger": "http.handlers.reverse_proxy",
+    "msg": "aborting with incomplete response",
+    "duration": 0.003366975,
+    "error": "reading: context canceled"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638495.3660579,
+    "logger": "http.handlers.reverse_proxy",
+    "msg": "aborting with incomplete response",
+    "duration": 0.01721532,
+    "error": "reading: context canceled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638495.4797635,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638495.6468587,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638495.6501281,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638495.650209,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638495.651593,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638495.6530719,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638495.6543312,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638495.654342,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638495.6544352,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638495.6548786,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638495.6548877,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638495.6562479,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638495.657873,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638495.7748315,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638495.819756,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638495.820395,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638495.8204212,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638495.82052,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638495.8206816,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638495.820696,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638495.8206973,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638495.8207116,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638495.820908,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638495.8209217,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638495.8214514,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638495.822696,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638495.9268544,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638495.959324,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638495.9598792,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638495.9598937,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638495.9599824,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638495.9601474,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638495.9601831,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638495.9601946,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638495.9602218,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638495.9607337,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638495.9609554,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638495.9620745,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638495.9634411,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638496.0704958,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638496.1214833,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638496.1220074,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638496.1220179,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638496.1221197,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638496.1222606,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638496.1222677,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638496.122269,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638496.1222827,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638496.1226213,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638496.1227007,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638496.1257365,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638496.1258547,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638496.257085,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638497.384179,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638497.3948975,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638497.394918,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638497.395078,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638497.395356,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638497.3953602,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638497.3953612,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638497.3954082,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638497.3959002,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638497.395913,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638497.3970711,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638497.490496,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638497.7771604,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638498.8731892,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638498.8883107,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638498.8883436,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638498.889977,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638498.8922825,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638498.8923104,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638498.892312,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638498.8950531,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638498.8955328,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638498.8955414,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638498.9032943,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638498.91119,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.038216,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.3166285,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.321831,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638499.3218656,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.322064,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638499.3224466,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638499.3224611,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.3224628,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.322484,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.3228137,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.3228364,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.324689,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.3257802,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.4317956,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.4829025,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.4843602,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638499.484544,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.4849055,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638499.4856634,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638499.4857473,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.4857512,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.485774,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.4861896,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.4863021,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.4873066,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.4874082,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.6016483,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.675417,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.6760147,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638499.6760204,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.6764271,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638499.6771116,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638499.6771576,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.6771615,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.6783094,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.6788695,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.6818776,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.6825109,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.6845548,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.7978544,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.8862283,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.888168,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638499.8881943,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.8910165,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638499.8919609,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638499.8919852,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.8919868,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.8919985,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.8951626,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.895329,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.8970783,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638499.8998356,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638500.0055518,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638500.0399725,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638500.0406413,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638500.0406528,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638500.0407443,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638500.0408926,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638500.0408957,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638500.0408967,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638500.0409112,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638500.041183,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638500.0411894,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638500.0425534,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638500.0427997,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638500.1739817,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638500.3700762,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638500.3712025,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638500.3712199,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638500.3714073,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638500.3715582,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638500.371567,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638500.3715684,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638500.3715823,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638500.3718686,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638500.3718882,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638500.3725634,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638500.3727372,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638500.4822626,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638500.7189646,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638500.7243571,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638500.724461,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638500.7247007,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638500.7251449,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638500.7251754,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638500.7251794,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638500.725217,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638500.7260911,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638500.7261283,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638500.7264209,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638500.7408779,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.3273268,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.4019961,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.4030588,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638501.4030747,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.4032843,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638501.403708,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638501.4037185,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.4037197,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.4037511,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.404274,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.40429,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.4050078,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.4052894,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.5328753,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.5658715,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.5666394,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638501.5666764,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.566796,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638501.5669422,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638501.5669591,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.5669603,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.5669816,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.5672886,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.5673056,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.5683196,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.568642,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.6869047,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.7764466,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.777978,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638501.7780013,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.7782469,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638501.7786012,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638501.7786164,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.7786176,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.778661,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.7790732,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.7791104,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.780014,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.7802386,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.9009151,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.970805,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.9738154,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638501.9739165,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.9741895,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638501.9745674,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638501.9745922,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.9745958,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.9746516,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.9754896,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.9755023,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.9759278,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638501.9768198,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638502.084925,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638502.3126473,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638502.3132014,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638502.3132076,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638502.313302,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638502.3135736,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638502.3135786,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638502.31358,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638502.3135967,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638502.3150208,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638502.3150847,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638502.3172662,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638502.3177521,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638502.4294567,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638502.493922,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638502.4945252,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638502.4945858,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638502.4948328,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638502.495063,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638502.4950864,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638502.4950926,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638502.495112,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638502.4958367,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638502.495868,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638502.4968922,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "info",
+    "ts": 1798638502.4971726,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638502.6093047,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638502.6444979,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638502.6451662,
+    "logger": "admin",
+    "msg": "admin endpoint started"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638502.6451747,
+    "logger": "admin",
+    "msg": "admin endpoint on open interface; host checking disabled"
+  },
+  {
+    "level": "info",
+    "ts": 1798638502.645278,
+    "logger": "http.auto_https",
+    "msg": "automatic HTTPS is completely disabled for server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638502.645466,
+    "logger": "http",
+    "msg": "HTTP/2 skipped because it requires TLS"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638502.645483,
+    "logger": "http",
+    "msg": "HTTP/3 skipped because it requires TLS"
+  },
+  {
+    "level": "info",
+    "ts": 1798638502.6454844,
+    "logger": "http.log",
+    "msg": "server running"
+  },
+  {
+    "level": "info",
+    "ts": 1798638502.6455004,
+    "logger": "http",
+    "msg": "servers shutting down with eternal grace period"
+  },
+  {
+    "level": "info",
+    "ts": 1798638502.645692,
+    "msg": "autosaved config (load with --resume flag)"
+  },
+  {
+    "level": "info",
+    "ts": 1798638502.6457043,
+    "logger": "admin.api",
+    "msg": "load complete"
+  },
+  {
+    "level": "info",
+    "ts": 1798638502.646445,
+    "logger": "admin.api",
+    "msg": "received request"
+  },
+  {
+    "level": "info",
+    "ts": 1798638502.646659,
+    "logger": "admin",
+    "msg": "stopped previous server"
+  },
+  {
+    "level": "warn",
+    "ts": 1798638502.8107445,
+    "logger": "http.handlers.reverse_proxy",
+    "msg": "aborting with incomplete response",
+    "duration": 0.003352474,
+    "error": "reading: context canceled"
+  }
+]

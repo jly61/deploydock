@@ -1,0 +1,18 @@
+{
+  "localEqualsVm": true,
+  "files": {
+    "packages/proxy-poc/src/model.test.ts": "3e3a4e2158bad434db3ca90a0e467b291f9b7dc6e9eb374297f842052befc512",
+    "packages/proxy-poc/src/experiment.ts": "8be0909a0c6f3a087c30a3a1e37f06325c14bd483a64bba7ae763218ca7e84df",
+    "packages/proxy-poc/src/model.ts": "62608cea06ea4cafaf12f52b33a5043f6795cbc102e2aa758e31e5dfd1db25d4",
+    "packages/proxy-poc/src/client.ts": "be007d38222ff23400c0b10a8fe5f829e8b1065b6566449b1c896202b81d8c33",
+    "packages/proxy-poc/src/proxy.ts": "28db3b4f5d8fd3ba53bc55efb69a04d6021cfdfd8d6688954603a9378f524815",
+    "packages/proxy-poc/src/server.ts": "f0b22677b36d4402fb0ec83d5e39fc22ae8f4e179c4c85584b018b870864abe1",
+    "packages/proxy-poc/src/db.ts": "14650594334a20fefe6523d1943fb2d17de00528b08b2e4e95a253ea58021ef3",
+    "packages/proxy-poc/run-linux.py": "b826f9bf20b259e148b1b141f2d72f93eb0b20e3fdfbf2d777fd29fd826f9985",
+    "tests/fixtures/m0-04/select-subnets.py": "7ac17b0fc377887ffeb5def16d0cebdd941456452c0cddb02f1aa570260e3c0c",
+    "packages/auth-poc/tsconfig.build.json": "c9e31751b2ce05d3952ed1779164549e82e1ae09bc0e4f710eff8db4a838c297",
+    "packages/auth-poc/package.json": "366764c314f9233de552a36102c7bbf883152e5121de22775dbc1e01d58e3a1a",
+    "packages/proxy-poc/audit-linux.py": "1d1e16e95d25138daa9e51fe810db1c4e835ead17ec6ea0eef258514d259d7a9"
+  },
+  "note": "Auth build config formatting synchronized after run; semantic compiler options unchanged. Final VM typecheck/build/tests passed."
+}

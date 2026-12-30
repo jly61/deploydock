@@ -1,0 +1,42 @@
+{
+  "recordedAt": "2026-12-29T23:55:48.329698+00:00",
+  "originalContainers": 76,
+  "allOriginalStatesUnchanged": true,
+  "m006Containers": 36,
+  "m006Running": 0,
+  "retainedVolumes": [
+    "dd06-801e63355006763f_admin",
+    "dd06-801e63355006763f_pg",
+    "dd06-801e63355006763f_state",
+    "dd06-5228f26f2c95eca4_admin",
+    "dd06-5228f26f2c95eca4_pg",
+    "dd06-5228f26f2c95eca4_state",
+    "dd06-5905cf31e7ab42a0_admin",
+    "dd06-5905cf31e7ab42a0_pg",
+    "dd06-5905cf31e7ab42a0_state",
+    "dd06-2918798881f90735_admin",
+    "dd06-2918798881f90735_pg",
+    "dd06-2918798881f90735_state",
+    "dd06-fbfc5a2eda873d1b_admin",
+    "dd06-fbfc5a2eda873d1b_pg",
+    "dd06-fbfc5a2eda873d1b_state"
+  ],
+  "retainedNetworks": [
+    "21ab6f9f22c0",
+    "733c66b84d0c",
+    "955a48f0279a",
+    "c0de8c3309db",
+    "571d06e51124",
+    "77dc0b9d193d",
+    "ce441d3fa0af",
+    "3b87424d74d3",
+    "7ded7e510d01",
+    "b5cbcc7a1a0d",
+    "ffbc47b8d5bc",
+    "321ecdc959a0",
+    "eb46bcf9ecb5",
+    "c65dac489368",
+    "f391b974c331"
+  ],
+  "diskFreeBytes": 20726251520
+}

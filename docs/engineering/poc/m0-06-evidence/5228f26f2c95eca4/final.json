@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "failure": null,
+  "run": "5228f26f2c95eca4",
+  "historicalContainers": 89,
+  "historicalUnchanged": true,
+  "diskBeforeBytes": 21020594176,
+  "diskAfterBytes": 20922015744,
+  "containers": [
+    {
+      "id": "6a656f75009b86320308910a719fda2fcda24eabac88ffad720dcea6c9aeb6d9",
+      "name": "/dd06-5228f26f2c95eca4-streaming",
+      "status": "exited",
+      "exitCode": 0,
+      "oomKilled": false
+    },
+    {
+      "id": "6b73bd6b7befd4d9478286f64ec81b58dd404b3fe70521dbf825fe89ad2b859b",
+      "name": "/dd06-5228f26f2c95eca4-routing",
+      "status": "exited",
+      "exitCode": 0,
+      "oomKilled": false
+    },
+    {
+      "id": "f0ff1d40d4f2675059d95b02a36979545bed92e5ab5913778066892f75cff1b3",
+      "name": "/dd06-5228f26f2c95eca4-stream-1",
+      "status": "exited",
+      "exitCode": 0,
+      "oomKilled": false
+    },
+    {
+      "id": "51893d11ebb439638b536a2f3585fa7235ecb1c72a0773c568a9841e2e6c89ae",
+      "name": "/dd06-5228f26f2c95eca4-caddy-1",
+      "status": "exited",
+      "exitCode": 0,
+      "oomKilled": false
+    },
+    {
+      "id": "6045c0aa4dd93c4dcf2b4378936c2773a53e913c5eb8f6bb31e164c490c4a2fc",
+      "name": "/dd06-5228f26f2c95eca4-postgres-1",
+      "status": "exited",
+      "exitCode": 0,
+      "oomKilled": false
+    },
+    {
+      "id": "f41d6ebfee6806939b4793ad8600800c1d9601b9f023cbc0485a6c6b308df431",
+      "name": "/dd06-5228f26f2c95eca4-init-1",
+      "status": "exited",
+      "exitCode": 0,
+      "oomKilled": false
+    },
+    {
+      "id": "5e086dfca8bf8be3472bfb46b80f9fdfbfe01684ad28b2f48b9c2c862138a348",
+      "name": "/dd06-5228f26f2c95eca4-app-b-1",
+      "status": "exited",
+      "exitCode": 0,
+      "oomKilled": false
+    },
+    {
+      "id": "db732b9c38ff1add4244fbd4570a0bae27eb0f740f9d0f0a94f831cd4969d31a",
+      "name": "/dd06-5228f26f2c95eca4-app-a-1",
+      "status": "exited",
+      "exitCode": 0,
+      "oomKilled": false
+    }
+  ],
+  "volumes": [
+    "dd06-5228f26f2c95eca4_admin",
+    "dd06-5228f26f2c95eca4_pg",
+    "dd06-5228f26f2c95eca4_state"
+  ],
+  "networks": ["c0de8c3309db", "571d06e51124", "77dc0b9d193d"],
+  "volumesPreserved": true
+}

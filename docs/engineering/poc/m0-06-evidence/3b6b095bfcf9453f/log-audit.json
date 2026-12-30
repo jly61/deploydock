@@ -1,0 +1,9 @@
+{
+  "at": "2026-12-30T13:49:01.296967+00:00",
+  "run": "3b6b095bfcf9453f",
+  "status": "PASS",
+  "stoppedContainers": 7,
+  "logBytesChecked": 184411,
+  "credentialPatternsFound": 0,
+  "scope": "Raw cookie marker, Bearer, credential query parameters and credential-bearing PG URLs; pattern audit, not exhaustive unknown-secret proof"
+}

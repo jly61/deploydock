@@ -1,0 +1,38 @@
+{
+  "startedAt": "2026-12-29T23:51:01.058Z",
+  "status": "PASS",
+  "phase": "routing",
+  "socket": {
+    "uid": 1000,
+    "gid": 1000,
+    "mode": "660",
+    "authorizedGet": 200
+  },
+  "routing": {
+    "initialA": "A:a1",
+    "initialB": "B",
+    "unknownHost": 421,
+    "concurrentWinners": 1,
+    "staleRejected": 1,
+    "bProbeSamples": 36,
+    "bInterruptions": 0,
+    "bLatencyMs": {
+      "samples": 36,
+      "p50": 1.4015869999999495,
+      "p95": 8.306736999999998,
+      "p99": 13.146524,
+      "max": 13.146524
+    }
+  },
+  "faultsBeforeRestart": {
+    "invalidCandidateRejected": true,
+    "loadFailurePreservedLastGood": true,
+    "loadedActualHash": "3a5e1e8d3432ffa68b0d48321d067447c0aaf7c44fe97185f2ac0514fb4c56e4",
+    "database": {
+      "revision": 1,
+      "status": "ReconciliationRequired"
+    },
+    "expectedRecovery": "revision 2 from durable pending"
+  },
+  "finishedAt": "2026-12-29T23:51:02.540Z"
+}

@@ -1,0 +1,29 @@
+{
+  "startedAt": "2026-12-29T23:50:16.590Z",
+  "status": "FAIL",
+  "phase": "routing",
+  "socket": {
+    "uid": 1000,
+    "gid": 1000,
+    "mode": "660",
+    "authorizedGet": 200
+  },
+  "routing": {
+    "initialA": "A:a1",
+    "initialB": "B",
+    "unknownHost": 421,
+    "concurrentWinners": 1,
+    "staleRejected": 1,
+    "bProbeSamples": 25,
+    "bInterruptions": 0,
+    "bLatencyMs": {
+      "samples": 25,
+      "p50": 1.831890000000044,
+      "p95": 11.591273000000001,
+      "p99": 37.36528100000004,
+      "max": 37.36528100000004
+    }
+  },
+  "failure": "ADMIN_UNAVAILABLE",
+  "finishedAt": "2026-12-29T23:50:17.461Z"
+}

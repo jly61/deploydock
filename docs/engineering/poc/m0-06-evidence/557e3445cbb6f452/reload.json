@@ -1,0 +1,2207 @@
+{
+  "startedAt": "2026-12-30T13:47:30.959Z",
+  "status": "PASS",
+  "timeline": [
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:47:41.767Z",
+      "revision": 1
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:47:41.774Z",
+      "revision": 1,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:47:41.775Z",
+      "revision": 1
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:47:41.778Z",
+      "revision": 1
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:47:41.936Z",
+      "revision": 2
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:47:41.938Z",
+      "revision": 2,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:47:41.940Z",
+      "revision": 2
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:47:41.942Z",
+      "revision": 2
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:47:42.082Z",
+      "revision": 3
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:47:42.085Z",
+      "revision": 3,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:47:42.086Z",
+      "revision": 3
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:47:42.088Z",
+      "revision": 3
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:47:42.236Z",
+      "revision": 4
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:47:42.238Z",
+      "revision": 4,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:47:42.239Z",
+      "revision": 4
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:47:42.240Z",
+      "revision": 4
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:47:42.407Z",
+      "revision": 5
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:47:42.412Z",
+      "revision": 5,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:47:42.413Z",
+      "revision": 5
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:47:42.415Z",
+      "revision": 5
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:47:42.559Z",
+      "revision": 6
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:47:42.562Z",
+      "revision": 6,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:47:42.563Z",
+      "revision": 6
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:47:42.565Z",
+      "revision": 6
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:47:42.705Z",
+      "revision": 7
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:47:42.707Z",
+      "revision": 7,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:47:42.707Z",
+      "revision": 7
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:47:42.709Z",
+      "revision": 7
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:47:42.846Z",
+      "revision": 8
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:47:42.848Z",
+      "revision": 8,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:47:42.848Z",
+      "revision": 8
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:47:42.850Z",
+      "revision": 8
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:47:43.000Z",
+      "revision": 9
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:47:43.002Z",
+      "revision": 9,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:47:43.003Z",
+      "revision": 9
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:47:43.004Z",
+      "revision": 9
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:47:43.149Z",
+      "revision": 10
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:47:43.151Z",
+      "revision": 10,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:47:43.152Z",
+      "revision": 10
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:47:43.154Z",
+      "revision": 10
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:47:43.312Z",
+      "revision": 11
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:47:43.315Z",
+      "revision": 11,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:47:43.316Z",
+      "revision": 11
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:47:43.318Z",
+      "revision": 11
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:47:43.471Z",
+      "revision": 12
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:47:43.474Z",
+      "revision": 12,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:47:43.475Z",
+      "revision": 12
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:47:43.476Z",
+      "revision": 12
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:47:43.620Z",
+      "revision": 13
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:47:43.621Z",
+      "revision": 13,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:47:43.622Z",
+      "revision": 13
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:47:43.623Z",
+      "revision": 13
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:47:43.768Z",
+      "revision": 14
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:47:43.770Z",
+      "revision": 14,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:47:43.771Z",
+      "revision": 14
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:47:43.772Z",
+      "revision": 14
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:47:43.940Z",
+      "revision": 15
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:47:43.941Z",
+      "revision": 15,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:47:43.942Z",
+      "revision": 15
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:47:43.943Z",
+      "revision": 15
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:47:44.079Z",
+      "revision": 16
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:47:44.081Z",
+      "revision": 16,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:47:44.082Z",
+      "revision": 16
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:47:44.083Z",
+      "revision": 16
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:47:44.221Z",
+      "revision": 17
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:47:44.223Z",
+      "revision": 17,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:47:44.223Z",
+      "revision": 17
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:47:44.225Z",
+      "revision": 17
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:47:44.380Z",
+      "revision": 18
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:47:44.381Z",
+      "revision": 18,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:47:44.382Z",
+      "revision": 18
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:47:44.384Z",
+      "revision": 18
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:47:44.521Z",
+      "revision": 19
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:47:44.523Z",
+      "revision": 19,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:47:44.525Z",
+      "revision": 19
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:47:44.527Z",
+      "revision": 19
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:47:44.663Z",
+      "revision": 20
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:47:44.664Z",
+      "revision": 20,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:47:44.665Z",
+      "revision": 20
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:47:44.667Z",
+      "revision": 20
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:47:59.236Z",
+      "revision": 21
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:47:59.241Z",
+      "revision": 21,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:47:59.242Z",
+      "revision": 21
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:47:59.243Z",
+      "revision": 21
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:47:59.376Z",
+      "revision": 22
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:47:59.378Z",
+      "revision": 22,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:47:59.379Z",
+      "revision": 22
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:47:59.380Z",
+      "revision": 22
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:47:59.515Z",
+      "revision": 23
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:47:59.517Z",
+      "revision": 23,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:47:59.518Z",
+      "revision": 23
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:47:59.519Z",
+      "revision": 23
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:47:59.652Z",
+      "revision": 24
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:47:59.653Z",
+      "revision": 24,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:47:59.654Z",
+      "revision": 24
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:47:59.655Z",
+      "revision": 24
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:47:59.830Z",
+      "revision": 25
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:47:59.832Z",
+      "revision": 25,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:47:59.833Z",
+      "revision": 25
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:47:59.836Z",
+      "revision": 25
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:47:59.976Z",
+      "revision": 26
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:47:59.978Z",
+      "revision": 26,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:47:59.979Z",
+      "revision": 26
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:47:59.981Z",
+      "revision": 26
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:00.114Z",
+      "revision": 27
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:00.115Z",
+      "revision": 27,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:00.116Z",
+      "revision": 27
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:00.118Z",
+      "revision": 27
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:00.257Z",
+      "revision": 28
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:00.259Z",
+      "revision": 28,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:00.259Z",
+      "revision": 28
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:00.261Z",
+      "revision": 28
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:00.394Z",
+      "revision": 29
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:00.396Z",
+      "revision": 29,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:00.396Z",
+      "revision": 29
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:00.398Z",
+      "revision": 29
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:00.536Z",
+      "revision": 30
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:00.537Z",
+      "revision": 30,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:00.538Z",
+      "revision": 30
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:00.539Z",
+      "revision": 30
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:00.670Z",
+      "revision": 31
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:00.673Z",
+      "revision": 31,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:00.674Z",
+      "revision": 31
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:00.675Z",
+      "revision": 31
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:01.181Z",
+      "revision": 32
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:01.189Z",
+      "revision": 32,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:01.194Z",
+      "revision": 32
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:01.196Z",
+      "revision": 32
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:01.330Z",
+      "revision": 33
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:01.331Z",
+      "revision": 33,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:01.332Z",
+      "revision": 33
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:01.334Z",
+      "revision": 33
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:01.467Z",
+      "revision": 34
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:01.468Z",
+      "revision": 34,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:01.471Z",
+      "revision": 34
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:01.473Z",
+      "revision": 34
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:01.617Z",
+      "revision": 35
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:01.620Z",
+      "revision": 35,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:01.621Z",
+      "revision": 35
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:01.622Z",
+      "revision": 35
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:01.753Z",
+      "revision": 36
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:01.755Z",
+      "revision": 36,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:01.756Z",
+      "revision": 36
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:01.757Z",
+      "revision": 36
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:01.890Z",
+      "revision": 37
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:01.892Z",
+      "revision": 37,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:01.893Z",
+      "revision": 37
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:01.895Z",
+      "revision": 37
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:02.040Z",
+      "revision": 38
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:02.043Z",
+      "revision": 38,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:02.043Z",
+      "revision": 38
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:02.045Z",
+      "revision": 38
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:02.181Z",
+      "revision": 39
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:02.183Z",
+      "revision": 39,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:02.183Z",
+      "revision": 39
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:02.185Z",
+      "revision": 39
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:02.320Z",
+      "revision": 40
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:02.321Z",
+      "revision": 40,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:02.322Z",
+      "revision": 40
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:02.323Z",
+      "revision": 40
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:09.637Z",
+      "revision": 41
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:09.645Z",
+      "revision": 41,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:09.647Z",
+      "revision": 41
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:09.648Z",
+      "revision": 41
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:09.787Z",
+      "revision": 42
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:09.793Z",
+      "revision": 42,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:09.795Z",
+      "revision": 42
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:09.796Z",
+      "revision": 42
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:09.930Z",
+      "revision": 43
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:09.932Z",
+      "revision": 43,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:09.933Z",
+      "revision": 43
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:09.934Z",
+      "revision": 43
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:10.087Z",
+      "revision": 44
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:10.089Z",
+      "revision": 44,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:10.091Z",
+      "revision": 44
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:10.093Z",
+      "revision": 44
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:10.240Z",
+      "revision": 45
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:10.241Z",
+      "revision": 45,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:10.242Z",
+      "revision": 45
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:10.244Z",
+      "revision": 45
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:10.379Z",
+      "revision": 46
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:10.381Z",
+      "revision": 46,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:10.381Z",
+      "revision": 46
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:10.382Z",
+      "revision": 46
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:10.521Z",
+      "revision": 47
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:10.522Z",
+      "revision": 47,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:10.523Z",
+      "revision": 47
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:10.524Z",
+      "revision": 47
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:10.689Z",
+      "revision": 48
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:10.691Z",
+      "revision": 48,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:10.693Z",
+      "revision": 48
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:10.696Z",
+      "revision": 48
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:11.248Z",
+      "revision": 49
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:11.252Z",
+      "revision": 49,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:11.255Z",
+      "revision": 49
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:11.258Z",
+      "revision": 49
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:11.431Z",
+      "revision": 50
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:11.434Z",
+      "revision": 50,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:11.436Z",
+      "revision": 50
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:11.437Z",
+      "revision": 50
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:11.610Z",
+      "revision": 51
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:11.612Z",
+      "revision": 51,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:11.613Z",
+      "revision": 51
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:11.614Z",
+      "revision": 51
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:11.752Z",
+      "revision": 52
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:11.754Z",
+      "revision": 52,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:11.755Z",
+      "revision": 52
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:11.757Z",
+      "revision": 52
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:11.905Z",
+      "revision": 53
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:11.907Z",
+      "revision": 53,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:11.908Z",
+      "revision": 53
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:11.909Z",
+      "revision": 53
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:12.137Z",
+      "revision": 54
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:12.146Z",
+      "revision": 54,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:12.147Z",
+      "revision": 54
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:12.148Z",
+      "revision": 54
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:12.302Z",
+      "revision": 55
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:12.304Z",
+      "revision": 55,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:12.305Z",
+      "revision": 55
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:12.306Z",
+      "revision": 55
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:12.453Z",
+      "revision": 56
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:12.454Z",
+      "revision": 56,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:12.455Z",
+      "revision": 56
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:12.456Z",
+      "revision": 56
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:12.590Z",
+      "revision": 57
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:12.591Z",
+      "revision": 57,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:12.592Z",
+      "revision": 57
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:12.593Z",
+      "revision": 57
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:12.745Z",
+      "revision": 58
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:12.747Z",
+      "revision": 58,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:12.747Z",
+      "revision": 58
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:12.749Z",
+      "revision": 58
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:12.940Z",
+      "revision": 59
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:12.943Z",
+      "revision": 59,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:12.943Z",
+      "revision": 59
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:12.945Z",
+      "revision": 59
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:13.117Z",
+      "revision": 60
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:13.124Z",
+      "revision": 60,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:13.127Z",
+      "revision": 60
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:13.128Z",
+      "revision": 60
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:15.646Z",
+      "revision": 61
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:15.655Z",
+      "revision": 61,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:15.659Z",
+      "revision": 61
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:15.666Z",
+      "revision": 61
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:15.819Z",
+      "revision": 62
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:15.821Z",
+      "revision": 62,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:15.821Z",
+      "revision": 62
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:15.823Z",
+      "revision": 62
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:15.958Z",
+      "revision": 63
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:15.961Z",
+      "revision": 63,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:15.963Z",
+      "revision": 63
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:15.965Z",
+      "revision": 63
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:16.121Z",
+      "revision": 64
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:16.124Z",
+      "revision": 64,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:16.126Z",
+      "revision": 64
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:16.128Z",
+      "revision": 64
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:17.383Z",
+      "revision": 65
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:17.401Z",
+      "revision": 65,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:17.498Z",
+      "revision": 65
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:17.522Z",
+      "revision": 65
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:18.872Z",
+      "revision": 66
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:18.903Z",
+      "revision": 66,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:18.912Z",
+      "revision": 66
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:18.917Z",
+      "revision": 66
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:19.315Z",
+      "revision": 67
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:19.323Z",
+      "revision": 67,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:19.326Z",
+      "revision": 67
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:19.327Z",
+      "revision": 67
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:19.482Z",
+      "revision": 68
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:19.486Z",
+      "revision": 68,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:19.488Z",
+      "revision": 68
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:19.491Z",
+      "revision": 68
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:19.669Z",
+      "revision": 69
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:19.683Z",
+      "revision": 69,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:19.685Z",
+      "revision": 69
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:19.687Z",
+      "revision": 69
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:19.885Z",
+      "revision": 70
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:19.895Z",
+      "revision": 70,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:19.900Z",
+      "revision": 70
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:19.901Z",
+      "revision": 70
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:20.039Z",
+      "revision": 71
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:20.042Z",
+      "revision": 71,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:20.044Z",
+      "revision": 71
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:20.046Z",
+      "revision": 71
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:20.369Z",
+      "revision": 72
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:20.372Z",
+      "revision": 72,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:20.373Z",
+      "revision": 72
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:20.376Z",
+      "revision": 72
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:20.717Z",
+      "revision": 73
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:20.727Z",
+      "revision": 73,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:20.742Z",
+      "revision": 73
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:20.753Z",
+      "revision": 73
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:21.401Z",
+      "revision": 74
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:21.404Z",
+      "revision": 74,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:21.405Z",
+      "revision": 74
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:21.408Z",
+      "revision": 74
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:21.565Z",
+      "revision": 75
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:21.568Z",
+      "revision": 75,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:21.569Z",
+      "revision": 75
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:21.576Z",
+      "revision": 75
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:21.776Z",
+      "revision": 76
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:21.779Z",
+      "revision": 76,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:21.780Z",
+      "revision": 76
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:21.790Z",
+      "revision": 76
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:21.970Z",
+      "revision": 77
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:21.975Z",
+      "revision": 77,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:21.977Z",
+      "revision": 77
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:21.978Z",
+      "revision": 77
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:22.310Z",
+      "revision": 78
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:22.315Z",
+      "revision": 78,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:22.318Z",
+      "revision": 78
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:22.322Z",
+      "revision": 78
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:22.493Z",
+      "revision": 79
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:22.495Z",
+      "revision": 79,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:22.498Z",
+      "revision": 79
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:22.501Z",
+      "revision": 79
+    },
+    {
+      "event": "loadStarted",
+      "at": "2026-12-30T13:48:22.644Z",
+      "revision": 80
+    },
+    {
+      "event": "loadCompleted",
+      "at": "2026-12-30T13:48:22.645Z",
+      "revision": 80,
+      "status": 200
+    },
+    {
+      "event": "revisionWriteStarted",
+      "at": "2026-12-30T13:48:22.646Z",
+      "revision": 80
+    },
+    {
+      "event": "revisionWriteAcknowledged",
+      "at": "2026-12-30T13:48:22.650Z",
+      "revision": 80
+    }
+  ],
+  "cells": [
+    {
+      "id": "baseline-reuse-1",
+      "switching": false,
+      "expectedSwitches": 0,
+      "reuse": true,
+      "concurrency": 1,
+      "startedAt": "2026-12-30T13:47:31.039Z",
+      "status": "PASS",
+      "sse": {
+        "written": 324,
+        "received": 324,
+        "reconnects": [],
+        "streams": [
+          {
+            "lifecycle": [
+              {
+                "event": "open",
+                "at": "2026-12-30T13:47:31.090Z"
+              },
+              {
+                "event": "clientCloseRequested",
+                "at": "2026-12-30T13:47:41.558Z"
+              },
+              {
+                "event": "close",
+                "at": "2026-12-30T13:47:41.560Z"
+              }
+            ],
+            "received": 324,
+            "first": 1,
+            "last": 324
+          }
+        ],
+        "persistedSha256": "e384c18b00d0cac37449cfafd128c36c556e040d44e60d3addc3383f968dcb13",
+        "receivedSha256": "e384c18b00d0cac37449cfafd128c36c556e040d44e60d3addc3383f968dcb13",
+        "observedDisconnects": 0,
+        "complete": true,
+        "duplicates": 0
+      },
+      "summary": {
+        "requests": 500,
+        "success": 500,
+        "failures": 0,
+        "successLatencyMs": {
+          "samples": 500,
+          "p50": 1.4748529999997118,
+          "p95": 8.699373999999807,
+          "p99": 18.07621999999992,
+          "max": 37.824748
+        },
+        "failureLatencyMs": null,
+        "reused": 499,
+        "connections": 1,
+        "wrongRoute": 0,
+        "resets": 0,
+        "timeouts": 0,
+        "http5xx": 0
+      },
+      "firstAttemptAvailability": "PASS",
+      "finishedAt": "2026-12-30T13:47:41.558Z",
+      "probesFile": "requests.jsonl"
+    },
+    {
+      "id": "switch-reuse-1",
+      "switching": true,
+      "expectedSwitches": 20,
+      "reuse": true,
+      "concurrency": 1,
+      "startedAt": "2026-12-30T13:47:41.559Z",
+      "status": "PASS",
+      "sse": {
+        "written": 310,
+        "received": 310,
+        "reconnects": [],
+        "streams": [
+          {
+            "lifecycle": [
+              {
+                "event": "open",
+                "at": "2026-12-30T13:47:41.580Z"
+              },
+              {
+                "event": "clientCloseRequested",
+                "at": "2026-12-30T13:47:51.438Z"
+              },
+              {
+                "event": "close",
+                "at": "2026-12-30T13:47:51.439Z"
+              }
+            ],
+            "received": 310,
+            "first": 1,
+            "last": 310
+          }
+        ],
+        "persistedSha256": "576f496e628e7a77c3adbf70237228fafb9966b9d1c92a2edc44fb8cb9e4046b",
+        "receivedSha256": "576f496e628e7a77c3adbf70237228fafb9966b9d1c92a2edc44fb8cb9e4046b",
+        "observedDisconnects": 0,
+        "complete": true,
+        "duplicates": 0
+      },
+      "summary": {
+        "requests": 500,
+        "success": 493,
+        "failures": 7,
+        "successLatencyMs": {
+          "samples": 493,
+          "p50": 1.4250040000006265,
+          "p95": 6.870366000001013,
+          "p99": 24.027688999998645,
+          "max": 53.63848499999949
+        },
+        "failureLatencyMs": {
+          "samples": 7,
+          "p50": 0.3268950000001496,
+          "p95": 2.574797999999646,
+          "p99": 2.574797999999646,
+          "max": 2.574797999999646
+        },
+        "reused": 479,
+        "connections": 21,
+        "wrongRoute": 0,
+        "resets": 7,
+        "timeouts": 0,
+        "http5xx": 0
+      },
+      "firstAttemptAvailability": "FAIL",
+      "finishedAt": "2026-12-30T13:47:51.438Z",
+      "probesFile": "requests.jsonl"
+    },
+    {
+      "id": "baseline-new-1",
+      "switching": false,
+      "expectedSwitches": 0,
+      "reuse": false,
+      "concurrency": 1,
+      "startedAt": "2026-12-30T13:47:51.438Z",
+      "status": "PASS",
+      "sse": {
+        "written": 301,
+        "received": 301,
+        "reconnects": [],
+        "streams": [
+          {
+            "lifecycle": [
+              {
+                "event": "open",
+                "at": "2026-12-30T13:47:51.451Z"
+              },
+              {
+                "event": "clientCloseRequested",
+                "at": "2026-12-30T13:47:59.061Z"
+              },
+              {
+                "event": "close",
+                "at": "2026-12-30T13:47:59.062Z"
+              }
+            ],
+            "received": 301,
+            "first": 1,
+            "last": 301
+          }
+        ],
+        "persistedSha256": "1e63d519b798d875d9f0bb46f439272581257a5e9e37143ef9ffc298ae9de562",
+        "receivedSha256": "1e63d519b798d875d9f0bb46f439272581257a5e9e37143ef9ffc298ae9de562",
+        "observedDisconnects": 0,
+        "complete": true,
+        "duplicates": 0
+      },
+      "summary": {
+        "requests": 500,
+        "success": 500,
+        "failures": 0,
+        "successLatencyMs": {
+          "samples": 500,
+          "p50": 1.9735550000004878,
+          "p95": 4.8339390000001,
+          "p99": 12.823688999997103,
+          "max": 49.535682999998244
+        },
+        "failureLatencyMs": null,
+        "reused": 0,
+        "connections": 500,
+        "wrongRoute": 0,
+        "resets": 0,
+        "timeouts": 0,
+        "http5xx": 0
+      },
+      "firstAttemptAvailability": "PASS",
+      "finishedAt": "2026-12-30T13:47:59.061Z",
+      "probesFile": "requests.jsonl"
+    },
+    {
+      "id": "switch-new-1",
+      "switching": true,
+      "expectedSwitches": 20,
+      "reuse": false,
+      "concurrency": 1,
+      "startedAt": "2026-12-30T13:47:59.062Z",
+      "status": "PASS",
+      "sse": {
+        "written": 295,
+        "received": 295,
+        "reconnects": [],
+        "streams": [
+          {
+            "lifecycle": [
+              {
+                "event": "open",
+                "at": "2026-12-30T13:47:59.072Z"
+              },
+              {
+                "event": "clientCloseRequested",
+                "at": "2026-12-30T13:48:06.629Z"
+              },
+              {
+                "event": "close",
+                "at": "2026-12-30T13:48:06.629Z"
+              }
+            ],
+            "received": 295,
+            "first": 1,
+            "last": 295
+          }
+        ],
+        "persistedSha256": "532773d4f65ca5f19ec0cbbe2bd86d9dac75191b55b83d2e97b30569d3d12a54",
+        "receivedSha256": "532773d4f65ca5f19ec0cbbe2bd86d9dac75191b55b83d2e97b30569d3d12a54",
+        "observedDisconnects": 0,
+        "complete": true,
+        "duplicates": 0
+      },
+      "summary": {
+        "requests": 500,
+        "success": 496,
+        "failures": 4,
+        "successLatencyMs": {
+          "samples": 496,
+          "p50": 1.9172230000040145,
+          "p95": 4.788876999999047,
+          "p99": 9.644313000000693,
+          "max": 334.6688380000014
+        },
+        "failureLatencyMs": {
+          "samples": 4,
+          "p50": 1.6153290000002016,
+          "p95": 1.7871540000014647,
+          "p99": 1.7871540000014647,
+          "max": 1.7871540000014647
+        },
+        "reused": 0,
+        "connections": 500,
+        "wrongRoute": 0,
+        "resets": 4,
+        "timeouts": 0,
+        "http5xx": 0
+      },
+      "firstAttemptAvailability": "FAIL",
+      "finishedAt": "2026-12-30T13:48:06.629Z",
+      "probesFile": "requests.jsonl"
+    },
+    {
+      "id": "baseline-reuse-4",
+      "switching": false,
+      "expectedSwitches": 0,
+      "reuse": true,
+      "concurrency": 4,
+      "startedAt": "2026-12-30T13:48:06.629Z",
+      "status": "PASS",
+      "sse": {
+        "written": 84,
+        "received": 84,
+        "reconnects": [],
+        "streams": [
+          {
+            "lifecycle": [
+              {
+                "event": "open",
+                "at": "2026-12-30T13:48:06.643Z"
+              },
+              {
+                "event": "clientCloseRequested",
+                "at": "2026-12-30T13:48:09.436Z"
+              },
+              {
+                "event": "close",
+                "at": "2026-12-30T13:48:09.437Z"
+              }
+            ],
+            "received": 84,
+            "first": 1,
+            "last": 84
+          }
+        ],
+        "persistedSha256": "7b4cb4a6566b1fb4cb81c49eddad7f4163761ee591a7348bc645999cfd95fc16",
+        "receivedSha256": "7b4cb4a6566b1fb4cb81c49eddad7f4163761ee591a7348bc645999cfd95fc16",
+        "observedDisconnects": 0,
+        "complete": true,
+        "duplicates": 0
+      },
+      "summary": {
+        "requests": 500,
+        "success": 500,
+        "failures": 0,
+        "successLatencyMs": {
+          "samples": 500,
+          "p50": 1.1525209999963408,
+          "p95": 5.55657799999608,
+          "p99": 9.211063999995531,
+          "max": 14.171936999999161
+        },
+        "failureLatencyMs": null,
+        "reused": 496,
+        "connections": 4,
+        "wrongRoute": 0,
+        "resets": 0,
+        "timeouts": 0,
+        "http5xx": 0
+      },
+      "firstAttemptAvailability": "PASS",
+      "finishedAt": "2026-12-30T13:48:09.436Z",
+      "probesFile": "requests.jsonl"
+    },
+    {
+      "id": "switch-reuse-4",
+      "switching": true,
+      "expectedSwitches": 20,
+      "reuse": true,
+      "concurrency": 4,
+      "startedAt": "2026-12-30T13:48:09.437Z",
+      "status": "PASS",
+      "sse": {
+        "written": 115,
+        "received": 115,
+        "reconnects": [],
+        "streams": [
+          {
+            "lifecycle": [
+              {
+                "event": "open",
+                "at": "2026-12-30T13:48:09.452Z"
+              },
+              {
+                "event": "clientCloseRequested",
+                "at": "2026-12-30T13:48:13.223Z"
+              },
+              {
+                "event": "close",
+                "at": "2026-12-30T13:48:13.229Z"
+              }
+            ],
+            "received": 115,
+            "first": 1,
+            "last": 115
+          }
+        ],
+        "persistedSha256": "a924ace6798a4334b72345b5734aebebd8773a0513c4ea9d7ae2506a45704130",
+        "receivedSha256": "a924ace6798a4334b72345b5734aebebd8773a0513c4ea9d7ae2506a45704130",
+        "observedDisconnects": 0,
+        "complete": true,
+        "duplicates": 0
+      },
+      "summary": {
+        "requests": 746,
+        "success": 725,
+        "failures": 21,
+        "successLatencyMs": {
+          "samples": 725,
+          "p50": 1.2560389999998733,
+          "p95": 9.555707999999868,
+          "p99": 36.94312699999864,
+          "max": 198.163953999996
+        },
+        "failureLatencyMs": {
+          "samples": 21,
+          "p50": 1.3300690000032773,
+          "p95": 3.0692389999967418,
+          "p99": 3.4705319999993662,
+          "max": 3.4705319999993662
+        },
+        "reused": 662,
+        "connections": 84,
+        "wrongRoute": 0,
+        "resets": 21,
+        "timeouts": 0,
+        "http5xx": 0
+      },
+      "firstAttemptAvailability": "FAIL",
+      "finishedAt": "2026-12-30T13:48:13.223Z",
+      "probesFile": "requests.jsonl"
+    },
+    {
+      "id": "baseline-new-4",
+      "switching": false,
+      "expectedSwitches": 0,
+      "reuse": false,
+      "concurrency": 4,
+      "startedAt": "2026-12-30T13:48:13.228Z",
+      "status": "PASS",
+      "sse": {
+        "written": 78,
+        "received": 78,
+        "reconnects": [],
+        "streams": [
+          {
+            "lifecycle": [
+              {
+                "event": "open",
+                "at": "2026-12-30T13:48:13.273Z"
+              },
+              {
+                "event": "clientCloseRequested",
+                "at": "2026-12-30T13:48:15.365Z"
+              },
+              {
+                "event": "close",
+                "at": "2026-12-30T13:48:15.367Z"
+              }
+            ],
+            "received": 78,
+            "first": 1,
+            "last": 78
+          }
+        ],
+        "persistedSha256": "4fea273367d3358a7eed053c8dadb4872189bd3124ddf0748c0e595550dc3291",
+        "receivedSha256": "4fea273367d3358a7eed053c8dadb4872189bd3124ddf0748c0e595550dc3291",
+        "observedDisconnects": 0,
+        "complete": true,
+        "duplicates": 0
+      },
+      "summary": {
+        "requests": 539,
+        "success": 539,
+        "failures": 0,
+        "successLatencyMs": {
+          "samples": 539,
+          "p50": 2.579455000006419,
+          "p95": 11.593593000005058,
+          "p99": 16.747293000000354,
+          "max": 21.716269999997166
+        },
+        "failureLatencyMs": null,
+        "reused": 0,
+        "connections": 539,
+        "wrongRoute": 0,
+        "resets": 0,
+        "timeouts": 0,
+        "http5xx": 0
+      },
+      "firstAttemptAvailability": "PASS",
+      "finishedAt": "2026-12-30T13:48:15.365Z",
+      "probesFile": "requests.jsonl"
+    },
+    {
+      "id": "switch-new-4",
+      "switching": true,
+      "expectedSwitches": 20,
+      "reuse": false,
+      "concurrency": 4,
+      "startedAt": "2026-12-30T13:48:15.366Z",
+      "status": "PASS",
+      "sse": {
+        "written": 149,
+        "received": 149,
+        "reconnects": [],
+        "streams": [
+          {
+            "lifecycle": [
+              {
+                "event": "open",
+                "at": "2026-12-30T13:48:15.376Z"
+              },
+              {
+                "event": "clientCloseRequested",
+                "at": "2026-12-30T13:48:22.810Z"
+              }
+            ],
+            "received": 149,
+            "first": 1,
+            "last": 149
+          }
+        ],
+        "persistedSha256": "26a274b41a2f248923b0490e596b4abb50318f37f901eb8dbe56ceafb1fa206b",
+        "receivedSha256": "26a274b41a2f248923b0490e596b4abb50318f37f901eb8dbe56ceafb1fa206b",
+        "observedDisconnects": 0,
+        "complete": true,
+        "duplicates": 0
+      },
+      "summary": {
+        "requests": 870,
+        "success": 848,
+        "failures": 22,
+        "successLatencyMs": {
+          "samples": 848,
+          "p50": 4.149382999996305,
+          "p95": 74.59787800000049,
+          "p99": 299.6269570000004,
+          "max": 1006.1155650000001
+        },
+        "failureLatencyMs": {
+          "samples": 22,
+          "p50": 10.429494999996678,
+          "p95": 24.969779999999446,
+          "p99": 29.337149999999383,
+          "max": 29.337149999999383
+        },
+        "reused": 0,
+        "connections": 870,
+        "wrongRoute": 0,
+        "resets": 22,
+        "timeouts": 0,
+        "http5xx": 0
+      },
+      "firstAttemptAvailability": "FAIL",
+      "finishedAt": "2026-12-30T13:48:22.810Z",
+      "probesFile": "requests.jsonl"
+    }
+  ],
+  "finalRevision": 80,
+  "finishedAt": "2026-12-30T13:48:22.812Z",
+  "rawReloadSha256": "b002a764d678f8b75642c50152b5427d86df215745064772df464817991b78d0"
+}
